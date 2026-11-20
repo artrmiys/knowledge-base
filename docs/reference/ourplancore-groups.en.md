@@ -1,6 +1,6 @@
 # Groups: linked copies of measurements
 
-A group collects measurements of one sheet under one name: lines, areas, Count points, J Area, Beam, Openings and annotation takeoffs. You paste it onto other sheets and into other places of a sheet, and the copies stay linked: a change to the contents of one copy reaches all of them. You need it when an assembly repeats: a typical unit, a balcony, a stair, the same joist layout on several floors. Groups appeared in version 3.1 and work the same in Lite.
+A group collects measurements of one sheet under one name: lines, areas, Count points, J Area, Beam, Openings and annotation takeoffs. You paste it onto other sheets and into other places of a sheet, and the copies stay linked: a change to the contents of one copy reaches all of them. You need it when an assembly repeats: a typical unit, a balcony, a stair, the same joist layout on several floors. Groups appeared in version 3.1 and work the same in Lite. Since version 3.3 there is no `Groups` button on the bottom strip: the groups menu opens with a right-click on the sheet or from the palette ++ctrl+shift+p++.
 
 <figure markdown>
   ![Two linked copies of a group on different sheets](../assets/images/ourplanecore/groups-linked.svg)
@@ -14,7 +14,7 @@ A group collects measurements of one sheet under one name: lines, areas, Count p
 
 | Command | Where | What it does |
 | --- | --- | --- |
-| `Create Group...` | `Groups` button on the bottom strip (after `Cut`), right-click on the sheet > `Groups`, palette `Create Group` | makes a group from the selected measurements of the sheet |
+| `Create Group...` | right-click on the sheet > `Groups`, palette `Create Group` | makes a group from the selected measurements of the sheet |
 | ++ctrl+c++, ++ctrl+v++ | sheet | pastes a linked copy, window `Paste Linked Groups`: `By sheet router` or `Source takeoffs` |
 | `Edit Group...` | `Groups`, palette `Edit Group` | window for editing the contents, `Apply to all` changes every copy |
 | `Route Instance by Sheet...` | `Groups`, palette `Route Group Instance by Sheet` | moves the takeoffs of one copy by the sheet dot and the active building |
@@ -22,7 +22,7 @@ A group collects measurements of one sheet under one name: lines, areas, Count p
 | `Ungroup Instance` | `Groups`, palette `Ungroup Instance` | removes the link from this copy only, the measurements stay |
 | `Select Instances on This Sheet` | `Groups`, palette `Select Group Instances on Sheet` | selects every copy of this group on the open sheet |
 
-These commands have no default keys; you can assign them in `Settings > Keyboard Shortcuts` ([shortcuts](ourplancore-shortcuts.md#remap)). They work in a job opened for writing.
+`Groups` in the table is the submenu of the right-click on the sheet. These commands have no default keys; you can assign them in `Settings > Keyboard Shortcuts` ([shortcuts](ourplancore-shortcuts.md#remap)). They work in a job opened for writing.
 
 ## How to make a group { #create }
 
@@ -30,7 +30,7 @@ Why: build a repeating assembly once.
 You need: a sheet with a scale, measurements already drawn in their takeoffs, none of them in another group.
 
 1. Click `Select` (++e++) and select the measurements with a box or ++ctrl++ + click. All of them must be on one sheet.
-2. Click `Groups` on the bottom strip (or right-click on the sheet > `Groups`) > `Create Group...`.
+2. Right-click on the sheet and choose `Groups` > `Create Group...`. The same in the palette ++ctrl+shift+p++: `Create Group`.
 3. In the `Create Group` window type a name in the `Group name:` field, for example `balcony A`, and click OK.
 
 Result: a click or a box on any measurement of the group selects its whole copy; the status bar shows `Group: balcony A (5 members). Ctrl+C copies; Groups > Edit Group updates all instances.`
@@ -58,7 +58,7 @@ A whole copy can be moved, rotated and mirrored (`Transform`, dragging) and dele
 
 Why: a measurement in the assembly changed, and it has to change in every copy.
 
-1. Click any copy of the group and click `Groups` > `Edit Group...`.
+1. Click any copy of the group, then right-click on the sheet > `Groups` > `Edit Group...`.
 2. The window `Edit Group: <name> (N instances)` opens with the sheet of this copy:
 
     | Button | What it does |
@@ -85,7 +85,7 @@ Result: the change reached every copy, and each copy kept its place and rotation
 Why: a copy was pasted with the wrong building or floor, and its takeoffs landed in the wrong place.
 
 1. Give the sheet the right dot and choose the active building (green dot, [multiple buildings](ourplancore-buildings.md#root)).
-2. Click the copy and click `Groups` > `Route Instance by Sheet...`.
+2. Click the copy, then right-click on the sheet > `Groups` > `Route Instance by Sheet...`.
 3. In the `Route Instance: <name>` window check the `Takeoff`, `Current folder`, `Destination folder` table and click **Apply to this instance**.
 
 Result: only the takeoffs of this copy moved; the geometry and the link stayed, the other copies are untouched. New measurements of this copy go to the new place from now on. ++ctrl+z++ undoes the move.

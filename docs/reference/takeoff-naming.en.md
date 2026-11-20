@@ -18,7 +18,7 @@ A new takeoff is created by a tool, `New Item`, or by pasting `New takeoffs`. Th
 5. **Sheet without a dot**: the old classifier by name words and the floor from the sheet name ([fallback](#tokens)).
 6. Nothing matched: the takeoff stays in the folder selected in the tree.
 
-`Record` continues the selected takeoff and does not touch the rules. Renaming a finished takeoff does not move it; a manual move always wins.
+`Record` continues the selected takeoff and does not touch the rules. Renaming a finished takeoff does not move it; a manual move always wins. A takeoff from a template (the Templates tab) goes to its preset's folder and takes the floor from the sheet dot: [Takeoff templates](ourplancore-templates.md#routing).
 
 ## W/F/S/U sheet dot { #sheet-dots }
 
@@ -92,7 +92,7 @@ Result: the takeoff is in place, `Total` did not change. A sheet copy for shear 
 
 ## What the Excel macros read from the name
 
-The takeoff name is the input for the DFL workbook: a wall `ext 2x6 9.09` gives the size and height, an opening `4.3x7.8 d` the size and type, `eve 24 main` the overhang in inches, `rf 6` the pitch, `prpt 6.4 5.3 0.5` three heights, details `rim`, `ledger`, `bft` the column M flags. Numbers in their own unit and in their own place: unit table and examples in [Takeoff tree, numbers in the name](../start/takeoff-structure.md); how the XL buttons read the tree: [Export to Excel](ourplancore-excel.md).
+The takeoff name is the input for the DFL workbook: a wall `ext 2x6 9.09` gives the size and height, an opening `4.3x7.8 d` the size and type, `eve 24 main` the overhang in inches, `rf 6` the pitch, `prpt 6.4 5.3 0.5` three heights, details `rim`, `ledger`, `bft` the column M flags. Numbers in their own unit and in their own place: unit table and examples in [Takeoff tree, numbers in the name](../start/takeoff-structure.md); how the XL buttons read the tree: [Export to Excel](ourplancore-excel.md). An A:G workbook also reads the wall height in brackets after the storey height: `ext 2x6 10.67 (10.48)` writes 10.48; which names it reads: [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md#names).
 
 ## Colors { #colors }
 

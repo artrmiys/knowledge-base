@@ -78,12 +78,12 @@ Why: each building has its own DFL with the wall matrix and framing lists.
 You need: copies of `TemplateCom.xlsm` per building, Excel open with macros enabled.
 
 1. Each building gets its own copy of `TemplateCom.xlsm`: workbook names by building (`Bldng A.xlsm`, `Bldng B.xlsm`), workbook name equals the Job Name on the Front Page.
-2. Open the building workbook, activate `Detailed Frame List`.
+2. Open the building workbook, activate `Detailed Frame List`. Since 3.3 put the green dot on the building and press `Connect` in the Excel block at the upper right: the workbook is connected to this building and the XL strip writes into it ([Connect](ourplancore-excel-ag.md#connect)).
 3. In Lite: click a cell, select a folder or takeoff of **this** building in Takeoffs and press `Excel`, `Value` or `Link to Excel`. For `Auto Link` put the [green dot](#root) on the building: it takes only that building's takeoffs.
 4. With the XL strip, instead of step 3 (in Lite the `Excel Strip (XL)` checkbox in `Settings > Modules` turns it on): select **one** building folder and press `ALL` on the XL strip. A selection from two buildings is not accepted: `Excel ALL found more than one building/root in the selection`. The `LG` legend is per workbook: the beam and post codes of that building.
 5. Repeat for the next building with its workbook.
 
-Result: the building workbook is filled with the numbers of this building only. The Lite buttons and the XL strip: [Export to Excel](ourplancore-excel.md).
+Result: the building workbook is filled with the numbers of this building only. The Lite buttons and the XL strip: [Export to Excel](ourplancore-excel.md). A residential (A:G) or old (A:F) workbook is filled by the app itself after `Connect`: [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md).
 
 ## How to get a PDF per building { #pdf }
 

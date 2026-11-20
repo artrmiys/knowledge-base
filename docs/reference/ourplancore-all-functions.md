@@ -4,11 +4,11 @@
 
 Здесь перечислена каждая кнопка, пункт меню, клавиша, категория Settings и окно OurPlanCore 3.0, по месту в интерфейсе. Колонка "Подробно" ведёт на страницу раздела, где функция описана; пустая ячейка значит, что подробного описания в базе пока нет (проверка: `python tools/opc_coverage.py`). Одна и та же функция часто доступна с нескольких поверхностей (лента, меню, палитра, клавиша), поэтому повторы здесь нормальны.
 
-Всего записей: 1139. С подробной страницей: 1001. Пока без страницы: 24. Служебных и повторов, исключённых из проверки: 114.
+Всего записей: 1151. С подробной страницей: 1012. Пока без страницы: 24. Служебных и повторов, исключённых из проверки: 115.
 
-## Нижняя полоса инструментов (43)
+## Нижняя полоса инструментов (42)
 
-??? note "нижняя полоса, строка 1 (34)"
+??? note "нижняя полоса, строка 1 (33)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@
     | `Repeat Beam` |  | нижняя полоса: нижняя полоса, строка 1 | Меряет балки одну за другой, каждая получает свою позицию; `Esc` останавливает. | [Правка и привязки](ourplancore-editing.md) |
     | `Open` | `O` | нижняя полоса: нижняя полоса, строка 1 | Меряет рамку проёма, создаёт позицию Count и ставит точку в центре. | [Инструменты замера](ourplancore-tools.md) |
     | `Cut` | `X` | нижняя полоса: нижняя полоса, строка 1 | Вырезает отверстия в площадях или стирает куски линий; `F9` включает рамку. | [Правка и привязки](ourplancore-editing.md) |
-    | `Groups` |  | нижняя полоса: нижняя полоса, строка 1 | Create and edit linked groups, make unique, or ungroup one instance | [ourplancore-groups](ourplancore-groups.md) |
     | `Merge` | `Ctrl+M` | нижняя полоса: нижняя полоса, строка 1 | Объединяет выбранные позиции со всех листов или выбранные отрезки замеров. | [Правка и привязки](ourplancore-editing.md) |
     | `Split` | `Ctrl+Shift+M` | нижняя полоса: нижняя полоса, строка 1 | Делит позиции по всем листам или выносит выбранные замеры и точки отдельно. | [Правка и привязки](ourplancore-editing.md) |
     | `Combine` |  | нижняя полоса: нижняя полоса, строка 1 | Сочетает две и больше площади: сложение, вычитание, пересечение, снятие перекрытий, деление. | [Правка и привязки](ourplancore-editing.md) |
@@ -215,13 +214,13 @@
     | `Dark` |  | лента: лента Display, UNITS & VIEW | Переключает тёмную и светлую тему интерфейса. | [Settings и модули](ourplancore-settings.md) |
     | `Mouse-wheel zoom step per notch` |  | лента: лента Display, UNITS & VIEW | Задаёт шаг масштаба на один щелчок колеса мыши, от 1.05 до 2.5. | [Settings и модули](ourplancore-settings.md) |
 
-## Полоса XL (Excel) справа от листа (22)
+## Полоса XL (Excel) справа от листа (23)
 
-??? note "полоса XL (22)"
+??? note "полоса XL (23)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
-    | `XL` |  | полоса XL: полоса XL | Show / hide ALL selection dots; the export selection is preserved | [Settings и модули](ourplancore-settings.md) |
+    | `XL` |  | полоса XL: полоса XL | Show / hide ALL selection dots; the export selection is preserved | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
     | `ALL` |  | полоса XL: полоса XL | Запускает всю настроенную цепочку макросов Excel для одного выбранного корпуса. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Legend (LG)` |  | полоса XL: полоса XL | Открывает легенду проекта, по которой выгружаются Beams, Posts и Headers. | [Экспорт в Excel](ourplancore-excel.md) |
     | `SQFT (SF)` |  | полоса XL: полоса XL | Добавляет выбранные строки SQFT в шаблон и запускает макрос `A2_SQFT_calc`. | [Экспорт в Excel](ourplancore-excel.md) |
@@ -230,6 +229,7 @@
     | `Truss Heel (TH)` |  | полоса XL: полоса XL | Добавляет выбранные строки Truss Heel и запускает макрос `A2_SQFT_calc`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Parapet (PP)` |  | полоса XL: полоса XL | Добавляет выбранные строки Parapet и запускает макрос `A4_Parapet`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Eve/Rakes (E/R)` |  | полоса XL: полоса XL | Добавляет строки Eves и Rakes по убыванию длины и запускает `A6_Eve_Rakes`. | [Экспорт в Excel](ourplancore-excel.md) |
+    | `Roof lines (RL)` |  | полоса XL: полоса XL | Пишет ridge и roof to wall суммой LF, а каждую линию hip и valley строкой в таблицы Hips и Valleys книги TemplateCom. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Openings (OP)` |  | полоса XL: полоса XL | Добавляет проёмы с `Z158`, группирует близкие окна по этажам и запускает `A5_Openings`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Sheathing (SH)` |  | полоса XL: полоса XL | Запускает макрос `A7_walls_sheathing` и оставляет одну систему обшивки по колонке J или легенде. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Shear walls (SW)` |  | полоса XL: полоса XL | Заполняет строки Shear Walls и Holdowns в блоке стен каждого этажа. | [Экспорт в Excel](ourplancore-excel.md) |
@@ -658,7 +658,7 @@
     | `Send ↵` |  | панель: панель терминала Codex / Claude |  |  |
     | `Reference Close Button` |  | панель: панель терминала Codex / Claude | Keep the draft and return to the terminal |  |
 
-## Контекстные меню и меню кнопок (387)
+## Контекстные меню и меню кнопок (389)
 
 ??? note "меню кнопки Combine, нижняя полоса, строка 1 (5)"
 
@@ -867,7 +867,7 @@
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
-    | `Groups` |  | меню: MainWindow.LinkedGroups.cs:AddLinkedGroupContextMenu |  | [ourplancore-groups](ourplancore-groups.md) |
+    | `Groups` |  | меню: MainWindow.LinkedGroups.cs:AddLinkedGroupContextMenu |  | [Группы](ourplancore-groups.md) |
 
 ??? note "меню кнопки Open / Import > Open A Project (1)"
 
@@ -1276,6 +1276,13 @@
     | `Duplicate` |  | меню: меню панели Templates | Делает копию выбранного элемента шаблона рядом с ним. | [Правка и привязки](ourplancore-editing.md) |
     | `Delete` |  | меню: меню панели Templates | Удаляет выбранный элемент из дерева шаблонов. | [Прочее](ourplancore-extras-other.md) |
 
+??? note "MainWindow.Templates.Destination.cs:AddTemplateDestinationMenuItems (2)"
+
+    | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
+    | --- | --- | --- | --- | --- |
+    | `Destination Folder...` |  | меню: MainWindow.Templates.Destination.cs:AddTemplateDestinationMenuItems | Задаёт пресету шаблона свою папку назначения внутри дома, с этажом из точки листа. | [Прочее](ourplancore-extras-other.md) |
+    | `Joist Area` |  | меню: MainWindow.Templates.Destination.cs:AddTemplateDestinationMenuItems | Делает пресет площади шаблона пресетом J Area: новая позиция рисуется как joists. | [Прочее](ourplancore-extras-other.md) |
+
 ??? note "меню вьюпорта > 3D (3)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
@@ -1402,7 +1409,7 @@
     | `Remove Nearest Vertex` |  | меню: меню вьюпорта: выбранный замер | Удаляет вершину замера, ближайшую к указателю. | [Правка и привязки](ourplancore-editing.md) |
     | `Delete Measurement` |  | меню: меню вьюпорта: выбранный замер | Удаляет выбранный замер с листа и из позиции. | [Правка и привязки](ourplancore-editing.md) |
 
-## Кнопки панелей и окон, которые строятся в коде (22)
+## Кнопки панелей и окон, которые строятся в коде (24)
 
 ??? note "окно Observation Details (6)"
 
@@ -1414,6 +1421,12 @@
     | `Run AI` |  | панель: окно Observation Details | Отправляет в ИИ запрос выбранной записи или наблюдения. | [ИИ и терминалы](ourplancore-ai.md) |
     | `AI Response` |  | панель: окно Observation Details | Добавляет ответ ИИ к наблюдению вручную. | [ИИ и терминалы](ourplancore-ai.md) |
     | `Project Context` |  | панель: окно Observation Details | Открывает файл контекста проекта для ИИ. | [ИИ и терминалы](ourplancore-ai.md) |
+
+??? note "MainWindow.ExcelConnection.cs (1)"
+
+    | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
+    | --- | --- | --- | --- | --- |
+    | `Connect` |  | панель: MainWindow.ExcelConnection.cs | Подключает открытую книгу DFL (A:G, A:F или A:H) к дому с зелёной точкой, без точки ко всему проекту. | [Экспорт в Excel](ourplancore-excel.md) |
 
 ??? note "панель 3D Massing (AI Inbox) (12)"
 
@@ -1456,9 +1469,15 @@
     | --- | --- | --- | --- | --- |
     | `More colors...` |  | панель: окно Takeoff Item Properties |  |  |
 
-## Палитра команд (Ctrl+Shift+P) (139)
+??? note "MainWindow.Template0523.Discovery.cs (1)"
 
-??? note "File (34)"
+    | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
+    | --- | --- | --- | --- | --- |
+    | `Link` |  | панель: MainWindow.Template0523.Discovery.cs | В окне выбора книги A:G подключает выбранную книгу к дому, когда открыто несколько шаблонов. | [Экспорт в Excel](ourplancore-excel.md) |
+
+## Палитра команд (Ctrl+Shift+P) (142)
+
+??? note "File (36)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
@@ -1496,12 +1515,15 @@
     | `Excel Macro: Parapet` |  | палитра команд: File | Добавляет выбранные строки Parapet и запускает макрос `A4_Parapet`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Excel Macro: Eve / Rakes` |  | палитра команд: File | Добавляет строки Eves и Rakes по убыванию длины и запускает `A6_Eve_Rakes`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Excel Macro: ALL` |  | палитра команд: File | Запускает всю настроенную цепочку макросов Excel для одного выбранного корпуса. | [Экспорт в Excel](ourplancore-excel.md) |
+    | `A:G` |  | палитра команд: File | Открывает панель A:G: подключённая книга A:G или A:F, предпросмотр ячеек, Fill and link, правила. | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
+    | `"A:G: " + label` |  | палитра команд: File | Команды палитры `A:G: ALL` ... `A:G: UP`: то же, что кнопки полосы XL для книги A:G или A:F. |  |
 
-??? note "View (15)"
+??? note "View (16)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
     | `Fit Page` | `F` | палитра команд: View | Вписывает активный лист целиком в окно просмотра. | [Инструменты замера](ourplancore-tools.md) |
+    | `Find Text on Sheet` | `Ctrl+F` | палитра команд: View | Ищет текст самого PDF на открытом листе или, с галкой All sheets, на всех листах проекта; сканы не ищутся. | [Листы (Pages)](ourplancore-pages.md) |
     | `Zoom In` | `Ctrl++` | палитра команд: View | Приближает активный лист на один шаг масштаба. | [Горячие клавиши](ourplancore-shortcuts.md) |
     | `Zoom Out` | `Ctrl+-` | палитра команд: View | Отдаляет активный лист на один шаг масштаба. | [Горячие клавиши](ourplancore-shortcuts.md) |
     | `Add Bookmark` | `B, K` | палитра команд: View | Сохраняет активный лист с текущим масштабом и положением как именованную закладку. | [Горячие клавиши](ourplancore-shortcuts.md) |
@@ -1961,7 +1983,7 @@
     | `Excel macro actions` |  | Settings: Settings > Excel Actions | Список кнопок полосы XL и последовательность шагов для `ALL`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Floor folder matching` |  | Settings: Settings > Excel Actions | Задаёт слова, по которым папка считается этажом, например `1, 1st, first`. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Framing folders -> Excel blocks` |  | Settings: Settings > Excel Actions | Сопоставляет папки framing в дереве с блоками строк в книге Excel. | [Экспорт в Excel](ourplancore-excel.md) |
-    | `Walls extras: sheathing, shear walls, shaft, units, balconies` |  | Settings: Settings > Excel Actions | Настраивает выгрузку обшивки, shear walls, shaft walls, квартир и балконов в Excel. | [Экспорт в Excel](ourplancore-excel.md) |
+    | `Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines` |  | Settings: Settings > Excel Actions | Настраивает выгрузку обшивки, shear walls, shaft walls, квартир, балконов и линий кровли (RL) в Excel. | [Экспорт в Excel](ourplancore-excel.md) |
 
 ??? note "Settings > Excel Links (2)"
 
@@ -2050,7 +2072,7 @@
     | `Connect another computer` |  | Settings: Settings > Workspace | Подключает второй компьютер к рабочему пространству одноразовым кодом. | [Workspace, Job Tracker, CLI](ourplancore-workspace.md) |
     | `Projects` |  | Settings: Settings > Workspace | Список общих проектов: поделиться текущим, открыть, разобрать конфликты, применить общие пресеты. | [Settings и модули](ourplancore-settings.md) |
 
-## Окна и диалоги (47)
+## Окна и диалоги (52)
 
 ??? note "окно Job Is Already Open (3)"
 
@@ -2070,7 +2092,7 @@
     | `PDF project` |  | окно: окно Open Project | Создаёт новый проект из файлов PDF. | [Проекты и сохранение](job-creation-storage.md) |
     | `Blank project` |  | окно: окно Open Project | Создаёт пустой проект без листов PDF. | [Проекты и сохранение](job-creation-storage.md) |
 
-??? note "окно (28)"
+??? note "окно (30)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
@@ -2078,6 +2100,7 @@
     | `Batch Overlay` |  | окно: окно | Подбирает пары листов и применяет наложения сразу ко многим листам проекта. | [Кропы, маска, наложения, легенда](ourplancore-sheets-advanced.md) |
     | `Command Palette` |  | окно: окно | Окно поиска и запуска любой команды программы по названию. | [Начало работы](ourplancore-start.md) |
     | `DeepSeek API key` |  | окно: окно | Buttons: Save and start, Later. |  |
+    | `DFL \| A:G` |  | окно: окно | Окно DFL для книги A:G: система обшивки стен, материалы и Frame Only, с копией книги до правки. | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
     | `Estimating` |  | окно: окно | Таблица всех замеров с фильтром, переходом на лист, правкой и копированием строк. | [Дерево Takeoffs](ourplancore-takeoffs.md) |
     | `Excel Links` |  | окно: окно | Окно со всеми связями проекта: ячейка, состояние, причина, кнопки действий. | [Экспорт в Excel](ourplancore-excel.md) |
     | `Recover Keyboard Shortcuts` |  | окно: окно | Восстанавливает испорченный файл горячих клавиш из копии или сбрасывает к исходным. |  |
@@ -2087,7 +2110,7 @@
     | `Marker Sets` |  | окно: окно | Список наборов маркеров ИИ: применить фильтр, переименовать, удалить, открыть JSON. | [ИИ и терминалы](ourplancore-ai.md) |
     | `Rename Marker Set` |  | окно: окно | Переименовывает выбранный набор маркеров ИИ в списке наборов. |  |
     | `Review Opening Projections` |  | окно: окно | Проверка спроецированных проёмов для 3D: оставить, отклонить, сохранить проверенные. |  |
-    | `Route Instance:` |  | окно: окно | Buttons: Apply to this instance. | [ourplancore-groups](ourplancore-groups.md) |
+    | `Route Instance:` |  | окно: окно | Buttons: Apply to this instance. | [Группы](ourplancore-groups.md) |
     | `OpenAI Settings` |  | окно: окно | Сохраняет или стирает ключ OpenAI в переменных среды пользователя. | [ИИ и терминалы](ourplancore-ai.md) |
     | `Import OurPlanCore into Current Job` |  | окно: окно | Импортирует другой проект OurPlanCore, файл `.ourplan` или папку, в текущий проект. | [Проекты и сохранение](job-creation-storage.md) |
     | `Page Setup` |  | окно: окно | Плавающее окно имени и масштаба листа с переходом по листам проекта. | [Листы (Pages)](ourplancore-pages.md) |
@@ -2100,10 +2123,11 @@
     | `Choose Sheet Overlay Candidate` |  | окно: окно | Выбирает лист для наложения и сразу открывает проверку, исходник или правку совмещения. |  |
     | `Takeoff Folder Properties` |  | окно: окно | Свойства папки takeoff: цвет, цена и заметки по умолчанию для новых позиций. | [Дерево Takeoffs](ourplancore-takeoffs.md) |
     | `Trace Walls Inside Area` |  | окно: окно | Обводит стены внутри выбранной площади линейными замерами по толщине и минимальной длине. | [Привязки и трассировка](ourplancore-snap-trace.md) |
+    | `A:G - Rules` |  | окно: окно | Окно правил и адресов ячеек книги A:G, глобально или для проекта; здесь же имена папок existing и demo. | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
     | `Job Is Already Open` |  | окно: окно | Предупреждает, что проект уже открыт, и предлагает просмотр, повтор или перехват. | [Проекты и сохранение](job-creation-storage.md) |
     | `Open Project` |  | окно: окно | Окно выбора проекта: папки проектов, открыть, создать из PDF или пустой. | [Проекты и сохранение](job-creation-storage.md) |
 
-??? note "окно (строится в коде главного окна) (11)"
+??? note "окно (строится в коде главного окна) (14)"
 
     | Функция | Клавиша | Где в интерфейсе | Что делает | Подробно |
     | --- | --- | --- | --- | --- |
@@ -2114,8 +2138,11 @@
     | `Sheet Overlay Transform` |  | окно: окно (строится в коде главного окна) | Точно задаёт сдвиг, масштаб и поворот наложенного листа числами. |  |
     | `Takeoff Item Properties` |  | окно: окно (строится в коде главного окна) | Свойства позиции takeoff: имя, раскладка балок, уклон, вид Count, цвет, цена и заметки. | [Инструменты замера](ourplancore-tools.md) |
     | `Split Selected Takeoffs` |  | окно: окно (строится в коде главного окна) | Делит выбранные позиции по всем листам: каждую секцию отдельно или по листам. | [Правка и привязки](ourplancore-editing.md) |
-    | `Create Takeoff From Template` |  | окно: окно (строится в коде главного окна) | Создаёт позицию или дерево позиций из сохранённого шаблона. |  |
+    | `Excel: detected templates` |  | окно: окно (строится в коде главного окна) | Появляется, когда открыто несколько книг A:G: выбрать книгу для этого дома и нажать Link. | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
+    | `A:G` |  | окно: окно (строится в коде главного окна) | Панель A:G в правой панели: дом, книга, предпросмотр ячеек, Fill and link, правила. | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
+    | `Create Takeoff From Template` |  | окно: окно (строится в коде главного окна) | Создаёт позицию или дерево позиций из сохранённого шаблона. | [Шаблоны позиций](ourplancore-templates.md) |
     | `Add Template Preset` |  | окно: окно (строится в коде главного окна) | Добавляет новый пресет шаблона позиций в список шаблонов. |  |
     | `Edit Template Preset` |  | окно: окно (строится в коде главного окна) | Правит имя и содержимое выбранного пресета шаблона позиций. |  |
+    | `Template Destination:` |  | окно: окно (строится в коде главного окна) | Окно своей папки пресета шаблона: путь внутри дома с заполнителями этажа. | [Шаблоны позиций](ourplancore-templates.md) |
     | `Workspace conflicts` |  | окно: окно (строится в коде главного окна) | Показывает конфликты версий проекта между компьютерами рабочего пространства. |  |
 

@@ -109,3 +109,4 @@ workspace:Hide the calculator panel              # the close cross of the Calcul
 panel:Open Report                                # opens the PlanSwift import report file, the import is described in extras-other#import
 workspace:▶ Run                                  # same button as Run of the console panel; the triangle sign is not written in text
 palette:Open Jobs Folder                         # same handler as Manage job folders... (job-creation-storage)
+palette:"A:G: " + label                         # built per strip button (A:G: ALL ... A:G: UP), described in ourplancore-excel-ag#strip

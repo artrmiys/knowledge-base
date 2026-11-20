@@ -104,7 +104,7 @@ A disabled module hides its buttons and tab; a key for its command does not fire
   <figcaption markdown="span">Auto Tree: the Mode switch and the folder tree with takeoffs for `More > Auto Tree`. Page Folders, From Pages and Takeoff Templates work the same way.</figcaption>
 </figure>
 
-Four template editors with a `Mode` switch (Auto / COM / EWP). Page Folders - the folders `Auto Folders` creates; Auto Tree - folders and takeoffs for `More > Auto Tree` (in the COM template, `units` now has `1st`-`5th` subfolders); From Pages - the top folders of the tree built from sheets; Takeoff Templates - presets that dock as the Templates tab under Takeoffs or Pages. An edit is saved right away, globally or for the job.
+Four template editors with a `Mode` switch (Auto / COM / EWP). Page Folders - the folders `Auto Folders` creates; Auto Tree - folders and takeoffs for `More > Auto Tree` (in the COM template, `units` now has `1st`-`5th` subfolders); From Pages - the top folders of the tree built from sheets; Takeoff Templates - presets that dock as the Templates tab under Takeoffs or Pages (how to use the Residential and Existing / Reconstruction sets: [Takeoff templates](ourplancore-templates.md)). An edit is saved right away, globally or for the job.
 
 ### Blank Sheets
 
@@ -156,7 +156,7 @@ Engine: `Ideal v3` (current), `Precise v2`, `Legacy`. A tag rule table with a `K
   <figcaption markdown="span">XL strip buttons and the order of steps for ALL.</figcaption>
 </figure>
 
-The section is shown while the `Excel Strip (XL)` module is on: on by default in the full version, turned on in Modules in Lite. The Excel Rules section next to it is shown the same way. The list of XL strip buttons (`Action`), the sequence for `ALL`, the checkbox `Insert numeric floor group rows (0-5) before the takeoff rows`, floor folder words (`1, 1st, first`). How to use the strip: [Excel export](ourplancore-excel.md).
+The section is shown while the `Excel Strip (XL)` module is on: on by default in the full version, turned on in Modules in Lite. The Excel Rules section next to it is shown the same way. The list of XL strip buttons (`Action`), the sequence for `ALL`, the checkbox `Insert numeric floor group rows (0-5) before the takeoff rows`, floor folder words (`1, 1st, first`). Since 3.4.2 the walls extras block has the `Roof lines in ALL` checkbox and the `Hip / valley depth (in)` field for the `RL` button ([Roof in COM](ourplancore-excel.md#rl)). How to use the strip: [Excel export](ourplancore-excel.md).
 
 ### Project Storage
 

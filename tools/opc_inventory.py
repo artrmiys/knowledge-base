@@ -1454,6 +1454,8 @@ PAGE_LABELS = {
     "ourplancore-managers.md": "Менеджеры", "ourplancore-snap-trace.md": "Привязки и трассировка",
     "ourplancore-split-by-sheets.md": "Разбивка по листам", "ourplancore-editing.md": "Правка и привязки",
     "ourplancore-ideas.md": "Идеи и планы", "ourplancore-lite.md": "Lite и полная версия",
+    "ourplancore-groups.md": "Группы", "ourplancore-templates.md": "Шаблоны позиций",
+    "ourplancore-excel-ag.md": "Книги A:G, A:F, A:H",
 }
 
 
@@ -1472,6 +1474,8 @@ PAGE_LABELS_EN = {
     "ourplancore-managers.md": "Managers", "ourplancore-snap-trace.md": "Snap and tracing",
     "ourplancore-split-by-sheets.md": "Split by sheets", "ourplancore-editing.md": "Editing and snaps",
     "ourplancore-ideas.md": "Ideas and plans", "ourplancore-lite.md": "Lite vs full version",
+    "ourplancore-groups.md": "Groups", "ourplancore-templates.md": "Takeoff templates",
+    "ourplancore-excel-ag.md": "Workbooks A:G, A:F, A:H",
 }
 
 

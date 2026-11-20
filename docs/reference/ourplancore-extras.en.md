@@ -32,7 +32,7 @@ What stays on its own levels: the Line, Area, Count, J Area, Beam, Openings, Pit
 | Quick Calculator | Quick Calculator, on | add feet, inches and fractions without leaving the app | [Other](ourplancore-extras-other.md#calculator) |
 | Detached Sheets, `Tile M2` | Detached Sheets, on | a second monitor, two sheets side by side | [Other](ourplancore-extras-other.md#detached) |
 | Similar across all sheets | Advanced Takeoff Tools, on | one symbol on dozens of sheets | [Editing and snapping](ourplancore-editing.md) |
-| Takeoff Templates | Takeoff Templates, on | repeating takeoff presets | [Other](ourplancore-extras-other.md#templates) |
+| Takeoff Templates | Takeoff Templates, on | ready takeoffs; since 3.2 the Residential and Existing / Reconstruction sets, a takeoff by the sheet dot | [Takeoff templates](ourplancore-templates.md), [editing presets](ourplancore-extras-other.md#templates) |
 | PlanSwift import, Import PDF Takeoffs | no module | an old job from PlanSwift or a PDF with someone else's annotations | [Other](ourplancore-extras-other.md#import) |
 
 ## How to turn a module on { #enable }

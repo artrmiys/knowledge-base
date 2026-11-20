@@ -24,7 +24,7 @@ This page covers the Takeoffs panel, a new takeoff and Record, copying between s
 | `Export` | `Save`, `Save As...`, `Export CSV`, `Export TXT`, `Export Excel`, `Export to Current Excel` |
 | Icons in the panel header | `Refresh Takeoffs tree` - reread the tree from the job folder, status `Takeoffs tree refreshed.`; `Collapse all Takeoffs nodes` and `Expand all Takeoffs nodes` - collapse or expand all folders. The same commands are on the right icon strip: `Collapse Takeoffs Tree`, `Expand Takeoffs Tree` |
 | Search | left field by folder name, right field by takeoff or measurement name; the button in the left field `Match takeoff folder case exactly` (on) tells `A` from `a`, off searches case-insensitive |
-| Tabs on the right | `Takeoffs`, `Estimating`, `3D` (module, full version only), `Templates` |
+| Tabs on the right | `Takeoffs`, `Estimating`, `3D` (module, full version only), `Templates` ([Takeoff templates](ourplancore-templates.md)) |
 
 Under each takeoff in the tree you see sections: measurements by sheet; `Ctrl+Enter` selects the section's measurements on the sheet.
 
@@ -119,6 +119,8 @@ Why: do not draw identical floors or buildings a second time.
 
 Result: with **New takeoffs** the copies sit in the same folder as the source, but in the target building (`A/sqfts` to `B/sqfts`, `A/framing/2nd floor framing/details` to `B/framing/2nd floor framing/details`). On a sheet with a different dot of the same row only the floor changes: `framing/2nd floor framing/posts` becomes `framing/3rd floor framing/posts`. The target building is taken in this order: the green dot, otherwise the root, otherwise the sheet's building by its dot. Folder mirroring is turned off with the `Copies keep their source folders` checkbox in `Settings > Sheet Takeoff Routing`. Copying a whole building: [Multiple buildings](ourplancore-buildings.md#copy).
 
+Since version 3.2: if the source sat in the general folder (the Takeoffs root or directly in a building folder), **New takeoffs** on a sheet with a dot go where a measurement drawn on that sheet would go: name rules first, then the dot. This is how takeoffs drawn without a dot get back into floor folders ([paste by route](ourplancore-templates.md#paste-route)).
+
 !!! tip "Tips"
     - In the tree `Ctrl+C` / `Ctrl+X` / `Ctrl+V` copy and move takeoffs and folders, `Ctrl+D` duplicates, dragging moves. A move keeps the measurements, color, symbol and legend order; deleting and creating again loses them.
 
@@ -158,7 +160,7 @@ Why: make sure the numbers and names are ready for Excel.
 3. Press **Delete Empty**: takeoffs with no measurements are deleted (`Ctrl+Z` brings them back as a batch).
 4. Find a building or branch with the folder search, a takeoff or measurement with the takeoff search: what is found expands in the tree.
 
-Result: no empty rows in Estimating, totals match what you expect; you can move on to [export to Excel](ourplancore-excel.md). The `Templates` tab (tree and takeoff presets) is hardly needed in E-Wood work: [Other](ourplancore-extras-other.md#templates).
+Result: no empty rows in Estimating, totals match what you expect; you can move on to [export to Excel](ourplancore-excel.md). The `Templates` tab gives ready takeoffs with name, color and folder, the `Residential` and `Existing / Reconstruction` sets: [Takeoff templates](ourplancore-templates.md).
 
 In the Estimating header: a filter field (by takeoff, section, sheet, note), the `Sheet` checkbox (only measurements of the open sheet), `Open` (table in a separate window), `Select`, `Page`, `Props` (same as the menu items below). Rows come in two kinds: the whole takeoff and its section.
 

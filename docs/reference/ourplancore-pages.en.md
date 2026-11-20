@@ -1,6 +1,6 @@
 # Sheets (Pages)
 
-Here: the Pages panel, sheet folders, sorting sheets and takeoffs, names and scale across the whole set, W/F/S/U dots, visibility, tabs and separate sheet windows, sheet rotation (Page ribbon). Needed at the start of every job and when a new measurement landed on the wrong floor. Which sheet is for which kind of work: [Split by sheets and routing](ourplancore-split-by-sheets.md).
+Here: the Pages panel, sheet folders, sorting sheets and takeoffs, names and scale across the whole set, W/F/S/U dots, visibility, text search on the sheet (++ctrl+f++), tabs and separate sheet windows, sheet rotation (Page ribbon). Needed at the start of every job and when a new measurement landed on the wrong floor. Which sheet is for which kind of work: [Split by sheets and routing](ourplancore-split-by-sheets.md).
 
 <figure markdown>
   ![Pages panel](../assets/images/ourplancore/v3/pages-tree.png)
@@ -194,6 +194,22 @@ You need: the sheet open, with measurements on it.
 4. To cycle through them, choose the top menu item **Next Sheet Target** or the palette command `Next Sheet Takeoff Target`.
 
 Result: the status shows `Sheet takeoff target 2/5: <takeoff>`.
+
+## How to find text on a sheet: Ctrl+F { #find }
+
+Why: quickly find a mark, a detail number or a word from a schedule on the drawing (`garage`, `HDU5`, `W12`) and every sheet that has it. Since version 3.3, the same in Lite.
+You need: the sheet is open; the sheet is vector, with the PDF's own text.
+
+1. Open the sheet and press ++ctrl+f++. A search box appears at the top right over the sheet.
+2. Type a word or part of a phrase. Case does not matter; a phrase is matched within one line of text.
+3. Matches are highlighted, the current one sits in the middle of the window, next to it a counter `2 / 5`. ++enter++ or `v` go to the next one, ++shift+enter++ or `^` to the previous one.
+4. To search the whole job, check `All sheets`. Below appears a list of sheets with matches: sheet name, number of matches and the line of text. A click on a line opens the sheet at its first match.
+5. ++esc++ or `x` close the search box.
+
+Result: what was found is highlighted on the sheet; the status bar shows `Find all "garage": 3 of 14 sheets`.
+
+!!! note "Scans are not searched"
+    The app searches the PDF's own text, without recognition. On a scan the counter says `no text layer`, the status `Find: this sheet has no PDF text layer (scanned).`; in the `All sheets` list such sheets are counted apart (`... without a text layer`). A sheet rotated or mirrored with the Page ribbon buttons also becomes an image and is not searched ([rotating a sheet](#rotate)).
 
 ## How to open a sheet in a tab or a separate window { #tabs }
 

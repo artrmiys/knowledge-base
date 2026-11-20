@@ -18,6 +18,7 @@ Below are the default bindings. If the profile was changed, ++f1++ and the key e
 | ++f1++ | key cheat sheet |
 | ++ctrl+shift+p++ | Command Palette: any command by name |
 | ++f++ | Fit: the whole sheet |
+| ++ctrl+f++ | find PDF text on the sheet, the `All sheets` checkbox searches every sheet; in the search box ++enter++ / ++shift+enter++ next / previous, ++esc++ closes ([text search](ourplancore-pages.md#find)) |
 | ++ctrl+plus++ / ++ctrl+minus++ | zoom; mouse wheel with the step from `Settings > Defaults` |
 | ++b++ then ++k++ | Add Bookmark (a sequence, up to 0.9 s between presses) |
 | ++minus++ | collapse the Pages and Takeoffs trees |

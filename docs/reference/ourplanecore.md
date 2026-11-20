@@ -35,12 +35,12 @@ OurPlanCore - программа для замеров по PDF-чертежам
 
 | # | Зона | Что там | Подробно |
 | --- | --- | --- | --- |
-| 1 | Ленты команд | `Main`, `Page`, `Annotation`, `PDF Output`, `Viewport`, `Display`; ниже строка режимов `Main View`, `Settings` и вкладки менеджеров (видны при включённых модулях) | [Начало работы](ourplancore-start.md) |
+| 1 | Ленты команд | `Main`, `Page`, `Annotation`, `PDF Output`, `Viewport`, `Display`; ниже строка режимов `Main View`, `Settings` и вкладки менеджеров (видны при включённых модулях); в правом верхнем углу блок Excel: какая книга DFL открыта, `Connect` | [Начало работы](ourplancore-start.md), [блок Excel](ourplancore-excel-ag.md#block) |
 | 2 | Панель Pages | дерево папок и листов, кнопки `+ New`, `Setup`, `Name`, `Scale`, `Name+Scale`, поиск; под-вкладки `PDF Layers`, `Overlay`, `Bookmarks` | [Листы](ourplancore-pages.md) |
 | 3 | Лист | вкладки открытых листов и сам чертёж; под заголовком Scale точки W/F/S/U и замок кропов | [Листы](ourplancore-pages.md), [Инструменты](ourplancore-tools.md) |
 | 4 | Панель Takeoffs | зелёная и красная точки корня, строка активной позиции с `Record`, `Total`, `New Item`, вкладки `Takeoffs`, `Estimating`, `Templates` | [Дерево Takeoffs](ourplancore-takeoffs.md), [Несколько зданий](ourplancore-buildings.md) |
 | 5 | Нижняя полоса инструментов | строка 1: `Pan`, `Select`, `Scale`, `Ruler`, `Count`, `Line`, `Area`, `J Area`, `Beam`, `Open`, `Cut`, `Snap`, `Ortho`, `Box`; строка 2: `Transform`, `Scale: 1:N`, `Presets`, `Fit` | [Инструменты](ourplancore-tools.md), [Правка и привязки](ourplancore-editing.md) |
-| 6 | Полоса XL | кнопки экспорта в Excel: `ALL`, `LG`, `SF`, `WL` ... `ST`; рядом кнопка `>_` консоли ИИ (только полная версия). В Lite полоса выключена, пока не поставлена галка `Excel Strip (XL)` в `Settings > Modules`; без неё Excel идёт кнопками внизу (`Excel`, `Value`, `Link to Excel`) | [Экспорт в Excel](ourplancore-excel.md#lite), [Полоса XL](ourplancore-excel.md#xl), [Консоль ИИ](ourplancore-ai-console.md) |
+| 6 | Полоса XL | кнопки экспорта в Excel: `ALL`, `LG`, `SF`, `WL` ... `ST`; когда к дому подключена книга A:G или A:F, кнопки `XL ALL PG SEL SF WL OP RF GB UP`; рядом кнопка `>_` консоли ИИ (только полная версия). В Lite полоса выключена, пока не поставлена галка `Excel Strip (XL)` в `Settings > Modules`; без неё Excel идёт кнопками внизу (`Excel`, `Value`, `Link to Excel`) | [Экспорт в Excel](ourplancore-excel.md#lite), [Полоса XL](ourplancore-excel.md#xl), [книги A:G](ourplancore-excel-ag.md#strip), [Консоль ИИ](ourplancore-ai-console.md) |
 | 7 | Строка статуса | `<лист>`, `Scale:`, `Zoom:`, `Mode:`, `Takeoff: ...`, `Route: W 1st floor`, `Save: Saved hh:mm:ss`, сообщение последней команды | [Проекты и сохранение](job-creation-storage.md) |
 
 Строка `Takeoff:` показывает, куда пойдёт следующий замер, `Save:` - сохранён ли проект. Эти две подписи стоит проверять чаще других.
@@ -65,7 +65,9 @@ OurPlanCore - программа для замеров по PDF-чертежам
     - [Дерево Takeoffs](ourplancore-takeoffs.md): новая позиция, Record, копирование, поиск
     - [Несколько зданий](ourplancore-buildings.md): папка на корпус, зелёная и красная точки, книга и PDF на корпус
     - [Имена и автомаршрут](takeoff-naming.md): почему позиция легла в эту папку
-    - [Экспорт в Excel](ourplancore-excel.md): Excel и Value, Link to Excel, Auto Link, шаблон TemplateCom; полоса XL (в Lite включается в Settings)
+    - [Шаблоны позиций](ourplancore-templates.md): Residential и Existing / Reconstruction, позиция по точке листа
+    - [Экспорт в Excel](ourplancore-excel.md): Excel и Value, Link to Excel, Auto Link, шаблон TemplateCom; полоса XL (в Lite включается в Settings), кнопка RL
+    - [Книги A:G, A:F, A:H](ourplancore-excel-ag.md): блок Excel, Connect, программа сама пишет книгу residential
     - [PDF и сдача](ourplancore-pdf.md): Export PDF, PDF Output, Preview, правка в Adobe
 
 -   **Продвинутое**
@@ -122,7 +124,7 @@ OurPlanCore - программа для замеров по PDF-чертежам
 4. **Замеры по scope.** Один scope на проход листа: стены `L`, проёмы `O`, площади `A`, joists `J`, балки `B`, посты и holdowns `P`. `Space` продолжает выбранную позицию. [Инструменты](ourplancore-tools.md), порядок замеров в [процессе работы](../start/workflow.md)
 5. **Имена позиций.** Имя несёт числа для Excel: `ext 2x6 9.09`, `4.3x7.8 d`, `rf 6`, `eve 24 main`. Новая позиция сама ложится в папку по точке листа и имени. [Имена и автомаршрут](takeoff-naming.md), [форматы имён](../start/takeoff-structure.md)
 6. **Проверка.** Вкладка `Estimating`, `Total` у позиции, легенда листа (`Organize > Sort Sheet Legend by Key`), `H` скрывает готовое, `Delete Empty` убирает пустые позиции. [Дерево](ourplancore-takeoffs.md)
-7. **Excel.** Открыть книгу корпуса из `TemplateCom.xlsm` (папка `templates` в Dropbox), щёлкнуть ячейку, выделить позицию или папку в Takeoffs и нажать `Excel` или `Value` внизу; число, которое должно идти за замером, ставить кнопкой `Link to Excel`; расчёт по списку `J:L` запускать кнопками вкладки E-Wood в Excel. То же по секциям делает полоса XL (`ALL`, легенда `LG`); в Lite её сначала включают галкой `Excel Strip (XL)` в `Settings > Modules`. [Экспорт в Excel](ourplancore-excel.md#lite), [книга DFL](dfl-overview.md), [вкладка E-Wood](ewood-tab.md#calculate)
+7. **Excel.** Открыть книгу корпуса из `TemplateCom.xlsm` (папка `templates` в Dropbox), щёлкнуть ячейку, выделить позицию или папку в Takeoffs и нажать `Excel` или `Value` внизу; число, которое должно идти за замером, ставить кнопкой `Link to Excel`; расчёт по списку `J:L` запускать кнопками вкладки E-Wood в Excel. То же по секциям делает полоса XL (`ALL`, легенда `LG`); в Lite её сначала включают галкой `Excel Strip (XL)` в `Settings > Modules`. [Экспорт в Excel](ourplancore-excel.md#lite), [книга DFL](dfl-overview.md), [вкладка E-Wood](ewood-tab.md#calculate). Книга residential (A:G): `Connect` в блоке Excel, потом `ALL` на полосе XL ([Книги A:G, A:F, A:H](ourplancore-excel-ag.md#fill))
 8. **PDF и сдача.** `Ctrl+S`, спрятать лишнее (`H`, маска Hide), `PDF Output > Preview`, затем `Main > Export`: только листы с замерами, отдельный PDF на корпус. Дальше processed xlsx и `Changes.txt` для ревизии. [PDF и сдача](ourplancore-pdf.md), [сдача](../start/workflow.md)
 
 ## Что изменилось с середины августа 2026 { #whats-new }
@@ -144,6 +146,9 @@ OurPlanCore - программа для замеров по PDF-чертежам
 | детали узлов искали по листам | `Crop to Sheet` собирает узлы на чистый лист, маска `Hide` убирает лишнее | [Листы: продвинутое](ourplancore-sheets-advanced.md) |
 | имена листов проверяли по одному | `Name+Scale` по всему комплекту; в полной версии ещё OCR сканов, чтение штампа моделью, `Crop Hints` | [Листы](ourplancore-pages.md), [Менеджеры](ourplancore-managers.md#sheet-manager) |
 | клавиши зашиты | редактор `Settings > Keyboard Shortcuts`, клавиши работают в русской раскладке | [Горячие клавиши](ourplancore-shortcuts.md) |
+| марку или слово искали глазами по листам | ++ctrl+f++ ищет текст PDF на листе, галка `All sheets` по всем листам | [Листы: поиск текста](ourplancore-pages.md#find) |
+| позиции residential набирали руками | набор `Residential` во вкладке Templates: позиция с именем, цветом и папкой этажа по точке листа | [Шаблоны позиций](ourplancore-templates.md) |
+| книгу residential заполняли руками | блок Excel, `Connect`, программа сама пишет книгу A:G и связывает ячейки | [Книги A:G, A:F, A:H](ourplancore-excel-ag.md) |
 | помощь ИИ только через кропы | в полной версии терминалы Claude и Codex в окне (`>_`), Agent Bridge, общий Workspace на два компьютера | [Консоль ИИ](ourplancore-ai-console.md), [Workspace](ourplancore-workspace.md) |
 
 ## Куда переехали старые разделы { #tools }

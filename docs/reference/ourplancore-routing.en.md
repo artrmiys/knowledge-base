@@ -19,6 +19,8 @@ Checked from top to bottom, the first rule that fires wins:
 
 `Record` (Space) continues the takeoff that is already selected and does not compute a route. Existing takeoffs do not move when the dot or the rules change.
 
+Since 3.2 two more cases follow the same rules. A takeoff from a template (the Templates tab) takes the preset's folder and the floor from the sheet dot: [Takeoff templates](ourplancore-templates.md#routing). A **New takeoffs** paste onto a sheet with a dot, when the source sat in the general folder (the Takeoffs root or directly in a building folder), is placed like a takeoff drawn on that sheet: [paste by route](ourplancore-templates.md#paste-route).
+
 ## Sheet Takeoff Routing: sheet dots {#sheet-routing}
 
 <figure markdown>

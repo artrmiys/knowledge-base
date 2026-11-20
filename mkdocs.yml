@@ -72,7 +72,9 @@ nav:
           - Дерево Takeoffs: reference/ourplancore-takeoffs.md
           - Несколько зданий: reference/ourplancore-buildings.md
           - Имена и автомаршрут: reference/takeoff-naming.md
+          - Шаблоны позиций: reference/ourplancore-templates.md
           - Экспорт в Excel: reference/ourplancore-excel.md
+          - "Книги A:G, A:F, A:H": reference/ourplancore-excel-ag.md
           - PDF и сдача: reference/ourplancore-pdf.md
       - Продвинутое:
           - Правка и привязки: reference/ourplancore-editing.md
@@ -295,7 +297,9 @@ plugins:
             Дерево Takeoffs: Takeoffs tree
             Несколько зданий: Multiple buildings
             Имена и автомаршрут: Names and auto-routing
+            Шаблоны позиций: Takeoff templates
             Экспорт в Excel: Export to Excel
+            "Книги A:G, A:F, A:H": "Workbooks A:G, A:F, A:H"
             PDF и сдача: PDF and delivery
             Продвинутое: Advanced
             Правка и привязки: Editing and snaps

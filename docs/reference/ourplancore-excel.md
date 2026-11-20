@@ -2,6 +2,8 @@
 
 Здесь: как перенести числа из дерева Takeoffs в книгу DFL. В Lite это кнопки `Excel` и `Value` внизу слева, постоянная связь позиции с ячейкой `Link to Excel`, `Auto Link` на весь DFL, сброс связей и `Export > Export Excel` в файл. Полоса XL справа от листа, которая пишет секции в `TemplateCom.xlsm` и сама запускает макросы книги, в Lite по умолчанию выключена и включается галкой в `Settings > Modules`; она описана в конце страницы ([Полоса XL](#xl)). Нужно после замеров, перед работой в DFL.
 
+С версии 3.3 в правом верхнем углу окна есть блок Excel: он показывает, какая книга DFL открыта, её вид (A:G, A:F или A:H) и подключена ли она к дому. Книги A:G и A:F программа заполняет сама, без макросов: [Excel: книги A:G, A:F и A:H](ourplancore-excel-ag.md). Кровлю в `TemplateCom.xlsm` с 3.4.2 пишет кнопка `RL` ([ниже](#rl)).
+
 ## Excel в Lite { #lite }
 
 | Что | Где | Что делает |
@@ -11,6 +13,7 @@
 | `Link to Excel` | рядом с `Value` | число одной позиции в ячейку; дальше ячейка обновляется сама ([ниже](#link)) |
 | `Auto Link` | рядом с `Link to Excel` | связать позиции со списком `J:L` книги DFL одним нажатием ([ниже](#auto-link)) |
 | `Export > Export Excel` | меню `Export` панели Takeoffs | выгрузка дерева в файл `.xlsx`, колонки J/K/L от строки 10 |
+| блок Excel, `Connect` | правый верхний угол окна | какая книга DFL открыта и подключена ли она к дому ([Книги A:G, A:F, A:H](ourplancore-excel-ag.md#block)) |
 
 Эти кнопки макросы книги не запускают. Расчёт по выгруженному списку `J:L` (площади, стены, проёмы, карнизы) запускайте в Excel кнопками вкладки E-Wood ([Расчёт по замерам](ewood-tab.md#calculate)) или включите полосу XL: она сама запускает макросы ([Полоса XL](#xl)). Книгу корпуса делайте из шаблона в папке `templates` общей папки Dropbox ([Шаблон TemplateCom](#template)).
 
@@ -214,15 +217,17 @@
 ## Полоса XL: модуль Excel Strip (XL) { #xl }
 
 !!! info "В Lite полоса включается галкой"
-    В OurPlanCore Lite полоса XL по умолчанию выключена. Чтобы включить: `Settings > Modules`, галка `Excel Strip (XL)` (галка `Excel Integration` тоже нужна, она стоит по умолчанию), затем `Apply` или `Save global default`. Появятся полоса XL справа от листа, кнопка `XLS` на правой полосе команд и разделы `Settings > Excel Actions` и `Excel Rules`. Снимите галку, и всё это снова спрячется. Команды `Create Project Excel Workbook` в Lite нет: шаблон берите из папки `templates` в Dropbox ([Шаблон TemplateCom](#template)). Чем версии отличаются: [Lite и полная версия](ourplancore-lite.md).
+    В OurPlanCore Lite полоса XL по умолчанию выключена. Чтобы включить: `Settings > Modules`, галка `Excel Strip (XL)` (галка `Excel Integration` тоже нужна, она стоит по умолчанию), затем `Apply` или `Save global default`. Появятся полоса XL справа от листа, кнопка `XLS` на правой полосе команд и разделы `Settings > Excel Actions` и `Excel Rules`. С этой же галкой появляются кнопки книг A:G и A:F и кнопка `RL`. Снимите галку, и всё это снова спрячется. Команды `Create Project Excel Workbook` в Lite нет: шаблон берите из папки `templates` в Dropbox ([Шаблон TemplateCom](#template)). Чем версии отличаются: [Lite и полная версия](ourplancore-lite.md).
 
 Полоса XL - вертикальная полоса кнопок справа от листа. Её показывает модуль `Excel Strip (XL)` в `Settings > Modules`: в полной версии он включён по умолчанию, в Lite выключен. Полосе нужен и модуль `Excel Integration` (включён в обеих версиях), который показывает кнопки `Excel`, `Value`, `Link to Excel` и `Auto Link`. Если полосы не видно, первым делом проверьте обе галки.
+
+Ниже описаны кнопки COM для `TemplateCom.xlsm` (A:H): их полоса показывает по умолчанию. Если к активному дому подключена книга A:G или A:F, полоса показывает вместо них `XL ALL PG SEL SF WL OP RF GB UP` ([Полоса XL по виду книги](ourplancore-excel-ag.md#strip)).
 
 <!-- DEMO: d-excel-xl -->
 
 <figure markdown>
   ![Кнопки полосы XL с подписями](../assets/images/ourplancore/v3/excel-strip.svg)
-  <figcaption markdown="span">Верх полосы: `ALL` и `LG`, ниже кнопки стен и площадей, дальше начинается framing (`FR`). На низком окне полоса прокручивается колесом мыши до нижних кнопок framing. Подсказка каждой кнопки говорит, что она делает.</figcaption>
+  <figcaption markdown="span">Верх полосы: `ALL` и `LG`, ниже кнопки стен, площадей и кровли (`RL` после `E/R`), дальше начинается framing (`FR`). На низком окне полоса прокручивается колесом мыши до нижних кнопок framing. Подсказка каждой кнопки говорит, что она делает.</figcaption>
 </figure>
 
 <figure markdown>
@@ -232,7 +237,7 @@
 
 ### Что нужно до нажатия
 
-- [ ] В Excel открыта книга корпуса, сделанная из `TemplateCom.xlsm` (копия шаблона из папки `templates` в Dropbox), макросы разрешены. Программа ищет открытую книгу `TemplateCom.xlsm`; если её нет, берёт активную книгу с макросами (`.xlsm`), в которой есть лист `Detailed Frame List`.
+- [ ] В Excel открыта книга корпуса, сделанная из `TemplateCom.xlsm` (копия шаблона из папки `templates` в Dropbox), макросы разрешены. Программа ищет открытую книгу `TemplateCom.xlsm`; если её нет, берёт активную книгу с макросами (`.xlsm`), в которой есть лист `Detailed Frame List`. С 3.3 книгу можно подключить к корпусу кнопкой `Connect` в блоке Excel: тогда кнопки пишут в неё ([Connect](ourplancore-excel-ag.md#connect)).
 - [ ] Модули `Excel Integration` и `Excel Strip (XL)` включены (`Settings > Modules`; в Lite `Excel Strip (XL)` по умолчанию выключен).
 - [ ] В дереве Takeoffs выделен **один** корпус (папка с корнями) или одна папка экспорта (`walls`, `sqfts`...). Для `ALL` выделение из двух корпусов не принимается ([несколько зданий](ourplancore-buildings.md#excel)).
 - [ ] Легенда `LG` заполнена кодами балок, постов и headers проекта (иначе в книге останутся коды вместо размеров).
@@ -253,7 +258,7 @@
 
 Результат: книга корпуса заполнена; поправили замер в программе - повторите нужную кнопку, не весь `ALL`.
 
-`ALL` по порядку: `UN`, `SF`, `WL` (сразу за ним `SH` и `SW`), `GB`, `TH`, `PP`, `E/R`, `OP`, `SHF`, затем framing целиком (`FR`), в конце `BL` (в `ALL` по умолчанию выключен). Что входит в `ALL`, настраивается в `Settings > Excel Actions`.
+`ALL` по порядку: `UN`, `SF`, `WL` (сразу за ним `SH` и `SW`), `GB`, `TH`, `PP`, `E/R`, `OP`, `SHF`, `RL`, затем framing целиком (`FR`), в конце `BL` (в `ALL` по умолчанию выключен). Что входит в `ALL`, настраивается в `Settings > Excel Actions`.
 
 ### Кнопки полосы XL: справка { #buttons }
 
@@ -269,6 +274,7 @@
 | `TH` | `trussheel` | `J:L`, `A2_SQFT_calc` |
 | `PP` | `parapets` | `J:L`, `A4_Parapet`: три числа из хвоста имени `prpt 6.4 5.3 0.5` |
 | `E/R` | `eves rakes` | `J:L`: eve по убыванию LF, потом rake; `A6_Eve_Rakes` |
+| `RL` | линии `ridge`, `roof to wall`, `hip 6 8`, `valley 6 6` из любой папки корпуса | блок Roof and Soffits: LF в `Ridge Line` и `Roof to wall Line`, строки таблиц Hips и Valleys; без макроса ([ниже](#rl)) |
 | `OP` | `openings/<этаж>` | зона от `Z158` по этажам; на каждый этаж `C_SumNearWindowValues`, затем `A5_Openings`: headers по корзинам ширины и flashing. Имя должно начинаться с размера `ШxВ`, иначе позиция пропускается с предупреждением |
 | `SH` | текст обшивки из колонки J или строка `wall sheathing = ...` из `LG` | `A7_walls_sheathing`: оставляет одну систему обшивки (Zip, Ply, OSB), лишние строки убирает; в `ALL` идёт сразу после `WL` |
 | `SW` | `shear walls/<этаж>/shear` и `.../holdowns` | `J:L`; строка Shear Walls (внутренние; наружные берут wall sheathing) и одна строка Holdowns на каждый holdown в блоке стен этажа |
@@ -278,6 +284,43 @@
 
 ??? note "BL отдельно от ALL"
     Макрос блоков балконов пишет формулы в локализованной записи и рассчитан на русский интерфейс Excel; поэтому в `ALL` он выключен и запускается кнопкой `BL`. Включается в `Settings > Excel Actions`. Как выглядят блоки - [Блоки балконов, porch и holdowns](dfl-blocks.md).
+
+### Кровля в COM: кнопка RL { #rl }
+
+Зачем: ridge, roof to wall, hips и valleys в блок Roof and Soffits книги `TemplateCom.xlsm` одной кнопкой. С версии 3.4.2.
+Нужно: книга корпуса из `TemplateCom.xlsm` открыта или подключена (`Connect`), линии кровли нарисованы Line и названы как в таблице, у листа масштаб.
+
+| Имя позиции | Что это | Куда пишет `RL` |
+| --- | --- | --- |
+| `ridge` | конёк | сумма LF в ячейку P строки `Ridge Line` |
+| `roof to wall` | примыкание кровли к стене | сумма LF в ячейку P строки `Roof to wall Line` |
+| `hip 6 8` | hip: уклон ската A 6, ската B 8 | строка таблицы Hips |
+| `valley 6 6` или `valley 6` | valley; одно число значит оба ската | строка таблицы Valleys |
+
+Уклон можно писать и как `6/12`. Имя `hip x x` из шаблона без чисел не пишется: программа предупредит `has no slopes; name it like 'hip 6 8'`.
+
+1. Нарисуйте линии кровли инструментом Line: каждый hip и каждый valley отдельным замером, от начала до конца линии. Папка любая внутри корпуса, в шаблоне Residential это `roof lines`.
+2. Выделите в Takeoffs папку корпуса (корень), не подпапку.
+3. Нажмите `RL` на полосе XL, кнопка стоит после `E/R`.
+4. Прочитайте статус: `Roof lines: ridge 40 LF, roof to wall 12 LF, 3 hip line(s) in 2 row(s), ...` и предупреждения.
+5. Проверьте блок Roof and Soffits и сохраните книгу в Excel.
+
+Результат: ridge и roof to wall стоят суммой LF, каждая своя линия hip и valley заняла строку своей таблицы. `RL` входит и в `ALL` (после `SHF`, перед framing).
+
+Что пишется в строку таблиц Hips и Valleys:
+
+| Столбец | Что пишет `RL` |
+| --- | --- |
+| O | длина линии в плане, ft; длину по скату считает шаблон |
+| R | Slope A |
+| S | Slope B |
+| T | Dpth, глубина в дюймах; по умолчанию 12 |
+| U | Qnt: сколько одинаковых линий, той же длины и с теми же уклонами |
+
+- Строки программа находит по подписям в столбце O (`Ridge Line`, `Roof to wall Line`, `Hips total`, `Valleys total`), поэтому вставленные строки ей не мешают.
+- Повторный `RL` заменяет свои строки; ненужные строки прошлой выгрузки возвращаются к пустой строке шаблона.
+- Таблицу, в которую не идёт ни одной линии, `RL` оставляет как есть.
+- Настройки: `Settings > Excel Actions`, блок walls extras: галка `Roof lines in ALL` (включена) и поле `Hip / valley depth (in)` (12).
 
 ### Framing { #framing }
 
@@ -325,7 +368,7 @@ Posts, beams и joists **заменяют** свои строки в списк�
 
 Результат: кнопки полосы XL работают по новым правилам. **Use global for this job** снимает правила проекта, **Reset built-in** загружает встроенные правила как черновик (сохраняются кнопками шага 4).
 
-Раздел состоит из четырёх блоков: `Excel macro actions`, `Floor folder matching`, `Framing folders - Excel blocks`, `Walls extras: sheathing, shear walls, shaft, units, balconies`.
+Раздел состоит из четырёх блоков: `Excel macro actions`, `Floor folder matching`, `Framing folders - Excel blocks`, `Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines`.
 
 ??? note "Поля всех четырёх блоков"
     | Блок | Что в нём |
@@ -333,13 +376,13 @@ Posts, beams и joists **заменяют** свои строки в списк�
     | `Excel macro actions` | для выбранной кнопки: `Workbook`, `Worksheet`, `Takeoffs folder aliases` (какие папки дерева она читает), `VBA macro`, колонки `Scan start column`, `Scan end column`, `Write start column`, `First scan row`, `Blank rows between blocks`, `Output units`, `Per-floor VBA first`, `Row order`, макрос чистки `After VBA` с диапазоном `After range` (например `B_DeleteZeroRowsOnlyIn_AtoH`), `Always keep rows` (строки, которые чистка не трогает), `Cleanup stops at`, галка `Insert numeric floor group rows (0-5) before the takeoff rows` |
     | `Floor folder matching` | слова папок этажей для `Floor 0` ... `Floor 5`: по умолчанию `0, basement, bsmt`, `1, 1st, first`, `2, 2nd, second` и так до `5, 5th, fifth` |
     | `Framing folders - Excel blocks` (в программе между словами стрелка) | `Include framing export in ALL`, `Framing root aliases`, `Pair joists up to (ft)` (по умолчанию 7, 0 выключает сдвоенный сток), `Add Extra joists of the same size and length to the regular joist row`, `Add a framing list the workbook lacks (6th floor, balcony) from the nearest floor list`, таблицы правил этажей и категорий, галка запуска макроса деталей |
-    | `Walls extras: sheathing, shear walls, shaft, units, balconies` | галки `Units in ALL`, `Sheathing in ALL`, `Shear walls in ALL`, `Shaft block in ALL`, `Balconies in ALL`; поля `Sheathing VBA`, `Units table at` (ячейка таблицы units, по умолчанию `AM3`), `Shear root folders`, `Holdown folders`, `Balcony area names`, `Porch area names` |
+    | `Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines` | галки `Units in ALL`, `Sheathing in ALL`, `Shear walls in ALL`, `Shaft block in ALL`, `Balconies in ALL`, `Roof lines in ALL`; поля `Sheathing VBA`, `Units table at` (ячейка таблицы units, по умолчанию `AM3`), `Shear root folders`, `Holdown folders`, `Balcony area names`, `Porch area names`, `Hip / valley depth (in)` (глубина Dpth для `RL`, по умолчанию 12) |
 
 Обзор всех разделов Settings: [Settings](ourplancore-settings.md).
 
 ## Частые ошибки { #errors }
 
-Первые строки таблицы - сообщения полосы XL (в Lite, когда полоса включена), дальше сообщения `Link to Excel` и `Auto Link`.
+Первые строки таблицы - сообщения полосы XL (в Lite, когда полоса включена), дальше сообщения `Link to Excel`, `Auto Link` и кнопки `RL`. Сообщения блока Excel и книг A:G: [Книги A:G, A:F, A:H](ourplancore-excel-ag.md#errors).
 
 | Сообщение или симптом | Причина и что делать |
 | --- | --- |
@@ -361,6 +404,11 @@ Posts, beams и joists **заменяют** свои строки в списк�
 | `An annotation takeoff has no quantity to link.` | у позиции-аннотации нет количества |
 | `The workbook is open read-only.`, `The cell is protected.` | снять только чтение или защиту листа |
 | `Auto Link works only with a DFL...` | активная книга не DFL: нет листа `Detailed Frame List`, слова `Description` в столбце A или книга без макросов. `Link to Excel` работает на любой книге |
+| `No ridge, roof to wall, hip or valley lines in this building.` | `RL`: выделена не папка корпуса или линии кровли названы иначе (`ridge`, `roof to wall`, `hip 6 8`, `valley 6 6`) |
+| `Roof lines: '...' has no slopes; name it like 'hip 6 8'...` | у hip или valley нет уклонов в имени (`hip x x`); впишите уклоны |
+| `Roof lines: '...' is not a line, skipped.`, `a line of '...' has no length (scale?), skipped.` | позиция не Line или у листа нет масштаба |
+| `Roof lines: this workbook has no Roof and Soffits block in column O...` | книга не из `TemplateCom.xlsm` или подписи блока в столбце O изменены |
+| `Roof lines: N hip and M valley rows are needed, the tables have ...` | разных линий больше, чем строк в таблице шаблона; одинаковые линии идут одной строкой с Qnt, проверьте длины и уклоны |
 
 Все ошибки по книге: [Частые ошибки, Excel DFL и ноты](../start/common-mistakes.md#excel).
 
@@ -368,5 +416,6 @@ Posts, beams и joists **заменяют** свои строки в списк�
 
 - [DFL: как устроена книга](dfl-overview.md), [Макросы и клавиши Excel](excel-hotkeys.md), [Блоки балконов, porch и holdowns](dfl-blocks.md)
 - [Дерево takeoff и имена листов](../start/takeoff-structure.md): числа в имени и коды деталей
+- [Excel: книги A:G, A:F и A:H](ourplancore-excel-ag.md): блок Excel, `Connect`, полоса для книг A:G и A:F
 - [Несколько зданий](ourplancore-buildings.md#excel): книга на корпус
 - [Процесс работы: Excel DFL и ноты](../start/workflow.md)

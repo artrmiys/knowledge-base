@@ -1,6 +1,6 @@
 # Other: bookmarks, calculator, sheet windows, templates, import
 
-Here: small features that are on by default but almost never used in E-Wood measuring: Bookmarks, Quick Calculator, detached sheet windows and `Tile M2`, the Templates tab, PlanSwift and PDF Takeoffs import. Each is described briefly: what it does, where the button is, when it may come in handy.
+Here: small features that are on by default but almost never used in E-Wood measuring: Bookmarks, Quick Calculator, detached sheet windows and `Tile M2`, editing Templates presets, PlanSwift and PDF Takeoffs import. Each is described briefly: what it does, where the button is, when it may come in handy.
 
 ## Bookmarks { #bookmarks }
 
@@ -37,18 +37,21 @@ All tools work in a detached window, including Beam and Openings, `Ctrl+C` / `Ct
 
 The `Similar` tool finds identical symbols from a sample; the checkbox `Search all sheets in this job` extends the search to the whole job (up to 80 sheets per run). Steps, thresholds and traps: [Editing and snapping](ourplancore-editing.md).
 
-## Templates: tree and takeoff presets { #templates }
+## Templates: editing presets { #templates }
+
+How to use templates every day (the `Residential` and `Existing / Reconstruction` sets, a takeoff by the sheet dot, a preset's own folder, the Existing and Demo phase): [Takeoff templates](ourplancore-templates.md). This section only covers editing the presets themselves.
 
 The Takeoff Templates module (on). The `Templates` tab next to `Takeoffs` and `Estimating` (it can also dock under Pages with the button `Pop Templates out into a panel docked below Takeoffs`) shows a tree of presets: folders and Line, Area, Count takeoff presets with name, type and color.
 
 | Action | How |
 | --- | --- |
-| Create a takeoff from a preset | right-click the preset > `Create New Takeoff`: the takeoff is created in the selected Takeoffs folder with the preset's name and properties |
-| Edit presets | expand `Edit`: `Folder`, `Line`, `Area`, `Count` add nodes; `Edit`, `Dup`, `Del`; `Reset` restores the built-in set |
-| Save for the job | `Job` writes a copy of the tree into the job, `Clear` returns to the global one |
+| Create a takeoff from a preset | double-click, `Create` or right-click the preset > `Create New Takeoff`; since 3.2 the takeoff goes to the folder of the sheet dot ([how to create](ourplancore-templates.md#create)) |
+| Sets | `Template:` picks the set; in the `Edit` block the buttons `New` (a copy of the current set under a new name), `Rename`, `Delete` (the built-in `Default` cannot be deleted) |
+| Edit presets | expand `Edit`: `Folder`, `Line`, `Area`, `Count` add nodes; `Edit`, `Dup`, `Del`; `Reset` restores the set's built-in tree; right-click a preset for `Destination Folder...` and `Joist Area` |
+| Save | `Global` for every job, `Job` a copy into the job, `Clear` returns to the global one |
 | Settings | `Settings > Takeoff Templates`: the same editor with Auto / COM / EWP modes |
 
-In E-Wood work the tree is built by `More > Auto Tree` from the COM template, and takeoff names carry numbers from the drawing (`ext 2x6 9.09`), so presets with a fixed name are rarely needed: perhaps for repeating Count items like hardware marks.
+Takeoff names carry numbers from the drawing (`ext 2x6 9.09`), so the `Residential` set has `x` in place of the number: replace it with the number when you create the takeoff. For COM buildings the tree is still built by `More > Auto Tree`.
 
 ## PlanSwift and PDF Takeoffs import { #import }
 

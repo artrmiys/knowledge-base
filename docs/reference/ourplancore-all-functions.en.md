@@ -4,11 +4,11 @@ This page is generated from the app source code by tools/opc_inventory.py; do no
 
 It lists every button, menu item, key, Settings category and window of OurPlanCore 3.0, by where it sits in the interface. The "Details" column links to the section page that describes the function; an empty cell means the KB has no detailed description yet (check: `python tools/opc_coverage.py`). The same function is often available from several places (ribbon, menu, palette, key), so repeats here are normal.
 
-Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries and repeats excluded from the check: 114.
+Total entries: 1151. With a detail page: 1012. No page yet: 24. Internal entries and repeats excluded from the check: 115.
 
-## Bottom tool strip (43)
+## Bottom tool strip (42)
 
-??? note "bottom tool strip, row 1 (34)"
+??? note "bottom tool strip, row 1 (33)"
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Repeat Beam` |  | bottom tool strip: bottom tool strip, row 1 | Measures beams one after another, each gets its own takeoff; `Esc` stops. | [Editing and snaps](ourplancore-editing.md) |
     | `Open` | `O` | bottom tool strip: bottom tool strip, row 1 | Measures the opening box, creates a Count takeoff and places a point in the center. | [Measuring tools](ourplancore-tools.md) |
     | `Cut` | `X` | bottom tool strip: bottom tool strip, row 1 | Cuts holes in areas or erases pieces of lines; `F9` turns on the box. | [Editing and snaps](ourplancore-editing.md) |
-    | `Groups` |  | bottom tool strip: bottom tool strip, row 1 | Create and edit linked groups, make unique, or ungroup one instance | [ourplancore-groups](ourplancore-groups.md) |
     | `Merge` | `Ctrl+M` | bottom tool strip: bottom tool strip, row 1 | Merges the selected takeoffs from all sheets or the selected measurement segments. | [Editing and snaps](ourplancore-editing.md) |
     | `Split` | `Ctrl+Shift+M` | bottom tool strip: bottom tool strip, row 1 | Splits takeoffs across all sheets or moves the selected measurements and points out separately. | [Editing and snaps](ourplancore-editing.md) |
     | `Combine` |  | bottom tool strip: bottom tool strip, row 1 | Combines two or more areas: union, subtraction, intersection, overlap removal, division. | [Editing and snaps](ourplancore-editing.md) |
@@ -215,13 +214,13 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Dark` |  | ribbon: Display ribbon, UNITS & VIEW | Switches between the dark and light interface theme. | [Settings and modules](ourplancore-settings.md) |
     | `Mouse-wheel zoom step per notch` |  | ribbon: Display ribbon, UNITS & VIEW | Sets the zoom step per mouse wheel notch, from 1.05 to 2.5. | [Settings and modules](ourplancore-settings.md) |
 
-## XL (Excel) strip right of the sheet (22)
+## XL (Excel) strip right of the sheet (23)
 
-??? note "XL strip (22)"
+??? note "XL strip (23)"
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
-    | `XL` |  | XL strip: XL strip | Show / hide ALL selection dots; the export selection is preserved | [Settings and modules](ourplancore-settings.md) |
+    | `XL` |  | XL strip: XL strip | Show / hide ALL selection dots; the export selection is preserved | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
     | `ALL` |  | XL strip: XL strip | Runs the whole configured chain of Excel macros for one selected building. | [Export to Excel](ourplancore-excel.md) |
     | `Legend (LG)` |  | XL strip: XL strip | Opens the job legend used to export Beams, Posts and Headers. | [Export to Excel](ourplancore-excel.md) |
     | `SQFT (SF)` |  | XL strip: XL strip | Adds the selected SQFT rows to the template and runs the `A2_SQFT_calc` macro. | [Export to Excel](ourplancore-excel.md) |
@@ -230,6 +229,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Truss Heel (TH)` |  | XL strip: XL strip | Adds the selected Truss Heel rows and runs the `A2_SQFT_calc` macro. | [Export to Excel](ourplancore-excel.md) |
     | `Parapet (PP)` |  | XL strip: XL strip | Adds the selected Parapet rows and runs the `A4_Parapet` macro. | [Export to Excel](ourplancore-excel.md) |
     | `Eve/Rakes (E/R)` |  | XL strip: XL strip | Adds the Eves and Rakes rows in descending length order and runs `A6_Eve_Rakes`. | [Export to Excel](ourplancore-excel.md) |
+    | `Roof lines (RL)` |  | XL strip: XL strip | Writes ridge and roof to wall as total LF and every hip and valley line as a row of the Hips and Valleys tables of a TemplateCom workbook. | [Export to Excel](ourplancore-excel.md) |
     | `Openings (OP)` |  | XL strip: XL strip | Adds openings from `Z158`, groups close windows by floor and runs `A5_Openings`. | [Export to Excel](ourplancore-excel.md) |
     | `Sheathing (SH)` |  | XL strip: XL strip | Runs the `A7_walls_sheathing` macro and keeps one sheathing system based on column J or the legend. | [Export to Excel](ourplancore-excel.md) |
     | `Shear walls (SW)` |  | XL strip: XL strip | Fills the Shear Walls and Holdowns rows in the wall block of each floor. | [Export to Excel](ourplancore-excel.md) |
@@ -658,7 +658,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Send ↵` |  | panel: Codex / Claude terminal panel |  |  |
     | `Reference Close Button` |  | panel: Codex / Claude terminal panel | Keep the draft and return to the terminal |  |
 
-## Context menus and button menus (387)
+## Context menus and button menus (389)
 
 ??? note "Combine button menu, bottom tool strip, row 1 (5)"
 
@@ -867,7 +867,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
-    | `Groups` |  | menu: MainWindow.LinkedGroups.cs:AddLinkedGroupContextMenu |  | [ourplancore-groups](ourplancore-groups.md) |
+    | `Groups` |  | menu: MainWindow.LinkedGroups.cs:AddLinkedGroupContextMenu |  | [Groups](ourplancore-groups.md) |
 
 ??? note "Open / Import button menu > Open A Project (1)"
 
@@ -1276,6 +1276,13 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Duplicate` |  | menu: Templates panel menu | Makes a copy of the selected template item next to it. | [Editing and snaps](ourplancore-editing.md) |
     | `Delete` |  | menu: Templates panel menu | Deletes the selected item from the template tree. | [Other](ourplancore-extras-other.md) |
 
+??? note "MainWindow.Templates.Destination.cs:AddTemplateDestinationMenuItems (2)"
+
+    | Function | Key | Where in the interface | What it does | Details |
+    | --- | --- | --- | --- | --- |
+    | `Destination Folder...` |  | menu: MainWindow.Templates.Destination.cs:AddTemplateDestinationMenuItems | Gives a template preset its own destination folder inside the building, with the floor from the sheet dot. | [Other](ourplancore-extras-other.md) |
+    | `Joist Area` |  | menu: MainWindow.Templates.Destination.cs:AddTemplateDestinationMenuItems | Turns an area preset of a template into a J Area preset: the new takeoff is drawn as joists. | [Other](ourplancore-extras-other.md) |
+
 ??? note "viewport menu > 3D (3)"
 
     | Function | Key | Where in the interface | What it does | Details |
@@ -1402,7 +1409,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Remove Nearest Vertex` |  | menu: viewport menu: selected measurement | Deletes the measurement vertex nearest to the pointer. | [Editing and snaps](ourplancore-editing.md) |
     | `Delete Measurement` |  | menu: viewport menu: selected measurement | Deletes the selected measurement from the sheet and from the takeoff. | [Editing and snaps](ourplancore-editing.md) |
 
-## Panel and window buttons built in code (22)
+## Panel and window buttons built in code (24)
 
 ??? note "Observation Details window (6)"
 
@@ -1414,6 +1421,12 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Run AI` |  | panel: Observation Details window | Sends the request of the selected entry or observation to the AI. | [AI and terminals](ourplancore-ai.md) |
     | `AI Response` |  | panel: Observation Details window | Adds an AI response to the observation by hand. | [AI and terminals](ourplancore-ai.md) |
     | `Project Context` |  | panel: Observation Details window | Opens the job context file for the AI. | [AI and terminals](ourplancore-ai.md) |
+
+??? note "MainWindow.ExcelConnection.cs (1)"
+
+    | Function | Key | Where in the interface | What it does | Details |
+    | --- | --- | --- | --- | --- |
+    | `Connect` |  | panel: MainWindow.ExcelConnection.cs | Connects the open DFL workbook (A:G, A:F or A:H) to the building with the green dot, without a dot to the whole job. | [Export to Excel](ourplancore-excel.md) |
 
 ??? note "3D Massing panel (AI Inbox) (12)"
 
@@ -1456,9 +1469,15 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | --- | --- | --- | --- | --- |
     | `More colors...` |  | panel: Takeoff Item Properties window |  |  |
 
-## Command palette (Ctrl+Shift+P) (139)
+??? note "MainWindow.Template0523.Discovery.cs (1)"
 
-??? note "File (34)"
+    | Function | Key | Where in the interface | What it does | Details |
+    | --- | --- | --- | --- | --- |
+    | `Link` |  | panel: MainWindow.Template0523.Discovery.cs | In the A:G workbook choice window, connects the chosen workbook to the building when several templates are open. | [Export to Excel](ourplancore-excel.md) |
+
+## Command palette (Ctrl+Shift+P) (142)
+
+??? note "File (36)"
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
@@ -1496,12 +1515,15 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Excel Macro: Parapet` |  | command palette: File | Adds the selected Parapet rows and runs the `A4_Parapet` macro. | [Export to Excel](ourplancore-excel.md) |
     | `Excel Macro: Eve / Rakes` |  | command palette: File | Adds the Eves and Rakes rows in descending length order and runs `A6_Eve_Rakes`. | [Export to Excel](ourplancore-excel.md) |
     | `Excel Macro: ALL` |  | command palette: File | Runs the whole configured chain of Excel macros for one selected building. | [Export to Excel](ourplancore-excel.md) |
+    | `A:G` |  | command palette: File | Opens the A:G panel: the connected A:G or A:F workbook, cell preview, Fill and link, rules. | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
+    | `"A:G: " + label` |  | command palette: File | Palette commands `A:G: ALL` ... `A:G: UP`: the same as the XL strip buttons for an A:G or A:F workbook. |  |
 
-??? note "View (15)"
+??? note "View (16)"
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
     | `Fit Page` | `F` | command palette: View | Fits the whole active sheet into the viewer window. | [Measuring tools](ourplancore-tools.md) |
+    | `Find Text on Sheet` | `Ctrl+F` | command palette: View | Finds the PDF's own text on the open sheet or, with All sheets checked, on every sheet of the job; scans are not searched. | [Sheets (Pages)](ourplancore-pages.md) |
     | `Zoom In` | `Ctrl++` | command palette: View | Zooms the active sheet in by one zoom step. | [Keyboard shortcuts](ourplancore-shortcuts.md) |
     | `Zoom Out` | `Ctrl+-` | command palette: View | Zooms the active sheet out by one zoom step. | [Keyboard shortcuts](ourplancore-shortcuts.md) |
     | `Add Bookmark` | `B, K` | command palette: View | Saves the active sheet with the current zoom and position as a named bookmark. | [Keyboard shortcuts](ourplancore-shortcuts.md) |
@@ -1961,7 +1983,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Excel macro actions` |  | Settings: Settings > Excel Actions | Lists the XL strip buttons and the sequence of steps for `ALL`. | [Export to Excel](ourplancore-excel.md) |
     | `Floor folder matching` |  | Settings: Settings > Excel Actions | Sets the words that make a folder count as a floor, for example `1, 1st, first`. | [Export to Excel](ourplancore-excel.md) |
     | `Framing folders -> Excel blocks` |  | Settings: Settings > Excel Actions | Maps the framing folders in the tree to row blocks in the Excel workbook. | [Export to Excel](ourplancore-excel.md) |
-    | `Walls extras: sheathing, shear walls, shaft, units, balconies` |  | Settings: Settings > Excel Actions | Sets up the Excel export of sheathing, shear walls, shaft walls, units and balconies. | [Export to Excel](ourplancore-excel.md) |
+    | `Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines` |  | Settings: Settings > Excel Actions | Sets up the Excel export of sheathing, shear walls, shaft walls, units, balconies and roof lines (RL). | [Export to Excel](ourplancore-excel.md) |
 
 ??? note "Settings > Excel Links (2)"
 
@@ -2050,7 +2072,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Connect another computer` |  | Settings: Settings > Workspace | Connects a second computer to the workspace with a one-time code. | [Workspace, Job Tracker, CLI](ourplancore-workspace.md) |
     | `Projects` |  | Settings: Settings > Workspace | Lists shared jobs: share the current one, open, resolve conflicts, apply shared presets. | [Settings and modules](ourplancore-settings.md) |
 
-## Windows and dialogs (47)
+## Windows and dialogs (52)
 
 ??? note "Job Is Already Open window (3)"
 
@@ -2070,7 +2092,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `PDF project` |  | window: Open Project window | Creates a new job from PDF files. | [Jobs and saving](job-creation-storage.md) |
     | `Blank project` |  | window: Open Project window | Creates an empty job with no PDF sheets. | [Jobs and saving](job-creation-storage.md) |
 
-??? note "window (28)"
+??? note "window (30)"
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
@@ -2078,6 +2100,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Batch Overlay` |  | window: window | Matches sheet pairs and applies overlays to many sheets of the job at once. | [Crops, mask, overlays, legend](ourplancore-sheets-advanced.md) |
     | `Command Palette` |  | window: window | Searches for and runs any app command by name. | [Getting started](ourplancore-start.md) |
     | `DeepSeek API key` |  | window: window | Buttons: Save and start, Later. |  |
+    | `DFL \| A:G` |  | window: window | The DFL window for an A:G workbook: wall sheathing system, materials and Frame Only, with a copy of the workbook first. | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
     | `Estimating` |  | window: window | Lists all measurements in a table with a filter, a jump to the sheet, editing and row copying. | [Takeoffs tree](ourplancore-takeoffs.md) |
     | `Excel Links` |  | window: window | Lists all the job's links: cell, state, reason, action buttons. | [Export to Excel](ourplancore-excel.md) |
     | `Recover Keyboard Shortcuts` |  | window: window | Restores a broken hotkeys file from a copy or resets it to the defaults. |  |
@@ -2087,7 +2110,7 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Marker Sets` |  | window: window | Lists AI marker sets: apply the filter, rename, delete, open the JSON. | [AI and terminals](ourplancore-ai.md) |
     | `Rename Marker Set` |  | window: window | Renames the selected AI marker set in the set list. |  |
     | `Review Opening Projections` |  | window: window | Reviews the projected openings for 3D: keep, reject, save the reviewed ones. |  |
-    | `Route Instance:` |  | window: window | Buttons: Apply to this instance. | [ourplancore-groups](ourplancore-groups.md) |
+    | `Route Instance:` |  | window: window | Buttons: Apply to this instance. | [Groups](ourplancore-groups.md) |
     | `OpenAI Settings` |  | window: window | Saves or clears the OpenAI key in the user environment variables. | [AI and terminals](ourplancore-ai.md) |
     | `Import OurPlanCore into Current Job` |  | window: window | Imports another OurPlanCore job, an `.ourplan` file or a folder, into the current job. | [Jobs and saving](job-creation-storage.md) |
     | `Page Setup` |  | window: window | Opens a floating window for the sheet name and scale, with stepping through the job's sheets. | [Sheets (Pages)](ourplancore-pages.md) |
@@ -2100,10 +2123,11 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Choose Sheet Overlay Candidate` |  | window: window | Picks a sheet to overlay and opens the check, the source or the alignment editing right away. |  |
     | `Takeoff Folder Properties` |  | window: window | Edits the takeoff folder properties: default color, price and notes for new takeoffs. | [Takeoffs tree](ourplancore-takeoffs.md) |
     | `Trace Walls Inside Area` |  | window: window | Traces the walls inside the selected area as linear measurements by thickness and minimum length. | [Snap and tracing](ourplancore-snap-trace.md) |
+    | `A:G - Rules` |  | window: window | The window of rules and cell addresses of an A:G workbook, global or for the job; the existing and demo folder names too. | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
     | `Job Is Already Open` |  | window: window | Warns that the job is already open and offers to view it, retry or take it over. | [Jobs and saving](job-creation-storage.md) |
     | `Open Project` |  | window: window | Picks a job: job folders, open, create from PDF or empty. | [Jobs and saving](job-creation-storage.md) |
 
-??? note "window (built in the main window code) (11)"
+??? note "window (built in the main window code) (14)"
 
     | Function | Key | Where in the interface | What it does | Details |
     | --- | --- | --- | --- | --- |
@@ -2114,8 +2138,11 @@ Total entries: 1139. With a detail page: 1001. No page yet: 24. Internal entries
     | `Sheet Overlay Transform` |  | window: window (built in the main window code) | Sets the shift, scale and rotation of the overlaid sheet precisely with numbers. |  |
     | `Takeoff Item Properties` |  | window: window (built in the main window code) | Edits the takeoff properties: name, joist layout, pitch, Count look, color, price and notes. | [Measuring tools](ourplancore-tools.md) |
     | `Split Selected Takeoffs` |  | window: window (built in the main window code) | Splits the selected takeoffs across all sheets: each section separately or by sheet. | [Editing and snaps](ourplancore-editing.md) |
-    | `Create Takeoff From Template` |  | window: window (built in the main window code) | Creates a takeoff or a takeoff tree from a saved template. |  |
+    | `Excel: detected templates` |  | window: window (built in the main window code) | Appears when several A:G workbooks are open: pick the workbook for this building and press Link. | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
+    | `A:G` |  | window: window (built in the main window code) | The A:G panel in the right panel: building, workbook, cell preview, Fill and link, rules. | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
+    | `Create Takeoff From Template` |  | window: window (built in the main window code) | Creates a takeoff or a takeoff tree from a saved template. | [Takeoff templates](ourplancore-templates.md) |
     | `Add Template Preset` |  | window: window (built in the main window code) | Adds a new takeoff template preset to the template list. |  |
     | `Edit Template Preset` |  | window: window (built in the main window code) | Edits the name and contents of the selected takeoff template preset. |  |
+    | `Template Destination:` |  | window: window (built in the main window code) | The window of a template preset's own folder: a path inside the building with floor placeholders. | [Takeoff templates](ourplancore-templates.md) |
     | `Workspace conflicts` |  | window: window (built in the main window code) | Shows job version conflicts between the workspace computers. |  |
 

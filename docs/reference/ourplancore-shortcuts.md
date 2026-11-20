@@ -18,6 +18,7 @@
 | ++f1++ | шпаргалка клавиш |
 | ++ctrl+shift+p++ | Command Palette: любая команда по имени |
 | ++f++ | Fit: лист целиком |
+| ++ctrl+f++ | поиск текста PDF на листе, галка `All sheets` ищет по всем листам; в строке поиска ++enter++ / ++shift+enter++ следующее / предыдущее, ++esc++ закрыть ([поиск текста](ourplancore-pages.md#find)) |
 | ++ctrl+plus++ / ++ctrl+minus++ | зум; колесо мыши с шагом из `Settings > Defaults` |
 | ++b++ потом ++k++ | Add Bookmark (последовательность, до 0.9 с между нажатиями) |
 | ++minus++ | свернуть деревья Pages и Takeoffs |

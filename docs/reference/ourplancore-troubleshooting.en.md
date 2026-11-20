@@ -25,6 +25,8 @@ Symptom, cause and what to do, for OurPlanCore 3.0. You need it when the app doe
 | A Count on a W sheet landed in `walls/...` | that is the default | place holdowns on an S sheet or add a name rule |
 | A new takeoff is not created, a message about root | the green dot points to a deleted folder | click the red dot and pick the building again |
 | A pasted copy landed in a different subfolder | the `Copies keep their source folders` checkbox | turn it on or off in `Settings > Sheet Takeoff Routing`, check the `Root:` line in the paste dialog |
+| A template takeoff is not created, the status asks for a W, F or S dot | the sheet has no floor dot and the preset goes to a floor folder | set a W, F or S dot ([Takeoff templates](ourplancore-templates.md#routing)) |
+| Takeoffs drawn without a dot landed in the general folder | the sheet dot was not set | set the dot and paste them again as New takeoffs ([paste by route](ourplancore-templates.md#paste-route)) |
 
 The rules explained: [Takeoff routing](ourplancore-routing.md); which sheet carries which kind of work and copies for shear: [Split by sheets](ourplancore-split-by-sheets.md); several buildings: [Multiple buildings](ourplancore-buildings.md).
 
@@ -106,6 +108,8 @@ All terminal panel messages and what to do with them: [AI console, if the termin
 | In Acrobat the points or the joist area do not move | that is how it is, only lines, areas and labels move | [what moves](ourplancore-pdf.md#adobe) |
 | The link icon is yellow or red, the cell did not update | the link is waiting or broken, the reason is in the icon tooltip | [Link to Excel states](ourplancore-excel.md#link-states) |
 | After editing a measurement the number appeared in someone else's `J:L` row | Auto Link linked it as `Probable`: the same number was there | `Unlink` on the takeoff, fix the number in the cell by hand: [when Probable is wrong](ourplancore-excel.md#auto-link) |
+| A:G workbook: nothing was written | a takeoff without a floor or scale, the workbook is not connected, or names do not follow the pattern | the status names the first reason, the full list is in the A:G panel (`XL`): [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md#errors) |
+| ++ctrl+f++ finds nothing, the counter says `no text layer` | a scanned sheet, or a sheet rotated with the Page ribbon buttons: no PDF text | search works on a vector sheet: [text search](ourplancore-pages.md#find) |
 
 ## A button or key does not work
 

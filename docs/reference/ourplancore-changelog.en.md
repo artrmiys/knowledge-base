@@ -1,6 +1,38 @@
 # OurPlanCore - what's new
 
-This page lists what went into OurPlanCore 3.0: the new 3.0 releases first, below them what accumulated in builds 2.2.6-2.2.42. You need it to see which feature was missing in an older version and where to read about it. Releases 3.0.4-3.0.26 are not written up here yet.
+This page lists what went into OurPlanCore 3: the newest release on top, below that what accumulated in builds 2.2.6-2.2.42. You need it to see which feature was missing in an older version and where to read about it. Releases 3.0.4-3.0.26 are not written up here yet.
+
+## 3.4.2 (11/20/2026)
+
+- **The `RL` button** on the XL strip for `TemplateCom.xlsm`: lines `ridge`, `roof to wall`, `hip 6 8`, `valley 6 6` from any folder of the building. Ridge and roof to wall go as total LF into `Ridge Line` and `Roof to wall Line`, every hip and valley line as a row of the Hips and Valleys tables: length in plan, Slope A, Slope B, Dpth 12, Qnt. One number in the name means both sides. Also part of `ALL`; the `Roof lines in ALL` checkbox and the depth are in `Settings > Excel Actions`. [Roof in COM](ourplancore-excel.md#rl)
+- Lite 3.4.2 is in Dropbox since the same evening: everything from releases 3.2-3.4.2 is in Lite too. The XL strip, the A:G buttons and `RL` appear after the `Excel Strip (XL)` checkbox; the Excel block, search and templates are there right away. [Lite vs full version](ourplancore-lite.md)
+
+## 3.4.1 (11/20/2026)
+
+- An A:G workbook reads walls with the height in brackets: `ext 2x6 10.67 (10.48)` writes the wall height from the brackets, 10.48. Before, such walls were skipped and `SEL` on them wrote nothing. `ext 2x6 9` writes 9, as before. [Floor and name](ourplancore-excel-ag.md#names)
+- The app names the workbook layouts only A:G, A:F and A:H (COM).
+- `SEL` warns when the selected measurements are outside the building of the connected workbook. When there is nothing to write, the status names the first reason.
+
+## 3.4 (11/20/2026)
+
+- **XL strip by layout**: by default it shows the COM buttons for `TemplateCom.xlsm`; when an A:G or A:F workbook is connected to the active building, the strip shows only `XL ALL PG SEL SF WL OP RF GB UP`. [XL strip by layout](ourplancore-excel-ag.md#strip)
+- **Cells follow rows**: rows inserted or deleted in an A:G or A:F workbook, a linked cell moves with its row, a new one is found by the clean template. A cell whose place is unclear is not written, the app names it. [Inserted rows](ourplancore-excel-ag.md#rows)
+- **A chain** on takeoffs whose number sits in an A:G cell, as with `Link to Excel`. The Excel block's chain takes the worst link state and shows `N links, M to check`. [The chain on takeoffs](ourplancore-excel-ag.md#chain)
+
+## 3.3 (11/20/2026)
+
+- **Text search, ++ctrl+f++**: a search box over the sheet, matches highlighted, ++enter++ next, ++shift+enter++ previous, the `All sheets` checkbox lists the sheets. The PDF's own text is searched, scans are not. [Text search](ourplancore-pages.md#find)
+- **The Excel block** in the upper right corner of the window: which DFL workbook is open and its layout A:G, A:F or A:H. `Connect` connects the workbook to the building with the green dot, without a dot to the whole job. The app fills the old A:F workbook (`1.Template.xls`) the same way as A:G. [Excel block](ourplancore-excel-ag.md#block)
+- **The Existing / Reconstruction set**: the Residential set with a `Phase:` row New, Existing, Demo; Existing and Demo put new takeoffs into the building's `existing` or `demo` folder. [Existing / Reconstruction](ourplancore-templates.md#phase)
+- Floors the A:G workbook has no block for (3rd, 4th) are skipped with a note, the rest is written. The A:G panel became a tab of the right panel.
+- **The `Groups` button is gone from the bottom strip**: groups through a right-click on the sheet, `Groups`, or the palette ++ctrl+shift+p++. [Groups](ourplancore-groups.md)
+
+## 3.2 (11/20/2026)
+
+- **A template follows the sheet dot**: a takeoff from a preset goes to the floor folder of the W, F or S dot (`ext 2x6 x` with dot W 2 to `walls/2nd floor walls`). No floor dot: the app asks you to set it. A preset can have its own folder: right-click, `Destination Folder...`; an Area preset can be marked `Joist Area`. [Takeoff templates](ourplancore-templates.md#routing)
+- **The Residential set** in the Templates tab: 77 takeoffs from OurPDF with name, color and folder. Replace `x` in the name with the number: `ext 2x6 x` becomes `ext 2x6 9`. [Sets](ourplancore-templates.md#sets)
+- **Paste by route**: New takeoffs pasted from the general folder (the Takeoffs root or directly a building folder) onto a sheet with a dot go where a measurement drawn on that sheet would go. [Forgot the dot](ourplancore-templates.md#paste-route)
+- **A:G workbook**: the app fills a residential workbook itself and links the cells to takeoffs: the A:G buttons on the XL strip, the A:G panel with a preview, `Fill and link`, `DFL: Sheathing / Frame Only`, `Auto Excel` per building. [Excel: workbooks A:G, A:F and A:H](ourplancore-excel-ag.md)
 
 ## 3.1 (11/17/2026)
 

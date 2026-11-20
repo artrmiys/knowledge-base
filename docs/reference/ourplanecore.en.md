@@ -35,12 +35,12 @@ This section describes **OurPlanCore Lite**, the build estimators have: no AI mo
 
 | # | Area | What is there | Details |
 | --- | --- | --- | --- |
-| 1 | Command ribbons | `Main`, `Page`, `Annotation`, `PDF Output`, `Viewport`, `Display`; below them the mode row `Main View`, `Settings` and the manager tabs (visible when their modules are on) | [Getting started](ourplancore-start.md) |
+| 1 | Command ribbons | `Main`, `Page`, `Annotation`, `PDF Output`, `Viewport`, `Display`; below them the mode row `Main View`, `Settings` and the manager tabs (visible when their modules are on); in the upper right corner the Excel block: which DFL workbook is open, `Connect` | [Getting started](ourplancore-start.md), [Excel block](ourplancore-excel-ag.md#block) |
 | 2 | Pages panel | tree of folders and sheets, buttons `+ New`, `Setup`, `Name`, `Scale`, `Name+Scale`, search; sub-tabs `PDF Layers`, `Overlay`, `Bookmarks` | [Sheets](ourplancore-pages.md) |
 | 3 | Sheet | tabs of open sheets and the drawing itself; under the Scale header the W/F/S/U dots and the crop lock | [Sheets](ourplancore-pages.md), [Tools](ourplancore-tools.md) |
 | 4 | Takeoffs panel | green and red root dots, the active takeoff row with `Record`, `Total`, `New Item`, tabs `Takeoffs`, `Estimating`, `Templates` | [Takeoffs tree](ourplancore-takeoffs.md), [Multiple buildings](ourplancore-buildings.md) |
 | 5 | Bottom tool strip | row 1: `Pan`, `Select`, `Scale`, `Ruler`, `Count`, `Line`, `Area`, `J Area`, `Beam`, `Open`, `Cut`, `Snap`, `Ortho`, `Box`; row 2: `Transform`, `Scale: 1:N`, `Presets`, `Fit` | [Tools](ourplancore-tools.md), [Editing and snaps](ourplancore-editing.md) |
-| 6 | XL strip | Excel export buttons: `ALL`, `LG`, `SF`, `WL` ... `ST`; next to them the `>_` button of the AI console (full version only). In Lite the strip is off until `Excel Strip (XL)` is checked in `Settings > Modules`; without it Excel goes through the buttons at the bottom (`Excel`, `Value`, `Link to Excel`) | [Export to Excel](ourplancore-excel.md#lite), [XL strip](ourplancore-excel.md#xl), [AI console](ourplancore-ai-console.md) |
+| 6 | XL strip | Excel export buttons: `ALL`, `LG`, `SF`, `WL` ... `ST`; when an A:G or A:F workbook is connected to the building, the buttons `XL ALL PG SEL SF WL OP RF GB UP`; next to them the `>_` button of the AI console (full version only). In Lite the strip is off until `Excel Strip (XL)` is checked in `Settings > Modules`; without it Excel goes through the buttons at the bottom (`Excel`, `Value`, `Link to Excel`) | [Export to Excel](ourplancore-excel.md#lite), [XL strip](ourplancore-excel.md#xl), [A:G workbooks](ourplancore-excel-ag.md#strip), [AI console](ourplancore-ai-console.md) |
 | 7 | Status bar | `<sheet>`, `Scale:`, `Zoom:`, `Mode:`, `Takeoff: ...`, `Route: W 1st floor`, `Save: Saved hh:mm:ss`, the last command's message | [Jobs and saving](job-creation-storage.md) |
 
 The `Takeoff:` field shows where the next measurement will go, `Save:` shows whether the job is saved. These two are worth checking more often than the rest.
@@ -65,7 +65,9 @@ Pages in this section have short clips, 10-20 seconds each, recorded in the app.
     - [Takeoffs tree](ourplancore-takeoffs.md): new takeoff, Record, copying, search
     - [Multiple buildings](ourplancore-buildings.md): a folder per building, green and red dots, a workbook and PDF per building
     - [Names and auto-routing](takeoff-naming.md): why a takeoff landed in this folder
-    - [Export to Excel](ourplancore-excel.md): Excel and Value, Link to Excel, Auto Link, TemplateCom template; the XL strip (turned on in Settings in Lite)
+    - [Takeoff templates](ourplancore-templates.md): Residential and Existing / Reconstruction, a takeoff by the sheet dot
+    - [Export to Excel](ourplancore-excel.md): Excel and Value, Link to Excel, Auto Link, TemplateCom template; the XL strip (turned on in Settings in Lite), the RL button
+    - [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md): the Excel block, Connect, the app fills a residential workbook itself
     - [PDF and delivery](ourplancore-pdf.md): Export PDF, PDF Output, Preview, editing in Adobe
 
 -   **Advanced**
@@ -122,7 +124,7 @@ Pages in this section have short clips, 10-20 seconds each, recorded in the app.
 4. **Measurements by scope.** One scope per pass over the sheet: walls `L`, openings `O`, areas `A`, joists `J`, beams `B`, posts and holdowns `P`. `Space` continues the selected takeoff. [Tools](ourplancore-tools.md), takeoff order in the [workflow](../start/workflow.md)
 5. **Takeoff names.** The name carries the numbers for Excel: `ext 2x6 9.09`, `4.3x7.8 d`, `rf 6`, `eve 24 main`. A new takeoff goes into a folder by itself, based on the sheet dot and the name. [Names and auto-routing](takeoff-naming.md), [name formats](../start/takeoff-structure.md)
 6. **Check.** The `Estimating` tab, `Total` on a takeoff, the sheet legend (`Organize > Sort Sheet Legend by Key`), `H` hides finished work, `Delete Empty` removes empty takeoffs. [Tree](ourplancore-takeoffs.md)
-7. **Excel.** Open the building's workbook made from `TemplateCom.xlsm` (the `templates` folder in Dropbox), click a cell, select a takeoff or folder in Takeoffs and press `Excel` or `Value` at the bottom; a number that should follow the measurement goes in with the `Link to Excel` button; run the calculation from the `J:L` list with the E-Wood tab buttons in Excel. The XL strip does the same section by section (`ALL`, the `LG` legend); in Lite turn it on first with the `Excel Strip (XL)` checkbox in `Settings > Modules`. [Export to Excel](ourplancore-excel.md#lite), [DFL workbook](dfl-overview.md), [E-Wood tab](ewood-tab.md#calculate)
+7. **Excel.** Open the building's workbook made from `TemplateCom.xlsm` (the `templates` folder in Dropbox), click a cell, select a takeoff or folder in Takeoffs and press `Excel` or `Value` at the bottom; a number that should follow the measurement goes in with the `Link to Excel` button; run the calculation from the `J:L` list with the E-Wood tab buttons in Excel. The XL strip does the same section by section (`ALL`, the `LG` legend); in Lite turn it on first with the `Excel Strip (XL)` checkbox in `Settings > Modules`. [Export to Excel](ourplancore-excel.md#lite), [DFL workbook](dfl-overview.md), [E-Wood tab](ewood-tab.md#calculate). A residential (A:G) workbook: `Connect` in the Excel block, then `ALL` on the XL strip ([Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md#fill))
 8. **PDF and delivery.** `Ctrl+S`, hide what is not needed (`H`, Hide mask), `PDF Output > Preview`, then `Main > Export`: only sheets with measurements, a separate PDF per building. Then the processed xlsx and `Changes.txt` for a revision. [PDF and delivery](ourplancore-pdf.md), [delivery](../start/workflow.md)
 
 ## What changed since mid-August 2026 { #whats-new }
@@ -144,6 +146,9 @@ If you worked in a version from before mid-August, here is what changed in every
 | details were hunted down sheet by sheet | `Crop to Sheet` collects details onto a clean sheet, the `Hide` mask removes the rest | [Sheets: advanced](ourplancore-sheets-advanced.md) |
 | sheet names were checked one by one | `Name+Scale` for the whole set; in the full version also OCR of scans, title block reading by an AI model, `Crop Hints` | [Sheets](ourplancore-pages.md), [Managers](ourplancore-managers.md#sheet-manager) |
 | shortcuts were hard-coded | `Settings > Keyboard Shortcuts` editor, shortcuts work with the Russian keyboard layout | [Keyboard shortcuts](ourplancore-shortcuts.md) |
+| a mark or a word was hunted down by eye, sheet by sheet | ++ctrl+f++ finds PDF text on the sheet, the `All sheets` checkbox on every sheet | [Sheets: text search](ourplancore-pages.md#find) |
+| residential takeoffs were typed by hand | the `Residential` set in the Templates tab: a takeoff with name, color and floor folder from the sheet dot | [Takeoff templates](ourplancore-templates.md) |
+| a residential workbook was filled by hand | the Excel block, `Connect`, the app writes the A:G workbook itself and links the cells | [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md) |
 | AI help only through crops | in the full version, Claude and Codex terminals in the window (`>_`), Agent Bridge, a shared Workspace for two computers | [AI console](ourplancore-ai-console.md), [Workspace](ourplancore-workspace.md) |
 
 ## Where the old sections moved { #tools }

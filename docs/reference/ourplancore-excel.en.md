@@ -2,6 +2,8 @@
 
 This page covers how to move numbers from the Takeoffs tree into the DFL workbook. In Lite these are the `Excel` and `Value` buttons at the bottom left, a permanent link from a takeoff to a cell with `Link to Excel`, `Auto Link` for the whole DFL, resetting links, and `Export > Export Excel` to a file. The XL strip to the right of the sheet, which writes sections into `TemplateCom.xlsm` and runs the workbook macros by itself, is off by default in Lite and is turned on with a checkbox in `Settings > Modules`; it is described at the end of the page ([XL strip](#xl)). You need it after measuring, before working in the DFL.
 
+Since 3.3 the upper right corner of the window has the Excel block: it shows which DFL workbook is open, its layout (A:G, A:F or A:H) and whether it is connected to the building. The app fills A:G and A:F workbooks itself, without macros: [Excel: workbooks A:G, A:F and A:H](ourplancore-excel-ag.md). Since 3.4.2 the `RL` button writes the roof into `TemplateCom.xlsm` ([below](#rl)).
+
 ## Excel in Lite { #lite }
 
 | What | Where | What it does |
@@ -11,6 +13,7 @@ This page covers how to move numbers from the Takeoffs tree into the DFL workboo
 | `Link to Excel` | next to `Value` | the number of one takeoff into a cell; after that the cell updates by itself ([below](#link)) |
 | `Auto Link` | next to `Link to Excel` | link takeoffs to the `J:L` list of a DFL workbook in one click ([below](#auto-link)) |
 | `Export > Export Excel` | the `Export` menu of the Takeoffs panel | export of the tree to an `.xlsx` file, columns J/K/L from row 10 |
+| the Excel block, `Connect` | upper right corner of the window | which DFL workbook is open and whether it is connected to the building ([Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md#block)) |
 
 These buttons do not run the workbook macros. Run the calculation on the exported `J:L` list (areas, walls, openings, eaves) in Excel with the E-Wood tab buttons ([Calculation from takeoffs](ewood-tab.md#calculate)), or turn on the XL strip: it runs the macros itself ([XL strip](#xl)). Make the building workbook from the template in the `templates` folder of the shared Dropbox folder ([TemplateCom template](#template)).
 
@@ -214,15 +217,17 @@ OurPlanCore Lite has the same button, menu, window and Settings section. [OurPDF
 ## XL strip: the Excel Strip (XL) module { #xl }
 
 !!! info "In Lite the strip is turned on with a checkbox"
-    In OurPlanCore Lite the XL strip is off by default. To turn it on: `Settings > Modules`, check `Excel Strip (XL)` (the `Excel Integration` checkbox is needed too; it is on by default), then `Apply` or `Save global default`. You get the XL strip to the right of the sheet, the `XLS` button on the right command strip and the `Settings > Excel Actions` and `Excel Rules` sections. Uncheck it and all of that hides again. Lite has no `Create Project Excel Workbook` command: take the template from the `templates` folder in Dropbox ([TemplateCom template](#template)). How the versions differ: [Lite vs full version](ourplancore-lite.md).
+    In OurPlanCore Lite the XL strip is off by default. To turn it on: `Settings > Modules`, check `Excel Strip (XL)` (the `Excel Integration` checkbox is needed too; it is on by default), then `Apply` or `Save global default`. You get the XL strip to the right of the sheet, the `XLS` button on the right command strip and the `Settings > Excel Actions` and `Excel Rules` sections. The same checkbox brings the A:G and A:F workbook buttons and the `RL` button. Uncheck it and all of that hides again. Lite has no `Create Project Excel Workbook` command: take the template from the `templates` folder in Dropbox ([TemplateCom template](#template)). How the versions differ: [Lite vs full version](ourplancore-lite.md).
 
 The XL strip is a vertical strip of buttons to the right of the sheet. It is shown by the `Excel Strip (XL)` module in `Settings > Modules`: on by default in the full version, off in Lite. The strip also needs the `Excel Integration` module (on in both versions), which shows the `Excel`, `Value`, `Link to Excel` and `Auto Link` buttons. If the strip is not visible, check both checkboxes first.
+
+Below are the COM buttons for `TemplateCom.xlsm` (A:H): the strip shows them by default. If an A:G or A:F workbook is connected to the active building, the strip shows `XL ALL PG SEL SF WL OP RF GB UP` instead ([XL strip by layout](ourplancore-excel-ag.md#strip)).
 
 <!-- DEMO: d-excel-xl -->
 
 <figure markdown>
   ![XL strip buttons, labelled](../assets/images/ourplancore/v3/excel-strip.svg)
-  <figcaption markdown="span">Top of the strip: `ALL` and `LG`, below them the wall and area buttons, then framing starts (`FR`). In a short window the strip scrolls with the mouse wheel down to the lower framing buttons. Each button's tooltip says what it does.</figcaption>
+  <figcaption markdown="span">Top of the strip: `ALL` and `LG`, below them the wall, area and roof buttons (`RL` after `E/R`), then framing starts (`FR`). In a short window the strip scrolls with the mouse wheel down to the lower framing buttons. Each button's tooltip says what it does.</figcaption>
 </figure>
 
 <figure markdown>
@@ -232,7 +237,7 @@ The XL strip is a vertical strip of buttons to the right of the sheet. It is sho
 
 ### What you need before pressing
 
-- [ ] Excel has the building workbook open, made from `TemplateCom.xlsm` (a copy of the template from the `templates` folder in Dropbox), macros enabled. The app looks for an open `TemplateCom.xlsm` workbook; if there is none, it takes the active macro-enabled workbook (`.xlsm`) that has a `Detailed Frame List` worksheet.
+- [ ] Excel has the building workbook open, made from `TemplateCom.xlsm` (a copy of the template from the `templates` folder in Dropbox), macros enabled. The app looks for an open `TemplateCom.xlsm` workbook; if there is none, it takes the active macro-enabled workbook (`.xlsm`) that has a `Detailed Frame List` worksheet. Since 3.3 the workbook can be connected to the building with `Connect` in the Excel block: the buttons then write into it ([Connect](ourplancore-excel-ag.md#connect)).
 - [ ] The `Excel Integration` and `Excel Strip (XL)` modules are on (`Settings > Modules`; in Lite `Excel Strip (XL)` is off by default).
 - [ ] **One** building (a folder with roots) or one export folder (`walls`, `sqfts`...) is selected in the Takeoffs tree. For `ALL` a selection from two buildings is not accepted ([multiple buildings](ourplancore-buildings.md#excel)).
 - [ ] The `LG` legend is filled with the job's beam, post and header codes (otherwise the workbook keeps codes instead of sizes).
@@ -253,7 +258,7 @@ You need: the list above.
 
 Result: the building workbook is filled; if you fix a measurement in the app, repeat the relevant button, not the whole `ALL`.
 
-`ALL` in order: `UN`, `SF`, `WL` (right after it `SH` and `SW`), `GB`, `TH`, `PP`, `E/R`, `OP`, `SHF`, then all of framing (`FR`), and at the end `BL` (off in `ALL` by default). What goes into `ALL` is set in `Settings > Excel Actions`.
+`ALL` in order: `UN`, `SF`, `WL` (right after it `SH` and `SW`), `GB`, `TH`, `PP`, `E/R`, `OP`, `SHF`, `RL`, then all of framing (`FR`), and at the end `BL` (off in `ALL` by default). What goes into `ALL` is set in `Settings > Excel Actions`.
 
 ### XL strip buttons: reference { #buttons }
 
@@ -269,6 +274,7 @@ The general scheme: the branch takeoffs are written to the `J:L` work zone of th
 | `TH` | `trussheel` | `J:L`, `A2_SQFT_calc` |
 | `PP` | `parapets` | `J:L`, `A4_Parapet`: three numbers from the tail of the name `prpt 6.4 5.3 0.5` |
 | `E/R` | `eves rakes` | `J:L`: eaves by descending LF, then rakes; `A6_Eve_Rakes` |
+| `RL` | lines `ridge`, `roof to wall`, `hip 6 8`, `valley 6 6` from any folder of the building | the Roof and Soffits block: LF into `Ridge Line` and `Roof to wall Line`, rows of the Hips and Valleys tables; no macro ([below](#rl)) |
 | `OP` | `openings/<floor>` | the zone from `Z158` by floor; for each floor `C_SumNearWindowValues`, then `A5_Openings`: headers by width buckets and flashing. The name must start with the size `WxH`, otherwise the takeoff is skipped with a warning |
 | `SH` | the sheathing text from column J or the `wall sheathing = ...` row from `LG` | `A7_walls_sheathing`: keeps one sheathing system (Zip, Ply, OSB), removes the extra rows; in `ALL` it runs right after `WL` |
 | `SW` | `shear walls/<floor>/shear` and `.../holdowns` | `J:L`; a Shear Walls row (interior; exterior ones take wall sheathing) and one Holdowns row for each holdown in the floor's wall block |
@@ -278,6 +284,43 @@ The general scheme: the branch takeoffs are written to the `J:L` work zone of th
 
 ??? note "BL separate from ALL"
     The balcony block macro writes formulas in localized notation and is built for the Russian-language Excel interface; that is why it is off in `ALL` and is run with the `BL` button. It is turned on in `Settings > Excel Actions`. What the blocks look like: [Balcony, porch and holdown blocks](dfl-blocks.md).
+
+### Roof in COM: the RL button { #rl }
+
+Why: ridge, roof to wall, hips and valleys into the Roof and Soffits block of a `TemplateCom.xlsm` workbook with one button. Since version 3.4.2.
+You need: the building workbook from `TemplateCom.xlsm` open or connected (`Connect`), roof lines drawn with Line and named as in the table, a scale on the sheet.
+
+| Takeoff name | What it is | Where `RL` writes it |
+| --- | --- | --- |
+| `ridge` | ridge | total LF into cell P of the `Ridge Line` row |
+| `roof to wall` | roof meeting a wall | total LF into cell P of the `Roof to wall Line` row |
+| `hip 6 8` | hip: slope of side A 6, of side B 8 | a row of the Hips table |
+| `valley 6 6` or `valley 6` | valley; one number means both sides | a row of the Valleys table |
+
+A slope can also be written as `6/12`. The template name `hip x x` without numbers is not written: the app warns `has no slopes; name it like 'hip 6 8'`.
+
+1. Draw the roof lines with the Line tool: every hip and every valley as its own measurement, from the start to the end of the line. Any folder inside the building; in the Residential template it is `roof lines`.
+2. Select the building folder (the root) in Takeoffs, not a subfolder.
+3. Press `RL` on the XL strip; the button sits after `E/R`.
+4. Read the status: `Roof lines: ridge 40 LF, roof to wall 12 LF, 3 hip line(s) in 2 row(s), ...` and the warnings.
+5. Check the Roof and Soffits block and save the workbook in Excel.
+
+Result: ridge and roof to wall are written as total LF, every distinct hip and valley line took a row of its table. `RL` is part of `ALL` too (after `SHF`, before framing).
+
+What goes into a row of the Hips and Valleys tables:
+
+| Column | What `RL` writes |
+| --- | --- |
+| O | the line's length in plan, ft; the template computes the length along the slope |
+| R | Slope A |
+| S | Slope B |
+| T | Dpth, depth in inches; 12 by default |
+| U | Qnt: how many identical lines, with the same length and slopes |
+
+- The rows are found by their labels in column O (`Ridge Line`, `Roof to wall Line`, `Hips total`, `Valleys total`), so inserted rows do not get in the way.
+- A repeated `RL` replaces its rows; rows of an earlier export that are no longer needed go back to the template's empty row.
+- A table that gets no lines at all is left as it is.
+- Settings: `Settings > Excel Actions`, the walls extras block: the `Roof lines in ALL` checkbox (on) and the `Hip / valley depth (in)` field (12).
 
 ### Framing { #framing }
 
@@ -325,7 +368,7 @@ Why: a different workbook, different tree folders or a different `ALL` set witho
 
 Result: the XL strip buttons work by the new rules. **Use global for this job** removes the job rules; **Reset built-in** loads the built-in rules as a draft (saved with the buttons in step 4).
 
-The section has four blocks: `Excel macro actions`, `Floor folder matching`, `Framing folders - Excel blocks`, `Walls extras: sheathing, shear walls, shaft, units, balconies`.
+The section has four blocks: `Excel macro actions`, `Floor folder matching`, `Framing folders - Excel blocks`, `Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines`.
 
 ??? note "Fields of all four blocks"
     | Block | What is in it |
@@ -333,13 +376,13 @@ The section has four blocks: `Excel macro actions`, `Floor folder matching`, `Fr
     | `Excel macro actions` | for the selected button: `Workbook`, `Worksheet`, `Takeoffs folder aliases` (which tree folders it reads), `VBA macro`, the columns `Scan start column`, `Scan end column`, `Write start column`, `First scan row`, `Blank rows between blocks`, `Output units`, `Per-floor VBA first`, `Row order`, the cleanup macro `After VBA` with the range `After range` (for example `B_DeleteZeroRowsOnlyIn_AtoH`), `Always keep rows` (rows the cleanup does not touch), `Cleanup stops at`, the checkbox `Insert numeric floor group rows (0-5) before the takeoff rows` |
     | `Floor folder matching` | floor folder words for `Floor 0` ... `Floor 5`: by default `0, basement, bsmt`, `1, 1st, first`, `2, 2nd, second` and so on up to `5, 5th, fifth` |
     | `Framing folders - Excel blocks` (in the app the words are separated by an arrow) | `Include framing export in ALL`, `Framing root aliases`, `Pair joists up to (ft)` (default 7, 0 turns doubled stock off), `Add Extra joists of the same size and length to the regular joist row`, `Add a framing list the workbook lacks (6th floor, balcony) from the nearest floor list`, the floor and category rule tables, the checkbox for running the details macro |
-    | `Walls extras: sheathing, shear walls, shaft, units, balconies` | checkboxes `Units in ALL`, `Sheathing in ALL`, `Shear walls in ALL`, `Shaft block in ALL`, `Balconies in ALL`; fields `Sheathing VBA`, `Units table at` (the units table cell, default `AM3`), `Shear root folders`, `Holdown folders`, `Balcony area names`, `Porch area names` |
+    | `Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines` | checkboxes `Units in ALL`, `Sheathing in ALL`, `Shear walls in ALL`, `Shaft block in ALL`, `Balconies in ALL`, `Roof lines in ALL`; fields `Sheathing VBA`, `Units table at` (the units table cell, default `AM3`), `Shear root folders`, `Holdown folders`, `Balcony area names`, `Porch area names`, `Hip / valley depth (in)` (the Dpth depth for `RL`, default 12) |
 
 Overview of all Settings sections: [Settings](ourplancore-settings.md).
 
 ## Common mistakes { #errors }
 
-The first rows of the table are XL strip messages (in Lite, once the strip is turned on), then come the `Link to Excel` and `Auto Link` messages.
+The first rows of the table are XL strip messages (in Lite, once the strip is turned on), then come the `Link to Excel`, `Auto Link` and `RL` messages. Messages of the Excel block and of A:G workbooks: [Workbooks A:G, A:F, A:H](ourplancore-excel-ag.md#errors).
 
 | Message or symptom | Cause and what to do |
 | --- | --- |
@@ -361,6 +404,11 @@ The first rows of the table are XL strip messages (in Lite, once the strip is tu
 | `An annotation takeoff has no quantity to link.` | the annotation takeoff has no quantity |
 | `The workbook is open read-only.`, `The cell is protected.` | remove read-only or the worksheet protection |
 | `Auto Link works only with a DFL...` | the active workbook is not a DFL: no `Detailed Frame List` worksheet, no word `Description` in column A, or the workbook has no macros. `Link to Excel` works on any workbook |
+| `No ridge, roof to wall, hip or valley lines in this building.` | `RL`: the selection is not the building folder, or the roof lines have other names (`ridge`, `roof to wall`, `hip 6 8`, `valley 6 6`) |
+| `Roof lines: '...' has no slopes; name it like 'hip 6 8'...` | a hip or valley has no slopes in its name (`hip x x`); add the slopes |
+| `Roof lines: '...' is not a line, skipped.`, `a line of '...' has no length (scale?), skipped.` | the takeoff is not a Line, or the sheet has no scale |
+| `Roof lines: this workbook has no Roof and Soffits block in column O...` | the workbook is not from `TemplateCom.xlsm`, or the block labels in column O were changed |
+| `Roof lines: N hip and M valley rows are needed, the tables have ...` | there are more distinct lines than rows in the template table; identical lines share one row with Qnt, check the lengths and slopes |
 
 All workbook mistakes: [Common mistakes, Excel DFL and notes](../start/common-mistakes.md#excel).
 
@@ -368,5 +416,6 @@ All workbook mistakes: [Common mistakes, Excel DFL and notes](../start/common-mi
 
 - [DFL: how the workbook works](dfl-overview.md), [Excel macros and hotkeys](excel-hotkeys.md), [Balcony, porch and holdown blocks](dfl-blocks.md)
 - [Takeoff tree and sheet names](../start/takeoff-structure.md): numbers in the name and detail codes
+- [Excel: workbooks A:G, A:F and A:H](ourplancore-excel-ag.md): the Excel block, `Connect`, the strip for A:G and A:F workbooks
 - [Multiple buildings](ourplancore-buildings.md#excel): a workbook per building
 - [Workflow: Excel DFL and notes](../start/workflow.md)

@@ -32,7 +32,7 @@
 | Quick Calculator | Quick Calculator, включён | сложить футы, дюймы и дроби без выхода из программы | [Прочее](ourplancore-extras-other.md#calculator) |
 | Detached Sheets, `Tile M2` | Detached Sheets, включён | второй монитор, два листа рядом | [Прочее](ourplancore-extras-other.md#detached) |
 | Similar по всем листам | Advanced Takeoff Tools, включён | один символ на десятках листов | [Правка и привязки](ourplancore-editing.md) |
-| Takeoff Templates | Takeoff Templates, включён | повторяющиеся заготовки позиций | [Прочее](ourplancore-extras-other.md#templates) |
+| Takeoff Templates | Takeoff Templates, включён | готовые позиции; с 3.2 наборы Residential и Existing / Reconstruction, позиция по точке листа | [Шаблоны позиций](ourplancore-templates.md), [правка пресетов](ourplancore-extras-other.md#templates) |
 | Импорт PlanSwift, Import PDF Takeoffs | без модуля | старая работа из PlanSwift или PDF с чужими аннотациями | [Прочее](ourplancore-extras-other.md#import) |
 
 ## Как включить модуль { #enable }

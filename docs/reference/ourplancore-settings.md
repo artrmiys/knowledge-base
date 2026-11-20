@@ -104,7 +104,7 @@
   <figcaption markdown="span">Auto Tree: переключатель Mode и дерево папок с позициями для `More > Auto Tree`. Page Folders, From Pages и Takeoff Templates устроены так же.</figcaption>
 </figure>
 
-Четыре редактора шаблонов с переключателем `Mode` (Auto / COM / EWP). Page Folders - папки, которые создаёт `Auto Folders`; Auto Tree - папки и позиции для `More > Auto Tree` (в COM-шаблоне `units` теперь с подпапками `1st`-`5th`); From Pages - верхние папки дерева из листов; Takeoff Templates - заготовки, которые стыкуются вкладкой Templates под Takeoffs или Pages. Правка сохраняется сразу, глобально или для проекта.
+Четыре редактора шаблонов с переключателем `Mode` (Auto / COM / EWP). Page Folders - папки, которые создаёт `Auto Folders`; Auto Tree - папки и позиции для `More > Auto Tree` (в COM-шаблоне `units` теперь с подпапками `1st`-`5th`); From Pages - верхние папки дерева из листов; Takeoff Templates - заготовки, которые стыкуются вкладкой Templates под Takeoffs или Pages (как пользоваться наборами Residential и Existing / Reconstruction: [Шаблоны позиций](ourplancore-templates.md)). Правка сохраняется сразу, глобально или для проекта.
 
 ### Blank Sheets
 
@@ -156,7 +156,7 @@ Sort A/S: таблица `Match (sheet prefix / filename keyword)` и `Target` �
   <figcaption markdown="span">Кнопки полосы XL и порядок шагов для ALL.</figcaption>
 </figure>
 
-Раздел виден, пока включён модуль `Excel Strip (XL)`: в полной версии он включён по умолчанию, в Lite его включают в Modules. Так же показывается соседний раздел Excel Rules. Список кнопок полосы XL (`Action`), последовательность для `ALL`, галка `Insert numeric floor group rows (0-5) before the takeoff rows`, слова папок этажей (`1, 1st, first`). Как пользоваться полосой - [Экспорт в Excel](ourplancore-excel.md).
+Раздел виден, пока включён модуль `Excel Strip (XL)`: в полной версии он включён по умолчанию, в Lite его включают в Modules. Так же показывается соседний раздел Excel Rules. Список кнопок полосы XL (`Action`), последовательность для `ALL`, галка `Insert numeric floor group rows (0-5) before the takeoff rows`, слова папок этажей (`1, 1st, first`). В блоке walls extras с 3.4.2 галка `Roof lines in ALL` и поле `Hip / valley depth (in)` для кнопки `RL` ([Кровля в COM](ourplancore-excel.md#rl)). Как пользоваться полосой - [Экспорт в Excel](ourplancore-excel.md).
 
 ### Project Storage
 
