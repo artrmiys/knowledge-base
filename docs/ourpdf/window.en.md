@@ -15,6 +15,7 @@ Here: what is where in the OurPDF window, from the menu to the status bar. Use i
 | `Edit` | undo and redo (with the action name, for example "Undo: Markup properties"), delete comment, legend on the sheet, rotate and mirror measurements, continue takeoff, Count, Break, P Line, Ends, edit PDF content, organize pages, crop pages, overlay a sheet, batch overlays, crop to sheet, new blank sheet, new sheet from the visible area and from a frame, select and copy text, find, find next, settings |
 | `View` | fit page, fit width, zoom in, zoom out, rotate view clockwise and counterclockwise, first, previous, next, last page, go to page, show or hide rulers, full screen |
 | `Window` | new view window of the same document, "Reset toolbar", show or hide the left and right panels, open a specific panel tab ("Right: Comments", "Panel: Layers" and so on) |
+| `PDF bundle...` | a button in the menu row to the right of `Help` (since version 1.1): separate PDFs by section from the working PDF; the same command is in the `File` menu and on the Comments tab |
 | `Help` | keyboard shortcuts (++f1++), "How everything works" (the guide as a PDF), "For AI agents", keyboard shortcuts and settings, logs folder, default PDF app, about |
 
 ## First toolbar row { #toolbar }
@@ -51,11 +52,12 @@ A narrow strip of icons at the left edge. A click opens the panel, a second clic
 
 ## Right strip { #right-rail }
 
-Icons at the right edge, as in Acrobat. The top four open a panel on the right, the bottom ones turn on tools.
+Icons at the right edge, as in Acrobat. The top ones open a panel on the right, the bottom ones turn on tools.
 
 | Button | What it does |
 | --- | --- |
 | `Legend` | measurement totals by type, color and name: select, hide, rename, keep on the sheet ([Legend](measure.md#legend)) |
+| `Template` | ready measuring tools and the link to an A:G or A:F workbook, since version 1.1 ([Template and Excel A:G, A:F](template-excel.md)) |
 | `Takeoffs` | the takeoff tree of an OurPlanCore project snapshot with quantities, search by name, a "This sheet only" checkbox. The panel shows either the legend or the takeoffs. ++f5++ collapses the panel |
 | `Comments` | a list of all markups and measurements in the document with their values; buttons `Delete`, `Measurements to Excel...`, `Save as PDF...` ([Measurement list](measure.md#list)) |
 | `Properties` | document and sheet information |

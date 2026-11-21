@@ -2,6 +2,9 @@
 
 The number of one legend row sits in one workbook cell and updates by itself when the measurements change. Here: how to link, what happens with an open and a closed workbook, the four states, [Auto Link](#auto-link) for the whole DFL, [resetting all links](#reset) and what to do before handing the workbook to the client. A regular one-time paste is described on the [Measurements](measure.md#excel) page.
 
+!!! info "A whole A:G or A:F workbook at once"
+    For the app to spread all measurements over the cells of an A:G or A:F template by itself, there are the Template panel and the XL strip (since version 1.1): [Template and Excel A:G, A:F](template-excel.md).
+
 !!! warning "One way only, from OurPDF to Excel"
     Editing a cell does not change the measurement. The app never saves an open workbook: you save it, as after a regular paste. Until you press "Link to Excel", OurPDF does not touch Excel.
 

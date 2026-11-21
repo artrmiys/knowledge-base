@@ -107,6 +107,7 @@ nav:
       - Окно программы: ourpdf/window.md
       - Измерения: ourpdf/measure.md
       - Связь с Excel: ourpdf/excel-link.md
+      - "Template и Excel A:G, A:F": ourpdf/template-excel.md
       - Комментарии и сохранение: ourpdf/comments-save.md
       - Страницы, правка, слои: ourpdf/pages-edit.md
       - Наложение листов: ourpdf/overlay.md
@@ -331,6 +332,7 @@ plugins:
             Окно программы: Program window
             Измерения: Measurements
             Связь с Excel: Excel link
+            "Template и Excel A:G, A:F": "Template and Excel A:G, A:F"
             Комментарии и сохранение: Comments and saving
             Страницы, правка, слои: Pages, editing, layers
             Наложение листов: Sheet overlay

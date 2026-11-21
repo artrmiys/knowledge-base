@@ -1,6 +1,6 @@
 # OurPDF
 
-OurPDF is an app for viewing and marking up construction drawings in PDF. The window and comments work like Adobe Acrobat, and measurements work like OurPlanCore: the same keys `R`, `L`, `A`, `J`, `X`, Box by two corners, Tab along a drawing line, cutouts from an area, and joists. This description is checked against OurPDF 1.0.0 (November 8, 2026); what changed: [What's new in 1.0](#whats-new).
+OurPDF is an app for viewing and marking up construction drawings in PDF. The window and comments work like Adobe Acrobat, and measurements work like OurPlanCore: the same keys `R`, `L`, `A`, `J`, `X`, Box by two corners, Tab along a drawing line, cutouts from an area, and joists. The current version is 1.1.0 (November 20, 2026). The main sections are checked against OurPDF 1.0.0, what is new in 1.1 is collected separately: [What's new in 1.1](#whats-new-11).
 
 <figure markdown>
   ![OurPDF window with the demo sheet open](../assets/images/ourpdf/window.png)
@@ -11,6 +11,8 @@ OurPDF is an app for viewing and marking up construction drawings in PDF. The wi
 
 - Opens PDFs in tabs, pages through them, searches text, shows layers, bookmarks and attachments.
 - Measures lengths, polylines, areas with cutouts, joists / rafters and pieces (Count) by the sheet scale; the total shows on the sheet, in the legend, in the list and exports to Excel; a legend row can be [linked to a workbook cell](excel-link.md).
+- Fills a DFL workbook of the A:G or A:F layout by itself and keeps the numbers linked to the measurements; ready measuring tools in the Template panel ([Template and Excel A:G, A:F](template-excel.md)).
+- Makes a PDF bundle: separate PDFs by section Walls, SQFT, Roof, Framing from one working PDF.
 - Adds comments: notes, text, highlight, freehand drawing, shapes, clouds.
 - Writes markups and measurements into the PDF itself on ++ctrl+s++, like Acrobat, and before writing puts a copy of the previous file into backups.
 - Moves, rotates, deletes and extracts pages, edits sheet content (text, images, objects).
@@ -49,7 +51,7 @@ Good to know:
 ## Built-in guide { #built-in-guide }
 
 - ++f1++ or `Help > Keyboard shortcuts`: a panel with all active keys.
-- `Help > How everything works`: this same guide as a PDF, opens in a tab. All tabs, with a focus on measurements.
+- `Help > How everything works`: this same guide as a PDF, opens in a tab. All tabs, with a focus on measurements. The same file is in the shared Dropbox folder: `Office Folder\programs\Instructions\OurPDF - инструкция.pdf` (Russian), DFL workbooks are in the chapter "Excel A:G и A:F: заполнение".
 - `Help > For AI agents: driving OurPDF`: a description of the bridge Claude and Codex use to drive an open OurPDF ([AI agent control](ai.md)).
 - `Help > Keyboard shortcuts and settings`: the Settings window with a list of all keys.
 - `Help > Open logs folder`: the work log, if something went wrong.
@@ -67,6 +69,7 @@ Good to know:
     - [How to measure step by step](how-to-measure.md): walls, areas, elevations, joists, checking, editing, export
     - [Measurements](measure.md): scale, snapping, distance, line, area, Box, Tab, cutouts, joists, Count, editing points and edges, legend, list and Excel
     - [Excel link](excel-link.md): a legend row number in a workbook cell, updates by itself; Auto Link for the whole DFL, reset all links
+    - [Template and Excel A:G, A:F](template-excel.md): ready tools, measurements write themselves into an A:G or A:F workbook, XL strip, DFL Tools
 
 -   **Markups and files**
 
@@ -86,6 +89,22 @@ Good to know:
     - [AI agent control](ai.md): the bridge for Claude and Codex
 
 </div>
+
+## What's new in 1.1 { #whats-new-11 }
+
+Changes after version 1.0.1. Version 1.1.0 came out on November 20, 2026; before it there were 1.1.0-preview builds.
+
+| Version | What changed | Details |
+| --- | --- | --- |
+| 1.1.0 | the old A:F workbook (`1.Template.xls`) is filled too: the same rows as A:G, one column to the left, new openings in M, N, O. The app recognises the layout by the cells; after `XL` the status bar starts with `Excel: A:F` | [A:F](template-excel.md#af) |
+| 1.1.0 | A:F has no existing openings, opening type, joist table or framing cells: such measurements stay ordinary, the skipped list is in the XL window. DFL Tools refuse an A:F workbook | [A:F](template-excel.md#af) |
+| 1.1.0 | the app and the guide call the template A:G or A:F; the file name is written only where the file itself is meant. The version number is a plain 1.1.0, no preview | |
+| 1.1 | the Template panel on the right rail: ready `Residential` and `Existing / Reconstruction` tools with name, color and folder; `x` in the name is replaced with a height or pitch | [Template panel](template-excel.md#template) |
+| 1.1 | measurements write themselves into an A:G workbook and stay linked; the `XL ALL PG SEL SF WL OP RF GB UP` strip to the left of the legend, the W and OP dots under the legend set the floor | [How to fill](template-excel.md#fill) |
+| 1.1 | DFL Tools: OSB/Ply or ZIP sheathing, wall, roof and subfloor materials, Frame Only; a copy of the workbook before the edit | [DFL Tools](template-excel.md#dfl-tools) |
+| 1.1 | the `PDF bundle...` button in the menu row to the right of Help: separate PDFs by section Walls, SQFT, Roof, Framing from the working PDF, in `Documents\OurPDF\Bundles`, the measurements in them stay editable; whatever found no section goes to `00 Unassigned.pdf` with a `REVIEW.txt` file | |
+| 1.1 | Shift and ++f8++: the straight-line preview updates as soon as Shift is pressed or released; when dragging a point of a finished measurement, Shift keeps the direction from its previous place | [Snaps](measure.md#snap) |
+| 1.1 | legend: Shift+click selects a range of rows, Ctrl+Shift adds a range, a mouse box selects rows | [Legend](measure.md#legend) |
 
 ## What's new in 1.0 { #whats-new }
 
@@ -116,6 +135,7 @@ Changes after version 0.9.27, in order.
 | Logs | `%LOCALAPPDATA%\OurPDF\logs` (`Help > Open logs folder`) |
 | AI agent bridge | `%LOCALAPPDATA%\OurPDF\agent-bridge` |
 | OurPlanCore project snapshots | `Documents\OurPDF\Снимки` (the folder name is Russian) |
+| PDF bundles | `Documents\OurPDF\Bundles` |
 
 ## See also
 
