@@ -1,6 +1,6 @@
 # OurPDF
 
-OurPDF is an app for viewing and marking up construction drawings in PDF. The window and comments work like Adobe Acrobat, and measurements work like OurPlanCore: the same keys `R`, `L`, `A`, `J`, `X`, Box by two corners, Tab along a drawing line, cutouts from an area, and joists. The current version is 1.1.0 (November 20, 2026). The main sections are checked against OurPDF 1.0.0, what is new in 1.1 is collected separately: [What's new in 1.1](#whats-new-11).
+OurPDF is an app for viewing and marking up construction drawings in PDF. The window and comments work like Adobe Acrobat, and measurements work like OurPlanCore: the same keys `R`, `L`, `A`, `J`, `X`, Box by two corners, Tab along a drawing line, cutouts from an area, and joists. The current version is 1.1.6 (December 16, 2026). The main sections are checked against OurPDF 1.0.0, what is new in 1.1 is collected separately: [What's new in 1.1](#whats-new-11).
 
 <figure markdown>
   ![OurPDF window with the demo sheet open](../assets/images/ourpdf/window.png)
@@ -92,10 +92,14 @@ Good to know:
 
 ## What's new in 1.1 { #whats-new-11 }
 
-Changes after version 1.0.1. Version 1.1.0 came out on November 20, 2026; before it there were 1.1.0-preview builds.
+Changes after version 1.0.1. Version 1.1.0 came out on November 20, 2026; before it there were 1.1.0-preview builds. Version 1.1.6 came out on December 16, 2026.
 
 | Version | What changed | Details |
 | --- | --- | --- |
+| 1.1.6 | the order of legend rows is picked from the list under it: areas, lines, points by name; by name A-Z; by type and colour; manual order. Rows are dragged with the mouse by the dots to the right of the name | [Row order](measure.md#legend-order) |
+| 1.1.6 | legend groups, as in OurPlanCore: right-click a row, "Legend group"; a group is a block of its own | [Groups](measure.md#legend-groups) |
+| 1.1.6 | the legend on the sheet in white blocks, as in OurPlanCore; with "Keep on sheet" on, ++ctrl+s++ puts it into the PDF, Acrobat shows it the same way | [Legend in the PDF](measure.md#legend-pdf) |
+| 1.1.6 | Beam dimension ends are set apart from R dimensions, for example an arrow on beams and a tick on dimensions | [Line ends](measure.md#line-ends) |
 | 1.1.0 | the old A:F workbook (`1.Template.xls`) is filled too: the same rows as A:G, one column to the left, new openings in M, N, O. The app recognises the layout by the cells; after `XL` the status bar starts with `Excel: A:F` | [A:F](template-excel.md#af) |
 | 1.1.0 | A:F has no existing openings, opening type, joist table or framing cells: such measurements stay ordinary, the skipped list is in the XL window. DFL Tools refuse an A:F workbook | [A:F](template-excel.md#af) |
 | 1.1.0 | the app and the guide call the template A:G or A:F; the file name is written only where the file itself is meant. The version number is a plain 1.1.0, no preview | |

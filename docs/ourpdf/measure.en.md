@@ -363,7 +363,8 @@ The ends of lines and dimensions can be changed: for example, arrows, as in Acro
 | --- | --- | --- |
 | Line ends (L, perimeter) | both ends of lines and perimeters (++l++) | dot |
 | Line: dots at the bends | dots at every bend of a line, not only at the ends | on |
-| Dimension ends (R) | both ends of a dimension (++r++), and also Beam and Openings dimensions | tick |
+| Dimension ends (R) | both ends of a dimension (++r++), and also Openings dimensions | tick |
+| Beam dimension ends (B) | the dimensions Beam leaves (since version 1.1.5) | as the dimension (R) |
 | End size, % (25-400) | size of the end symbols, 100 = normal size | 100 |
 
 End styles: **dot**, **arrow, as in Acrobat**, **closed arrow**, **tick**, **square**, **diamond**, **no ends**.
@@ -518,9 +519,41 @@ Its own tab in the right panel: the icon with green rows, the top one on the rig
 | click the icon | hides or shows the takeoff in the legend scope; the icon dims, for a partly hidden takeoff it is half light |
 | the dot at the top right | hides or shows everything in the legend scope; filled while everything is shown |
 | double-click | rename: type the name, ++enter++. A click outside the box also saves, ++esc++ cancels, an empty name restores the default. ++ctrl+z++ undoes, ++ctrl+s++ writes the name into the PDF |
-| right-click | Rename, Hide or Show, Only this row, Show all |
+| right-click | Rename, Hide or Show, Only this row, Show all, Legend group |
 
 If the measurements are on another sheet (the "Entire PDF" scope), a click goes to it; if they are off screen, the view moves, the zoom does not change.
+
+### Row order { #legend-order }
+
+The list under the legend, also in Settings, "Measure and comments".
+
+| Order | How rows stand |
+| --- | --- |
+| areas, lines, points - by name (default) | areas and joists first, then lines and dimensions, then Count, then comments; each part by name, under its own heading |
+| by name A-Z | every row by name |
+| by type and colour (as before) | the order of versions before 1.1.5 |
+| manual order (drag rows) | as you placed them |
+
+How to drag a row:
+
+1. Hover over a row: six dots appear to the right of the name.
+2. Drag them up or down. A blue line shows where the row lands.
+3. Release. ++esc++ during the drag cancels it, ++ctrl+z++ afterwards brings the old order back.
+
+The legend on the sheet works the same way. The first drag switches to "manual order" by itself. If you go back to an automatic order in the list, the manual order is kept and comes back when you pick it again. Numbers in names go by value: 4/12, 9/12, 12/12. The order belongs to the takeoff across the whole PDF and is written into the file by ++ctrl+s++; a new takeoff goes to the end.
+
+### Groups { #legend-groups }
+
+<figure markdown>
+  ![The Framing group and a row being dragged](../assets/images/ourpdf/legend-groups.png)
+  <figcaption markdown="span">Floor joists and Posts in the Framing group: a block of its own in the tab and on the sheet. The Corridor row is dragged by its dots, the blue line shows it will land between Stair bay and Units.</figcaption>
+</figure>
+
+- **Right-click a row**, "Legend group": "New group…" or a group this PDF already has. Rows picked together move together. "No legend group" puts the row back in the main block.
+- A group is **a block of its own** with a heading and the number of rows, for example "Framing (2)", in the tab and on the sheet. The other rows are in the "Legend" block.
+- **Drag a row into another group's block** and it joins that group.
+- **Right-click a group heading**: rename it (the name of another group merges them) or remove the group.
+- A group belongs to the takeoff across the whole PDF: continue it on another sheet and it is in the group there too. Every action is undone with one ++ctrl+z++.
 
 ### What "hidden" means { #hidden }
 
@@ -545,7 +578,15 @@ If you answer "No" when closing the file, the visibility set after the last save
   <figcaption markdown="span">The checkbox is on, the right panel is closed: the legend sits in the corner of the sheet.</figcaption>
 </figure>
 
-The "Keep on sheet" checkbox at the bottom of the "Legend" tab. The legend stays in the corner of the sheet as a white semi-transparent panel with black text, as in OurPlanCore, in any tool. The corner is picked from a list above the checkbox, bottom left by default. Icons, the dot, clicks and the menu work there the same way as in the tab. It is an on-screen panel: it is not added to the sheet on save or print.
+The "Keep on sheet" checkbox at the bottom of the "Legend" tab. The legend stands in the corner of the sheet in white blocks with black text, as in OurPlanCore: the "Legend" block and under it one block per group. It holds the takeoffs of this sheet. The corner is picked from a list above the checkbox, bottom left by default. The dot in the heading hides and shows the measurements of this sheet. Icons, clicks, the menu and dragging work the same way as in the tab.
+
+### Legend in the PDF { #legend-pdf }
+
+- While "Keep on sheet" is on, ++ctrl+s++ puts the legend into the PDF on every sheet with measurements, looking the same. In Adobe Acrobat it is one object: it can be moved or deleted.
+- The next ++ctrl+s++ replaces it with a new one. If the legend was moved in Acrobat, OurPDF keeps it in the new place. Another corner picked in OurPDF wins.
+- Checkbox off: the next ++ctrl+s++ takes the legend out of the PDF.
+- A long legend gets smaller to fit on the sheet whole. Size: Settings, "Measure and comments", "Legend in the PDF on save: size", 2 by default, as in OurPlanCore.
+- "Save As" with editable markups writes the legend too. "Save As" burned in and password-protected PDFs do not write it yet.
 
 ## Excel: paste into an open workbook { #excel }
 
