@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1227,6 +1231,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#find" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to find text on a sheet: Ctrl+F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tabs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1426,6 +1441,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1434,6 +1477,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -2383,6 +2454,8 @@
       
         
       
+        
+      
     
     
     
@@ -2536,6 +2609,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7361,6 +7462,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#find" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to find text on a sheet: Ctrl+F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tabs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7423,7 +7535,7 @@
 
 
 <h1 id="sheets-pages">Sheets (Pages)<a class="headerlink" href="#sheets-pages" title="Link to this section">&para;</a></h1>
-<p>Here: the Pages panel, sheet folders, sorting sheets and takeoffs, names and scale across the whole set, W/F/S/U dots, visibility, tabs and separate sheet windows, sheet rotation (Page ribbon). Needed at the start of every job and when a new measurement landed on the wrong floor. Which sheet is for which kind of work: <a href="../ourplancore-split-by-sheets/">Split by sheets and routing</a>.</p>
+<p>Here: the Pages panel, sheet folders, sorting sheets and takeoffs, names and scale across the whole set, W/F/S/U dots, visibility, text search on the sheet (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span>), tabs and separate sheet windows, sheet rotation (Page ribbon). Needed at the start of every job and when a new measurement landed on the wrong floor. Which sheet is for which kind of work: <a href="../ourplancore-split-by-sheets/">Split by sheets and routing</a>.</p>
 <figure>
 <p><img alt="Pages panel" src="../../../assets/images/ourplancore/v3/pages-tree.png" />
   </p>
@@ -7812,6 +7924,21 @@ You need: the sheet open, with measurements on it.</p>
 <li>To cycle through them, choose the top menu item <strong>Next Sheet Target</strong> or the palette command <code>Next Sheet Takeoff Target</code>.</li>
 </ol>
 <p>Result: the status shows <code>Sheet takeoff target 2/5: &lt;takeoff&gt;</code>.</p>
+<h2 id="find">How to find text on a sheet: Ctrl+F<a class="headerlink" href="#find" title="Link to this section">&para;</a></h2>
+<p>Why: quickly find a mark, a detail number or a word from a schedule on the drawing (<code>garage</code>, <code>HDU5</code>, <code>W12</code>) and every sheet that has it. Since version 3.3, the same in Lite.
+You need: the sheet is open; the sheet is vector, with the PDF's own text.</p>
+<ol>
+<li>Open the sheet and press <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span>. A search box appears at the top right over the sheet.</li>
+<li>Type a word or part of a phrase. Case does not matter; a phrase is matched within one line of text.</li>
+<li>Matches are highlighted, the current one sits in the middle of the window, next to it a counter <code>2 / 5</code>. <span class="keys"><kbd class="key-enter">Enter</kbd></span> or <code>v</code> go to the next one, <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> or <code>^</code> to the previous one.</li>
+<li>To search the whole job, check <code>All sheets</code>. Below appears a list of sheets with matches: sheet name, number of matches and the line of text. A click on a line opens the sheet at its first match.</li>
+<li><span class="keys"><kbd class="key-escape">Esc</kbd></span> or <code>x</code> close the search box.</li>
+</ol>
+<p>Result: what was found is highlighted on the sheet; the status bar shows <code>Find all "garage": 3 of 14 sheets</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Scans are not searched</p>
+<p>The app searches the PDF's own text, without recognition. On a scan the counter says <code>no text layer</code>, the status <code>Find: this sheet has no PDF text layer (scanned).</code>; in the <code>All sheets</code> list such sheets are counted apart (<code>... without a text layer</code>). A sheet rotated or mirrored with the Page ribbon buttons also becomes an image and is not searched (<a href="#rotate">rotating a sheet</a>).</p>
+</div>
 <h2 id="tabs">How to open a sheet in a tab or a separate window<a class="headerlink" href="#tabs" title="Link to this section">&para;</a></h2>
 <p>Why: to keep a plan and a detail side by side, to move sheets to the second monitor.
 You need: for separate windows, the Detached Sheets module (on by default).</p>

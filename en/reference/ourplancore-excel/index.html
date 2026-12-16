@@ -13,10 +13,10 @@
       
       
       
-        <link rel="prev" href="../takeoff-naming/">
+        <link rel="prev" href="../ourplancore-templates/">
       
       
-        <link rel="next" href="../ourplancore-pdf/">
+        <link rel="next" href="../ourplancore-excel-ag/">
       
       
         
@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1227,6 +1231,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1479,6 +1511,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#rl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Roof in COM: the RL button
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#framing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1542,6 +1585,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2483,6 +2554,8 @@
       
         
       
+        
+      
     
     
     
@@ -2636,6 +2709,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7545,6 +7646,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#rl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Roof in COM: the RL button
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#framing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7624,6 +7736,7 @@
 
 <h1 id="export-to-excel">Export to Excel<a class="headerlink" href="#export-to-excel" title="Link to this section">&para;</a></h1>
 <p>This page covers how to move numbers from the Takeoffs tree into the DFL workbook. In Lite these are the <code>Excel</code> and <code>Value</code> buttons at the bottom left, a permanent link from a takeoff to a cell with <code>Link to Excel</code>, <code>Auto Link</code> for the whole DFL, resetting links, and <code>Export &gt; Export Excel</code> to a file. The XL strip to the right of the sheet, which writes sections into <code>TemplateCom.xlsm</code> and runs the workbook macros by itself, is off by default in Lite and is turned on with a checkbox in <code>Settings &gt; Modules</code>; it is described at the end of the page (<a href="#xl">XL strip</a>). You need it after measuring, before working in the DFL.</p>
+<p>Since 3.3 the upper right corner of the window has the Excel block: it shows which DFL workbook is open, its layout (A:G, A:F or A:H) and whether it is connected to the building. The app fills A:G and A:F workbooks itself, without macros: <a href="../ourplancore-excel-ag/">Excel: workbooks A:G, A:F and A:H</a>. Since 3.4.2 the <code>RL</code> button writes the roof into <code>TemplateCom.xlsm</code> (<a href="#rl">below</a>).</p>
 <h2 id="lite">Excel in Lite<a class="headerlink" href="#lite" title="Link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -7658,6 +7771,11 @@
 <td><code>Export &gt; Export Excel</code></td>
 <td>the <code>Export</code> menu of the Takeoffs panel</td>
 <td>export of the tree to an <code>.xlsx</code> file, columns J/K/L from row 10</td>
+</tr>
+<tr>
+<td>the Excel block, <code>Connect</code></td>
+<td>upper right corner of the window</td>
+<td>which DFL workbook is open and whether it is connected to the building (<a href="../ourplancore-excel-ag/#block">Workbooks A:G, A:F, A:H</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -8040,15 +8158,16 @@ You need: version 3.0.29 or newer (the same in Lite), a saved DFL workbook activ
 <h2 id="xl">XL strip: the Excel Strip (XL) module<a class="headerlink" href="#xl" title="Link to this section">&para;</a></h2>
 <div class="admonition info">
 <p class="admonition-title">In Lite the strip is turned on with a checkbox</p>
-<p>In OurPlanCore Lite the XL strip is off by default. To turn it on: <code>Settings &gt; Modules</code>, check <code>Excel Strip (XL)</code> (the <code>Excel Integration</code> checkbox is needed too; it is on by default), then <code>Apply</code> or <code>Save global default</code>. You get the XL strip to the right of the sheet, the <code>XLS</code> button on the right command strip and the <code>Settings &gt; Excel Actions</code> and <code>Excel Rules</code> sections. Uncheck it and all of that hides again. Lite has no <code>Create Project Excel Workbook</code> command: take the template from the <code>templates</code> folder in Dropbox (<a href="#template">TemplateCom template</a>). How the versions differ: <a href="../ourplancore-lite/">Lite vs full version</a>.</p>
+<p>In OurPlanCore Lite the XL strip is off by default. To turn it on: <code>Settings &gt; Modules</code>, check <code>Excel Strip (XL)</code> (the <code>Excel Integration</code> checkbox is needed too; it is on by default), then <code>Apply</code> or <code>Save global default</code>. You get the XL strip to the right of the sheet, the <code>XLS</code> button on the right command strip and the <code>Settings &gt; Excel Actions</code> and <code>Excel Rules</code> sections. The same checkbox brings the A:G and A:F workbook buttons and the <code>RL</code> button. Uncheck it and all of that hides again. Lite has no <code>Create Project Excel Workbook</code> command: take the template from the <code>templates</code> folder in Dropbox (<a href="#template">TemplateCom template</a>). How the versions differ: <a href="../ourplancore-lite/">Lite vs full version</a>.</p>
 </div>
 <p>The XL strip is a vertical strip of buttons to the right of the sheet. It is shown by the <code>Excel Strip (XL)</code> module in <code>Settings &gt; Modules</code>: on by default in the full version, off in Lite. The strip also needs the <code>Excel Integration</code> module (on in both versions), which shows the <code>Excel</code>, <code>Value</code>, <code>Link to Excel</code> and <code>Auto Link</code> buttons. If the strip is not visible, check both checkboxes first.</p>
+<p>Below are the COM buttons for <code>TemplateCom.xlsm</code> (A:H): the strip shows them by default. If an A:G or A:F workbook is connected to the active building, the strip shows <code>XL ALL PG SEL SF WL OP RF GB UP</code> instead (<a href="../ourplancore-excel-ag/#strip">XL strip by layout</a>).</p>
 <!-- DEMO: d-excel-xl -->
 
 <figure>
 <p><img alt="XL strip buttons, labelled" src="../../../assets/images/ourplancore/v3/excel-strip.svg" />
   </p>
-<figcaption>Top of the strip: <code>ALL</code> and <code>LG</code>, below them the wall and area buttons, then framing starts (<code>FR</code>). In a short window the strip scrolls with the mouse wheel down to the lower framing buttons. Each button's tooltip says what it does.</figcaption>
+<figcaption>Top of the strip: <code>ALL</code> and <code>LG</code>, below them the wall, area and roof buttons (<code>RL</code> after <code>E/R</code>), then framing starts (<code>FR</code>). In a short window the strip scrolls with the mouse wheel down to the lower framing buttons. Each button's tooltip says what it does.</figcaption>
 </figure>
 <figure>
 <video class="kb-demo" loop="loop" muted="muted" playsinline="playsinline" poster="../../../assets/images/ourplancore/demo/d-xl-scroll.png" preload="none"><source src="../../../assets/images/ourplancore/demo/d-xl-scroll.mp4" type="video/mp4"></video>
@@ -8056,7 +8175,7 @@ You need: version 3.0.29 or newer (the same in Lite), a saved DFL workbook activ
 </figure>
 <h3 id="what-you-need-before-pressing">What you need before pressing<a class="headerlink" href="#what-you-need-before-pressing" title="Link to this section">&para;</a></h3>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Excel has the building workbook open, made from <code>TemplateCom.xlsm</code> (a copy of the template from the <code>templates</code> folder in Dropbox), macros enabled. The app looks for an open <code>TemplateCom.xlsm</code> workbook; if there is none, it takes the active macro-enabled workbook (<code>.xlsm</code>) that has a <code>Detailed Frame List</code> worksheet.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Excel has the building workbook open, made from <code>TemplateCom.xlsm</code> (a copy of the template from the <code>templates</code> folder in Dropbox), macros enabled. The app looks for an open <code>TemplateCom.xlsm</code> workbook; if there is none, it takes the active macro-enabled workbook (<code>.xlsm</code>) that has a <code>Detailed Frame List</code> worksheet. Since 3.3 the workbook can be connected to the building with <code>Connect</code> in the Excel block: the buttons then write into it (<a href="../ourplancore-excel-ag/#connect">Connect</a>).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The <code>Excel Integration</code> and <code>Excel Strip (XL)</code> modules are on (<code>Settings &gt; Modules</code>; in Lite <code>Excel Strip (XL)</code> is off by default).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>One</strong> building (a folder with roots) or one export folder (<code>walls</code>, <code>sqfts</code>...) is selected in the Takeoffs tree. For <code>ALL</code> a selection from two buildings is not accepted (<a href="../ourplancore-buildings/#excel">multiple buildings</a>).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The <code>LG</code> legend is filled with the job's beam, post and header codes (otherwise the workbook keeps codes instead of sizes).</li>
@@ -8075,7 +8194,7 @@ You need: the list above.</p>
 <li>Save the workbook in Excel yourself: the app does not save it.</li>
 </ol>
 <p>Result: the building workbook is filled; if you fix a measurement in the app, repeat the relevant button, not the whole <code>ALL</code>.</p>
-<p><code>ALL</code> in order: <code>UN</code>, <code>SF</code>, <code>WL</code> (right after it <code>SH</code> and <code>SW</code>), <code>GB</code>, <code>TH</code>, <code>PP</code>, <code>E/R</code>, <code>OP</code>, <code>SHF</code>, then all of framing (<code>FR</code>), and at the end <code>BL</code> (off in <code>ALL</code> by default). What goes into <code>ALL</code> is set in <code>Settings &gt; Excel Actions</code>.</p>
+<p><code>ALL</code> in order: <code>UN</code>, <code>SF</code>, <code>WL</code> (right after it <code>SH</code> and <code>SW</code>), <code>GB</code>, <code>TH</code>, <code>PP</code>, <code>E/R</code>, <code>OP</code>, <code>SHF</code>, <code>RL</code>, then all of framing (<code>FR</code>), and at the end <code>BL</code> (off in <code>ALL</code> by default). What goes into <code>ALL</code> is set in <code>Settings &gt; Excel Actions</code>.</p>
 <h3 id="buttons">XL strip buttons: reference<a class="headerlink" href="#buttons" title="Link to this section">&para;</a></h3>
 <p>The general scheme: the branch takeoffs are written to the <code>J:L</code> work zone of the worksheet (name, number, unit; first free spot from row 10), the app selects what it wrote and runs the workbook macro, and the macro lays the rows out into the delivered columns <code>A:H</code>. How the workbook works: <a href="../dfl-overview/">DFL: how the workbook works</a>; what each macro does: <a href="../excel-hotkeys/">Excel macros and hotkeys</a>.</p>
 <table>
@@ -8128,6 +8247,11 @@ You need: the list above.</p>
 <td><code>J:L</code>: eaves by descending LF, then rakes; <code>A6_Eve_Rakes</code></td>
 </tr>
 <tr>
+<td><code>RL</code></td>
+<td>lines <code>ridge</code>, <code>roof to wall</code>, <code>hip 6 8</code>, <code>valley 6 6</code> from any folder of the building</td>
+<td>the Roof and Soffits block: LF into <code>Ridge Line</code> and <code>Roof to wall Line</code>, rows of the Hips and Valleys tables; no macro (<a href="#rl">below</a>)</td>
+</tr>
+<tr>
 <td><code>OP</code></td>
 <td><code>openings/&lt;floor&gt;</code></td>
 <td>the zone from <code>Z158</code> by floor; for each floor <code>C_SumNearWindowValues</code>, then <code>A5_Openings</code>: headers by width buckets and flashing. The name must start with the size <code>WxH</code>, otherwise the takeoff is skipped with a warning</td>
@@ -8163,6 +8287,86 @@ You need: the list above.</p>
 <summary>BL separate from ALL</summary>
 <p>The balcony block macro writes formulas in localized notation and is built for the Russian-language Excel interface; that is why it is off in <code>ALL</code> and is run with the <code>BL</code> button. It is turned on in <code>Settings &gt; Excel Actions</code>. What the blocks look like: <a href="../dfl-blocks/">Balcony, porch and holdown blocks</a>.</p>
 </details>
+<h3 id="rl">Roof in COM: the RL button<a class="headerlink" href="#rl" title="Link to this section">&para;</a></h3>
+<p>Why: ridge, roof to wall, hips and valleys into the Roof and Soffits block of a <code>TemplateCom.xlsm</code> workbook with one button. Since version 3.4.2.
+You need: the building workbook from <code>TemplateCom.xlsm</code> open or connected (<code>Connect</code>), roof lines drawn with Line and named as in the table, a scale on the sheet.</p>
+<table>
+<thead>
+<tr>
+<th>Takeoff name</th>
+<th>What it is</th>
+<th>Where <code>RL</code> writes it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ridge</code></td>
+<td>ridge</td>
+<td>total LF into cell P of the <code>Ridge Line</code> row</td>
+</tr>
+<tr>
+<td><code>roof to wall</code></td>
+<td>roof meeting a wall</td>
+<td>total LF into cell P of the <code>Roof to wall Line</code> row</td>
+</tr>
+<tr>
+<td><code>hip 6 8</code></td>
+<td>hip: slope of side A 6, of side B 8</td>
+<td>a row of the Hips table</td>
+</tr>
+<tr>
+<td><code>valley 6 6</code> or <code>valley 6</code></td>
+<td>valley; one number means both sides</td>
+<td>a row of the Valleys table</td>
+</tr>
+</tbody>
+</table>
+<p>A slope can also be written as <code>6/12</code>. The template name <code>hip x x</code> without numbers is not written: the app warns <code>has no slopes; name it like 'hip 6 8'</code>.</p>
+<ol>
+<li>Draw the roof lines with the Line tool: every hip and every valley as its own measurement, from the start to the end of the line. Any folder inside the building; in the Residential template it is <code>roof lines</code>.</li>
+<li>Select the building folder (the root) in Takeoffs, not a subfolder.</li>
+<li>Press <code>RL</code> on the XL strip; the button sits after <code>E/R</code>.</li>
+<li>Read the status: <code>Roof lines: ridge 40 LF, roof to wall 12 LF, 3 hip line(s) in 2 row(s), ...</code> and the warnings.</li>
+<li>Check the Roof and Soffits block and save the workbook in Excel.</li>
+</ol>
+<p>Result: ridge and roof to wall are written as total LF, every distinct hip and valley line took a row of its table. <code>RL</code> is part of <code>ALL</code> too (after <code>SHF</code>, before framing).</p>
+<p>What goes into a row of the Hips and Valleys tables:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What <code>RL</code> writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O</td>
+<td>the line's length in plan, ft; the template computes the length along the slope</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Slope A</td>
+</tr>
+<tr>
+<td>S</td>
+<td>Slope B</td>
+</tr>
+<tr>
+<td>T</td>
+<td>Dpth, depth in inches; 12 by default</td>
+</tr>
+<tr>
+<td>U</td>
+<td>Qnt: how many identical lines, with the same length and slopes</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The rows are found by their labels in column O (<code>Ridge Line</code>, <code>Roof to wall Line</code>, <code>Hips total</code>, <code>Valleys total</code>), so inserted rows do not get in the way.</li>
+<li>A repeated <code>RL</code> replaces its rows; rows of an earlier export that are no longer needed go back to the template's empty row.</li>
+<li>A table that gets no lines at all is left as it is.</li>
+<li>Settings: <code>Settings &gt; Excel Actions</code>, the walls extras block: the <code>Roof lines in ALL</code> checkbox (on) and the <code>Hip / valley depth (in)</code> field (12).</li>
+</ul>
 <h3 id="framing">Framing<a class="headerlink" href="#framing" title="Link to this section">&para;</a></h3>
 <table>
 <thead>
@@ -8270,7 +8474,7 @@ You need: the list above.</p>
 <li>Press <strong>Save as this job</strong> (this job only) or <strong>Save global default</strong> (all jobs).</li>
 </ol>
 <p>Result: the XL strip buttons work by the new rules. <strong>Use global for this job</strong> removes the job rules; <strong>Reset built-in</strong> loads the built-in rules as a draft (saved with the buttons in step 4).</p>
-<p>The section has four blocks: <code>Excel macro actions</code>, <code>Floor folder matching</code>, <code>Framing folders - Excel blocks</code>, <code>Walls extras: sheathing, shear walls, shaft, units, balconies</code>.</p>
+<p>The section has four blocks: <code>Excel macro actions</code>, <code>Floor folder matching</code>, <code>Framing folders - Excel blocks</code>, <code>Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines</code>.</p>
 <details class="note">
 <summary>Fields of all four blocks</summary>
 <table>
@@ -8294,15 +8498,15 @@ You need: the list above.</p>
 <td><code>Include framing export in ALL</code>, <code>Framing root aliases</code>, <code>Pair joists up to (ft)</code> (default 7, 0 turns doubled stock off), <code>Add Extra joists of the same size and length to the regular joist row</code>, <code>Add a framing list the workbook lacks (6th floor, balcony) from the nearest floor list</code>, the floor and category rule tables, the checkbox for running the details macro</td>
 </tr>
 <tr>
-<td><code>Walls extras: sheathing, shear walls, shaft, units, balconies</code></td>
-<td>checkboxes <code>Units in ALL</code>, <code>Sheathing in ALL</code>, <code>Shear walls in ALL</code>, <code>Shaft block in ALL</code>, <code>Balconies in ALL</code>; fields <code>Sheathing VBA</code>, <code>Units table at</code> (the units table cell, default <code>AM3</code>), <code>Shear root folders</code>, <code>Holdown folders</code>, <code>Balcony area names</code>, <code>Porch area names</code></td>
+<td><code>Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines</code></td>
+<td>checkboxes <code>Units in ALL</code>, <code>Sheathing in ALL</code>, <code>Shear walls in ALL</code>, <code>Shaft block in ALL</code>, <code>Balconies in ALL</code>, <code>Roof lines in ALL</code>; fields <code>Sheathing VBA</code>, <code>Units table at</code> (the units table cell, default <code>AM3</code>), <code>Shear root folders</code>, <code>Holdown folders</code>, <code>Balcony area names</code>, <code>Porch area names</code>, <code>Hip / valley depth (in)</code> (the Dpth depth for <code>RL</code>, default 12)</td>
 </tr>
 </tbody>
 </table>
 </details>
 <p>Overview of all Settings sections: <a href="../ourplancore-settings/">Settings</a>.</p>
 <h2 id="errors">Common mistakes<a class="headerlink" href="#errors" title="Link to this section">&para;</a></h2>
-<p>The first rows of the table are XL strip messages (in Lite, once the strip is turned on), then come the <code>Link to Excel</code> and <code>Auto Link</code> messages.</p>
+<p>The first rows of the table are XL strip messages (in Lite, once the strip is turned on), then come the <code>Link to Excel</code>, <code>Auto Link</code> and <code>RL</code> messages. Messages of the Excel block and of A:G workbooks: <a href="../ourplancore-excel-ag/#errors">Workbooks A:G, A:F, A:H</a>.</p>
 <table>
 <thead>
 <tr>
@@ -8383,6 +8587,26 @@ You need: the list above.</p>
 <td><code>Auto Link works only with a DFL...</code></td>
 <td>the active workbook is not a DFL: no <code>Detailed Frame List</code> worksheet, no word <code>Description</code> in column A, or the workbook has no macros. <code>Link to Excel</code> works on any workbook</td>
 </tr>
+<tr>
+<td><code>No ridge, roof to wall, hip or valley lines in this building.</code></td>
+<td><code>RL</code>: the selection is not the building folder, or the roof lines have other names (<code>ridge</code>, <code>roof to wall</code>, <code>hip 6 8</code>, <code>valley 6 6</code>)</td>
+</tr>
+<tr>
+<td><code>Roof lines: '...' has no slopes; name it like 'hip 6 8'...</code></td>
+<td>a hip or valley has no slopes in its name (<code>hip x x</code>); add the slopes</td>
+</tr>
+<tr>
+<td><code>Roof lines: '...' is not a line, skipped.</code>, <code>a line of '...' has no length (scale?), skipped.</code></td>
+<td>the takeoff is not a Line, or the sheet has no scale</td>
+</tr>
+<tr>
+<td><code>Roof lines: this workbook has no Roof and Soffits block in column O...</code></td>
+<td>the workbook is not from <code>TemplateCom.xlsm</code>, or the block labels in column O were changed</td>
+</tr>
+<tr>
+<td><code>Roof lines: N hip and M valley rows are needed, the tables have ...</code></td>
+<td>there are more distinct lines than rows in the template table; identical lines share one row with Qnt, check the lengths and slopes</td>
+</tr>
 </tbody>
 </table>
 <p>All workbook mistakes: <a href="../../start/common-mistakes/#excel">Common mistakes, Excel DFL and notes</a>.</p>
@@ -8390,6 +8614,7 @@ You need: the list above.</p>
 <ul>
 <li><a href="../dfl-overview/">DFL: how the workbook works</a>, <a href="../excel-hotkeys/">Excel macros and hotkeys</a>, <a href="../dfl-blocks/">Balcony, porch and holdown blocks</a></li>
 <li><a href="../../start/takeoff-structure/">Takeoff tree and sheet names</a>: numbers in the name and detail codes</li>
+<li><a href="../ourplancore-excel-ag/">Excel: workbooks A:G, A:F and A:H</a>: the Excel block, <code>Connect</code>, the strip for A:G and A:F workbooks</li>
 <li><a href="../ourplancore-buildings/#excel">Multiple buildings</a>: a workbook per building</li>
 <li><a href="../../start/workflow/">Workflow: Excel DFL and notes</a></li>
 </ul>
@@ -8436,7 +8661,7 @@ You need: the list above.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../takeoff-naming/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Names and auto-routing">
+          <a href="../ourplancore-templates/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Takeoff templates">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -8446,20 +8671,20 @@ You need: the list above.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Names and auto-routing
+                Takeoff templates
               </div>
             </div>
           </a>
         
         
           
-          <a href="../ourplancore-pdf/" class="md-footer__link md-footer__link--next" aria-label="Next: PDF and delivery">
+          <a href="../ourplancore-excel-ag/" class="md-footer__link md-footer__link--next" aria-label="Next: Workbooks A:G, A:F, A:H">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                PDF and delivery
+                Workbooks A:G, A:F, A:H
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1227,6 +1231,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#find" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как найти текст на листе: Ctrl+F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tabs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1426,6 +1441,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1434,6 +1477,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2383,6 +2454,8 @@
       
         
       
+        
+      
     
     
     
@@ -2536,6 +2609,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7361,6 +7462,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#find" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как найти текст на листе: Ctrl+F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tabs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7423,7 +7535,7 @@
 
 
 <h1 id="pages">Листы (Pages)<a class="headerlink" href="#pages" title="Прямая ссылка на раздел">&para;</a></h1>
-<p>Здесь: панель Pages, папки листов, сортировка листов и позиций, имена и масштаб по всему комплекту, точки W/F/S/U, видимость, вкладки и отдельные окна листов, поворот листа (лента Page). Нужно в начале каждой работы и когда новый замер лёг не в тот этаж. Какой лист под какой вид работ - <a href="../ourplancore-split-by-sheets/">Раскладка по листам и роутинг</a>.</p>
+<p>Здесь: панель Pages, папки листов, сортировка листов и позиций, имена и масштаб по всему комплекту, точки W/F/S/U, видимость, поиск текста на листе (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span>), вкладки и отдельные окна листов, поворот листа (лента Page). Нужно в начале каждой работы и когда новый замер лёг не в тот этаж. Какой лист под какой вид работ - <a href="../ourplancore-split-by-sheets/">Раскладка по листам и роутинг</a>.</p>
 <figure>
 <p><img alt="Панель Pages" src="../../assets/images/ourplancore/v3/pages-tree.png" />
   </p>
@@ -7812,6 +7924,21 @@
 <li>Для перебора по кругу выберите верхний пункт меню <strong>Next Sheet Target</strong> или команду палитры <code>Next Sheet Takeoff Target</code>.</li>
 </ol>
 <p>Результат: в статусе <code>Sheet takeoff target 2/5: &lt;позиция&gt;</code>.</p>
+<h2 id="find">Как найти текст на листе: Ctrl+F<a class="headerlink" href="#find" title="Прямая ссылка на раздел">&para;</a></h2>
+<p>Зачем: быстро найти на чертеже марку, номер детали, слово из схедула (<code>garage</code>, <code>HDU5</code>, <code>W12</code>) и все листы, где оно есть. С версии 3.3, в Lite так же.
+Нужно: лист открыт; лист векторный, с текстом самого PDF.</p>
+<ol>
+<li>Откройте лист и нажмите <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span>. Над листом справа появится строка поиска.</li>
+<li>Впишите слово или часть фразы. Регистр не важен, фраза ищется в пределах одной строки текста.</li>
+<li>Совпадения подсвечены, текущее стоит в центре окна, рядом счётчик <code>2 / 5</code>. <span class="keys"><kbd class="key-enter">Enter</kbd></span> или <code>v</code> ведут к следующему, <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> или <code>^</code> к предыдущему.</li>
+<li>Чтобы найти по всему проекту, поставьте галку <code>All sheets</code>. Ниже появится список листов с совпадениями: имя листа, число совпадений и строка текста. Щелчок по строке открывает лист на первом совпадении.</li>
+<li><span class="keys"><kbd class="key-escape">Esc</kbd></span> или <code>x</code> закрывают строку поиска.</li>
+</ol>
+<p>Результат: найденное подсвечено на листе; в статусе <code>Find all "garage": 3 of 14 sheets</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Сканы не ищутся</p>
+<p>Программа ищет текст самого PDF, без распознавания. На скане счётчик пишет <code>no text layer</code>, статус <code>Find: this sheet has no PDF text layer (scanned).</code>; в списке <code>All sheets</code> такие листы посчитаны отдельно (<code>... without a text layer</code>). Лист, повёрнутый или отражённый кнопками ленты Page, тоже становится картинкой и не ищется (<a href="#rotate">поворот листа</a>).</p>
+</div>
 <h2 id="tabs">Как открыть лист во вкладке или отдельном окне<a class="headerlink" href="#tabs" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Зачем: держать рядом план и деталь, вынести листы на второй монитор.
 Нужно: для отдельных окон модуль Detached Sheets (включён по умолчанию).</p>

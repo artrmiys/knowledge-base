@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1442,6 +1446,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1450,6 +1482,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2399,6 +2459,8 @@
       
         
       
+        
+      
     
     
     
@@ -2552,6 +2614,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7524,7 +7614,7 @@
 </tr>
 <tr>
 <td>Вкладки справа</td>
-<td><code>Takeoffs</code>, <code>Estimating</code>, <code>3D</code> (модуль, только полная версия), <code>Templates</code></td>
+<td><code>Takeoffs</code>, <code>Estimating</code>, <code>3D</code> (модуль, только полная версия), <code>Templates</code> (<a href="../ourplancore-templates/">Шаблоны позиций</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -7644,6 +7734,7 @@
 <li>Прочитайте строку <code>Root:</code> (зелёная точка или корень) и проверьте дерево.</li>
 </ol>
 <p>Результат: при <strong>New takeoffs</strong> копии лежат в той же папке, что исходник, но в корпусе назначения (<code>A/sqfts</code> в <code>B/sqfts</code>, <code>A/framing/2nd floor framing/details</code> в <code>B/framing/2nd floor framing/details</code>). На листе с другой точкой того же ряда меняется только этаж: <code>framing/2nd floor framing/posts</code> станет <code>framing/3rd floor framing/posts</code>. Корпус назначения берётся по порядку: зелёная точка, иначе корень, иначе корпус листа по точке. Зеркало папок выключается галкой <code>Copies keep their source folders</code> в <code>Settings &gt; Sheet Takeoff Routing</code>. Копирование целого корпуса: <a href="../ourplancore-buildings/#copy">Несколько зданий</a>.</p>
+<p>С версии 3.2: если исходник лежал в общей папке (корень Takeoffs или прямо в папке дома), <strong>New takeoffs</strong> на листе с точкой ложатся туда, куда лёг бы замер, нарисованный на этом листе: сначала правила по имени, потом точка. Так в папки этажей возвращают замеры, нарисованные без точки (<a href="../ourplancore-templates/#paste-route">вставка по маршруту</a>).</p>
 <div class="admonition tip">
 <p class="admonition-title">Советы</p>
 <ul>
@@ -7701,7 +7792,7 @@
 <li>Нажмите <strong>Delete Empty</strong>: позиции без замеров удалены (<code>Ctrl+Z</code> вернёт пакетом).</li>
 <li>Найдите корпус или ветку поиском по папкам, позицию или замер поиском по позициям: найденное раскрывается в дереве.</li>
 </ol>
-<p>Результат: в Estimating нет пустых строк, итоги сходятся с ожиданием; можно переходить к <a href="../ourplancore-excel/">экспорту в Excel</a>. Вкладка <code>Templates</code> (заготовки деревьев и позиций) в работе E-Wood почти не нужна: <a href="../ourplancore-extras-other/#templates">Прочее</a>.</p>
+<p>Результат: в Estimating нет пустых строк, итоги сходятся с ожиданием; можно переходить к <a href="../ourplancore-excel/">экспорту в Excel</a>. Вкладка <code>Templates</code> даёт готовые позиции с именем, цветом и папкой, наборы <code>Residential</code> и <code>Existing / Reconstruction</code>: <a href="../ourplancore-templates/">Шаблоны позиций</a>.</p>
 <p>В шапке Estimating: поле фильтра (по позиции, секции, листу, заметке), галка <code>Sheet</code> (только замеры открытого листа), <code>Open</code> (таблица в отдельном окне), <code>Select</code>, <code>Page</code>, <code>Props</code> (то же, что пункты меню ниже). Строки бывают двух видов: позиция целиком и её секция.</p>
 <table>
 <thead>

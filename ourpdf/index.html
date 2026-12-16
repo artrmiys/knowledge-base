@@ -944,6 +944,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1220,6 +1224,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../reference/ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../reference/ourplancore-excel/" class="md-nav__link">
         
   
@@ -1228,6 +1260,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2167,6 +2227,8 @@
       
         
       
+        
+      
     
     
     
@@ -2323,6 +2385,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7098,6 +7188,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#whats-new-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Что нового в 1.1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#whats-new" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7149,7 +7250,7 @@
 
 
 <h1 id="ourpdf">OurPDF<a class="headerlink" href="#ourpdf" title="Прямая ссылка на раздел">&para;</a></h1>
-<p>OurPDF - программа для просмотра и разметки строительных чертежей в PDF. Окно и комментарии устроены как в Adobe Acrobat, а замеры как в OurPlanCore: те же клавиши <code>R</code>, <code>L</code>, <code>A</code>, <code>J</code>, <code>X</code>, Box двумя углами, Tab по линии чертежа, вырезы из площади и joists. Описание сверено с OurPDF 1.0.0 (8 ноября 2026), что поменялось: <a href="#whats-new">Что нового в 1.0</a>.</p>
+<p>OurPDF - программа для просмотра и разметки строительных чертежей в PDF. Окно и комментарии устроены как в Adobe Acrobat, а замеры как в OurPlanCore: те же клавиши <code>R</code>, <code>L</code>, <code>A</code>, <code>J</code>, <code>X</code>, Box двумя углами, Tab по линии чертежа, вырезы из площади и joists. Текущая версия 1.1.6 (16 декабря 2026). Основные разделы сверены с OurPDF 1.0.0, новое в 1.1 собрано отдельно: <a href="#whats-new-11">Что нового в 1.1</a>.</p>
 <figure>
 <p><img alt="Окно OurPDF с открытым демо-листом" src="../assets/images/ourpdf/window.png" />
   </p>
@@ -7159,6 +7260,8 @@
 <ul>
 <li>Открывает PDF вкладками, листает, ищет текст, показывает слои, закладки и вложения.</li>
 <li>Меряет длины, ломаные, площади с вырезами, joists / rafters и штуки (Count) по масштабу листа; итог виден на листе, в легенде, в списке и выгружается в Excel; строку легенды можно <a href="excel-link/">связать с ячейкой книги</a>.</li>
+<li>Сам заполняет книгу DFL вида A:G или A:F и держит числа связанными с замерами; готовые инструменты замеров в панели Template (<a href="template-excel/">Template и Excel A:G, A:F</a>).</li>
+<li>Делает комплект PDF: отдельные PDF по разделам Walls, SQFT, Roof, Framing из одного рабочего PDF.</li>
 <li>Ставит комментарии: заметки, текст, маркер, рисование от руки, фигуры, облака.</li>
 <li>Записывает пометки и замеры в сам PDF по <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span>, как Acrobat, и перед записью кладёт копию прежнего файла в резервные копии.</li>
 <li>Переставляет, поворачивает, удаляет и вытаскивает страницы, правит содержимое листа (текст, картинки, объекты).</li>
@@ -7200,7 +7303,7 @@
 <h2 id="built-in-guide">Руководство внутри программы<a class="headerlink" href="#built-in-guide" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
 <li><span class="keys"><kbd class="key-f1">F1</kbd></span> или <code>Справка &gt; Горячие клавиши</code>: панель со всеми действующими клавишами.</li>
-<li><code>Справка &gt; Как всё работает</code>: это же руководство в PDF, открывается вкладкой. Все вкладки, упор на измерения.</li>
+<li><code>Справка &gt; Как всё работает</code>: это же руководство в PDF, открывается вкладкой. Все вкладки, упор на измерения. Тот же файл лежит в общей папке Dropbox: <code>Office Folder\programs\Instructions\OurPDF - инструкция.pdf</code>, книги DFL описаны в главе "Excel A:G и A:F: заполнение".</li>
 <li><code>Справка &gt; Для нейросетей</code>: описание моста, через который Claude и Codex управляют открытым OurPDF (<a href="ai/">Управление нейросетями</a>).</li>
 <li><code>Справка &gt; Горячие клавиши и настройки</code>: окно Настроек со списком всех клавиш.</li>
 <li><code>Справка &gt; Открыть папку журналов</code>: журнал работы, если что-то пошло не так.</li>
@@ -7217,6 +7320,7 @@
 <li><a href="how-to-measure/">Как мерить по шагам</a>: стены, площади, фасады, joists, проверка, правка, выгрузка</li>
 <li><a href="measure/">Измерения</a>: масштаб, привязки, расстояние, линия, площадь, Box, Tab, вырезы, joists, Count, правка точек и граней, легенда, список и Excel</li>
 <li><a href="excel-link/">Связь с Excel</a>: число строки легенды в ячейке книги, обновляется само; Auto Link на весь DFL, сброс всех ссылок</li>
+<li><a href="template-excel/">Template и Excel A:G, A:F</a>: готовые инструменты, замеры сами в книге A:G или A:F, полоса XL, DFL Tools</li>
 </ul>
 </li>
 <li>
@@ -7240,6 +7344,84 @@
 </li>
 </ul>
 </div>
+<h2 id="whats-new-11">Что нового в 1.1<a class="headerlink" href="#whats-new-11" title="Прямая ссылка на раздел">&para;</a></h2>
+<p>Изменения после версии 1.0.1. Версия 1.1.0 вышла 20 ноября 2026, до неё были сборки 1.1.0-preview. Версия 1.1.6 вышла 16 декабря 2026.</p>
+<table>
+<thead>
+<tr>
+<th>Версия</th>
+<th>Что изменилось</th>
+<th>Подробно</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1.6</td>
+<td>порядок строк легенды выбирается списком под ней: площади, линии, точки по названию; по названию А-Я; по типу и цвету; свой порядок. Строки перетаскиваются мышкой за точки справа от названия</td>
+<td><a href="measure/#legend-order">Порядок строк</a></td>
+</tr>
+<tr>
+<td>1.1.6</td>
+<td>группы в легенде, как в OurPlanCore: правая кнопка по строке, "Группа в легенде"; группа стоит отдельным блоком</td>
+<td><a href="measure/#legend-groups">Группы</a></td>
+</tr>
+<tr>
+<td>1.1.6</td>
+<td>легенда на листе белыми блоками, как в OurPlanCore; с галочкой "Оставить на листе" <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> кладёт её в PDF, в Acrobat она видна так же</td>
+<td><a href="measure/#legend-pdf">Легенда в PDF</a></td>
+</tr>
+<tr>
+<td>1.1.6</td>
+<td>концы размеров Beam настраиваются отдельно от размеров R, например стрелка у балок и засечка у размеров</td>
+<td><a href="measure/#line-ends">Концы линий</a></td>
+</tr>
+<tr>
+<td>1.1.0</td>
+<td>заполняется и старая книга A:F (<code>1.Template.xls</code>): те же строки, что в A:G, на столбец левее, новые проёмы в M, N, O. Вид книги программа узнаёт по ячейкам, после <code>XL</code> строка состояния начинается с <code>Excel: A:F</code></td>
+<td><a href="template-excel/#af">A:F</a></td>
+</tr>
+<tr>
+<td>1.1.0</td>
+<td>в A:F нет существующих проёмов, типа проёма, таблицы joists и ячеек framing: такие замеры остаются обычными, список пропущенного в окне XL. DFL Tools отказываются от книги A:F</td>
+<td><a href="template-excel/#af">A:F</a></td>
+</tr>
+<tr>
+<td>1.1.0</td>
+<td>в программе и инструкции шаблон называется A:G или A:F; имя файла пишется только там, где нужен сам файл. Номер версии просто 1.1.0, без preview</td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>панель Template на полосе справа: готовые инструменты <code>Residential</code> и <code>Existing / Reconstruction</code> с именем, цветом и папкой; <code>x</code> в имени меняется на высоту или уклон</td>
+<td><a href="template-excel/#template">Панель Template</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>замеры сами пишутся в книгу A:G и остаются связанными; полоса <code>XL ALL PG SEL SF WL OP RF GB UP</code> слева от легенды, точки W и OP под легендой задают этаж</td>
+<td><a href="template-excel/#fill">Как заполнить</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>DFL Tools: обшивка OSB/Ply или ZIP, материалы стен, кровли и subfloor, Frame Only; перед правкой копия книги</td>
+<td><a href="template-excel/#dfl-tools">DFL Tools</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>кнопка <code>Комплект PDF</code> в строке меню справа от Справки: из рабочего PDF отдельные PDF по разделам Walls, SQFT, Roof, Framing в <code>Документы\OurPDF\Bundles</code>, замеры в них правятся; что не нашло раздела, идёт в <code>00 Unassigned.pdf</code> с файлом <code>REVIEW.txt</code></td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>Shift и <span class="keys"><kbd class="key-f8">F8</kbd></span>: предпросмотр ровной линии обновляется сразу, как только нажали или отпустили Shift; при перетаскивании точки готового замера Shift держит направление от её прежнего места</td>
+<td><a href="measure/#snap">Привязки</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>легенда: Shift+щелчок выделяет диапазон строк, Ctrl+Shift добавляет диапазон, рамка мышью выделяет строки</td>
+<td><a href="measure/#legend">Легенда</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="whats-new">Что нового в 1.0<a class="headerlink" href="#whats-new" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Изменения после версии 0.9.27, по порядку.</p>
 <table>
@@ -7342,6 +7524,10 @@
 <tr>
 <td>Снимки проектов OurPlanCore</td>
 <td><code>Документы\OurPDF\Снимки</code></td>
+</tr>
+<tr>
+<td>Комплекты PDF</td>
+<td><code>Документы\OurPDF\Bundles</code></td>
 </tr>
 </tbody>
 </table>

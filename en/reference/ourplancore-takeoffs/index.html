@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1442,6 +1446,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1450,6 +1482,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -2399,6 +2459,8 @@
       
         
       
+        
+      
     
     
     
@@ -2552,6 +2614,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7524,7 +7614,7 @@
 </tr>
 <tr>
 <td>Tabs on the right</td>
-<td><code>Takeoffs</code>, <code>Estimating</code>, <code>3D</code> (module, full version only), <code>Templates</code></td>
+<td><code>Takeoffs</code>, <code>Estimating</code>, <code>3D</code> (module, full version only), <code>Templates</code> (<a href="../ourplancore-templates/">Takeoff templates</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -7644,6 +7734,7 @@ You need: the job open; for several buildings, the building folders created.</p>
 <li>Read the <code>Root:</code> line (green dot or root) and check the tree.</li>
 </ol>
 <p>Result: with <strong>New takeoffs</strong> the copies sit in the same folder as the source, but in the target building (<code>A/sqfts</code> to <code>B/sqfts</code>, <code>A/framing/2nd floor framing/details</code> to <code>B/framing/2nd floor framing/details</code>). On a sheet with a different dot of the same row only the floor changes: <code>framing/2nd floor framing/posts</code> becomes <code>framing/3rd floor framing/posts</code>. The target building is taken in this order: the green dot, otherwise the root, otherwise the sheet's building by its dot. Folder mirroring is turned off with the <code>Copies keep their source folders</code> checkbox in <code>Settings &gt; Sheet Takeoff Routing</code>. Copying a whole building: <a href="../ourplancore-buildings/#copy">Multiple buildings</a>.</p>
+<p>Since version 3.2: if the source sat in the general folder (the Takeoffs root or directly in a building folder), <strong>New takeoffs</strong> on a sheet with a dot go where a measurement drawn on that sheet would go: name rules first, then the dot. This is how takeoffs drawn without a dot get back into floor folders (<a href="../ourplancore-templates/#paste-route">paste by route</a>).</p>
 <div class="admonition tip">
 <p class="admonition-title">Tips</p>
 <ul>
@@ -7701,7 +7792,7 @@ You need: the job open; for several buildings, the building folders created.</p>
 <li>Press <strong>Delete Empty</strong>: takeoffs with no measurements are deleted (<code>Ctrl+Z</code> brings them back as a batch).</li>
 <li>Find a building or branch with the folder search, a takeoff or measurement with the takeoff search: what is found expands in the tree.</li>
 </ol>
-<p>Result: no empty rows in Estimating, totals match what you expect; you can move on to <a href="../ourplancore-excel/">export to Excel</a>. The <code>Templates</code> tab (tree and takeoff presets) is hardly needed in E-Wood work: <a href="../ourplancore-extras-other/#templates">Other</a>.</p>
+<p>Result: no empty rows in Estimating, totals match what you expect; you can move on to <a href="../ourplancore-excel/">export to Excel</a>. The <code>Templates</code> tab gives ready takeoffs with name, color and folder, the <code>Residential</code> and <code>Existing / Reconstruction</code> sets: <a href="../ourplancore-templates/">Takeoff templates</a>.</p>
 <p>In the Estimating header: a filter field (by takeoff, section, sheet, note), the <code>Sheet</code> checkbox (only measurements of the open sheet), <code>Open</code> (table in a separate window), <code>Select</code>, <code>Page</code>, <code>Props</code> (same as the menu items below). Rows come in two kinds: the whole takeoff and its section.</p>
 <table>
 <thead>

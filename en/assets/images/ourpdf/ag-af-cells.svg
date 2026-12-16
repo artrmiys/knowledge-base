@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+  <title id="title">OurPDF: a measurement goes into a cell of an A:G or A:F workbook</title>
+  <desc id="desc">After the XL button the measurement ridge 40 LF is written into the DFL workbook. The app recognises the layout by the workbook cells. In an A:G workbook the number goes to cell I321, in an A:F workbook to the same row one column to the left, H321. A new opening: in A:G width, height and count go to columns I, J, K and the type to L; in A:F to columns M, N, O, there is no type column. Only A:G has the existing openings block, the opening type, the joist table, the framing LFT cells and DFL Tools.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L10 5L0 9Z" fill="#2e7d32"/></marker>
+  </defs>
+  <rect width="900" height="470" rx="12" fill="#f5f7f5"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#183323">
+    <text x="30" y="40" font-size="22" font-weight="600">A:F: the same rows as A:G, one column to the left</text>
+
+    <g fill="#fff" stroke="#a8bcab" stroke-width="1.5">
+      <rect x="30" y="62" width="210" height="104" rx="8"/>
+      <rect x="290" y="62" width="230" height="104" rx="8"/>
+      <rect x="570" y="62" width="300" height="46" rx="8" stroke="#2e7d32" stroke-width="2"/>
+      <rect x="570" y="120" width="300" height="46" rx="8" stroke="#2e7d32" stroke-width="2"/>
+    </g>
+    <text x="48" y="90" font-size="16" font-weight="600">Measurement on the sheet</text>
+    <text x="48" y="122" font-size="18" font-family="JetBrains Mono, Consolas, monospace">ridge</text>
+    <text x="48" y="150" font-size="13.5" fill="#4b5563">40 LF, a line in plan</text>
+
+    <path d="M243 114H282" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <text x="308" y="90" font-size="16" font-weight="600">XL</text>
+    <text x="308" y="118" font-size="14" fill="#4b5563">finds the open template,</text>
+    <text x="308" y="138" font-size="14" fill="#4b5563">recognises the layout by cells,</text>
+    <text x="308" y="158" font-size="14" fill="#4b5563">not by the file name</text>
+
+    <path d="M523 100L562 85" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M523 128L562 143" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <text x="588" y="91" font-size="15" font-weight="600">A:G</text>
+    <text x="630" y="91" font-size="15" font-family="JetBrains Mono, Consolas, monospace">I321</text>
+    <text x="588" y="149" font-size="15" font-weight="600">A:F</text>
+    <text x="630" y="149" font-size="15" font-family="JetBrains Mono, Consolas, monospace">H321</text>
+    <text x="690" y="149" font-size="13.5" fill="#4b5563">same row, to the left</text>
+
+    <rect x="30" y="186" width="840" height="166" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <text x="48" y="214" font-size="16" font-weight="600">New opening <tspan font-family="JetBrains Mono, Consolas, monospace" font-weight="400">3x5 d</tspan>, floor from the OP dot</text>
+
+    <text x="48" y="256" font-size="15" font-weight="600">A:G</text>
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="100" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="176" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="252" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="328" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <text x="135" y="256">I</text>
+      <text x="211" y="256">J</text>
+      <text x="287" y="256">K</text>
+      <text x="363" y="256">L</text>
+    </g>
+    <text x="420" y="256" font-size="14" fill="#4b5563">width, height, count, opening type</text>
+
+    <text x="48" y="316" font-size="15" font-weight="600">A:F</text>
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="100" y="296" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="176" y="296" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="252" y="296" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="328" y="296" width="70" height="30" rx="4" fill="#f1f3f1" stroke="#c62828" stroke-dasharray="4 3"/>
+      <text x="135" y="316">M</text>
+      <text x="211" y="316">N</text>
+      <text x="287" y="316">O</text>
+      <text x="363" y="316" fill="#c62828">none</text>
+    </g>
+    <text x="420" y="316" font-size="14" fill="#4b5563">width, height, count; no type column,</text>
+    <text x="420" y="335" font-size="14" fill="#4b5563">H:J in A:F are formulas, the app leaves them alone</text>
+
+    <rect x="30" y="368" width="840" height="84" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <text x="48" y="396" font-size="16" font-weight="600">Only in A:G</text>
+    <text x="48" y="422" font-size="14" fill="#4b5563">the existing openings block, the opening type, the joist table, the framing LFT cells, DFL Tools.</text>
+    <text x="48" y="441" font-size="14" fill="#4b5563">In an A:F workbook such measurements stay ordinary: the skipped list is in the XL window.</text>
+  </g>
+</svg>

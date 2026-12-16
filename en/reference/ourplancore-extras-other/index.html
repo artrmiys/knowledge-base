@@ -949,6 +949,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1228,6 +1232,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1236,6 +1268,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -1795,7 +1855,7 @@
   <a href="#templates" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Templates: tree and takeoff presets
+        Templates: editing presets
       
     </span>
   </a>
@@ -2311,6 +2371,8 @@
       
         
       
+        
+      
     
     
     
@@ -2464,6 +2526,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7231,7 +7321,7 @@
   <a href="#templates" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Templates: tree and takeoff presets
+        Templates: editing presets
       
     </span>
   </a>
@@ -7279,7 +7369,7 @@
 
 
 <h1 id="other-bookmarks-calculator-sheet-windows-templates-import">Other: bookmarks, calculator, sheet windows, templates, import<a class="headerlink" href="#other-bookmarks-calculator-sheet-windows-templates-import" title="Link to this section">&para;</a></h1>
-<p>Here: small features that are on by default but almost never used in E-Wood measuring: Bookmarks, Quick Calculator, detached sheet windows and <code>Tile M2</code>, the Templates tab, PlanSwift and PDF Takeoffs import. Each is described briefly: what it does, where the button is, when it may come in handy.</p>
+<p>Here: small features that are on by default but almost never used in E-Wood measuring: Bookmarks, Quick Calculator, detached sheet windows and <code>Tile M2</code>, editing Templates presets, PlanSwift and PDF Takeoffs import. Each is described briefly: what it does, where the button is, when it may come in handy.</p>
 <h2 id="bookmarks">Bookmarks<a class="headerlink" href="#bookmarks" title="Link to this section">&para;</a></h2>
 <p>The Bookmarks module (on). A bookmark remembers the sheet and the view position, so you can come back to a spot on a large plan.</p>
 <table>
@@ -7351,7 +7441,8 @@
 <p>All tools work in a detached window, including Beam and Openings, <code>Ctrl+C</code> / <code>Ctrl+V</code> copying between windows and <code>Ctrl+Z</code>. Clicking a detached window makes it the Pages navigation target: selecting a takeoff in the tree opens the sheet in it. Legend groups and the mask show the same in the main window, a detached window and the PDF.</p>
 <h2 id="similar">Similar across all sheets<a class="headerlink" href="#similar" title="Link to this section">&para;</a></h2>
 <p>The <code>Similar</code> tool finds identical symbols from a sample; the checkbox <code>Search all sheets in this job</code> extends the search to the whole job (up to 80 sheets per run). Steps, thresholds and traps: <a href="../ourplancore-editing/">Editing and snapping</a>.</p>
-<h2 id="templates">Templates: tree and takeoff presets<a class="headerlink" href="#templates" title="Link to this section">&para;</a></h2>
+<h2 id="templates">Templates: editing presets<a class="headerlink" href="#templates" title="Link to this section">&para;</a></h2>
+<p>How to use templates every day (the <code>Residential</code> and <code>Existing / Reconstruction</code> sets, a takeoff by the sheet dot, a preset's own folder, the Existing and Demo phase): <a href="../ourplancore-templates/">Takeoff templates</a>. This section only covers editing the presets themselves.</p>
 <p>The Takeoff Templates module (on). The <code>Templates</code> tab next to <code>Takeoffs</code> and <code>Estimating</code> (it can also dock under Pages with the button <code>Pop Templates out into a panel docked below Takeoffs</code>) shows a tree of presets: folders and Line, Area, Count takeoff presets with name, type and color.</p>
 <table>
 <thead>
@@ -7363,15 +7454,19 @@
 <tbody>
 <tr>
 <td>Create a takeoff from a preset</td>
-<td>right-click the preset &gt; <code>Create New Takeoff</code>: the takeoff is created in the selected Takeoffs folder with the preset's name and properties</td>
+<td>double-click, <code>Create</code> or right-click the preset &gt; <code>Create New Takeoff</code>; since 3.2 the takeoff goes to the folder of the sheet dot (<a href="../ourplancore-templates/#create">how to create</a>)</td>
+</tr>
+<tr>
+<td>Sets</td>
+<td><code>Template:</code> picks the set; in the <code>Edit</code> block the buttons <code>New</code> (a copy of the current set under a new name), <code>Rename</code>, <code>Delete</code> (the built-in <code>Default</code> cannot be deleted)</td>
 </tr>
 <tr>
 <td>Edit presets</td>
-<td>expand <code>Edit</code>: <code>Folder</code>, <code>Line</code>, <code>Area</code>, <code>Count</code> add nodes; <code>Edit</code>, <code>Dup</code>, <code>Del</code>; <code>Reset</code> restores the built-in set</td>
+<td>expand <code>Edit</code>: <code>Folder</code>, <code>Line</code>, <code>Area</code>, <code>Count</code> add nodes; <code>Edit</code>, <code>Dup</code>, <code>Del</code>; <code>Reset</code> restores the set's built-in tree; right-click a preset for <code>Destination Folder...</code> and <code>Joist Area</code></td>
 </tr>
 <tr>
-<td>Save for the job</td>
-<td><code>Job</code> writes a copy of the tree into the job, <code>Clear</code> returns to the global one</td>
+<td>Save</td>
+<td><code>Global</code> for every job, <code>Job</code> a copy into the job, <code>Clear</code> returns to the global one</td>
 </tr>
 <tr>
 <td>Settings</td>
@@ -7379,7 +7474,7 @@
 </tr>
 </tbody>
 </table>
-<p>In E-Wood work the tree is built by <code>More &gt; Auto Tree</code> from the COM template, and takeoff names carry numbers from the drawing (<code>ext 2x6 9.09</code>), so presets with a fixed name are rarely needed: perhaps for repeating Count items like hardware marks.</p>
+<p>Takeoff names carry numbers from the drawing (<code>ext 2x6 9.09</code>), so the <code>Residential</code> set has <code>x</code> in place of the number: replace it with the number when you create the takeoff. For COM buildings the tree is still built by <code>More &gt; Auto Tree</code>.</p>
 <h2 id="import">PlanSwift and PDF Takeoffs import<a class="headerlink" href="#import" title="Link to this section">&para;</a></h2>
 <p>Both imports are for old jobs; a new E-Wood job starts from a PDF (<a href="../job-creation-storage/">jobs</a>).</p>
 <table>

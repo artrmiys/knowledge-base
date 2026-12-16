@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1393,6 +1397,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1401,6 +1433,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2350,6 +2410,8 @@
       
         
       
+        
+      
     
     
     
@@ -2503,6 +2565,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7435,12 +7525,12 @@
 Нужно: копии <code>TemplateCom.xlsm</code> по корпусам, Excel с макросами открыт.</p>
 <ol>
 <li>На каждый корпус своя копия <code>TemplateCom.xlsm</code>: имена книг по корпусу (<code>Bldng A.xlsm</code>, <code>Bldng B.xlsm</code>), имя книги равно Job Name на Front Page.</li>
-<li>Открыть книгу корпуса, активировать <code>Detailed Frame List</code>.</li>
+<li>Открыть книгу корпуса, активировать <code>Detailed Frame List</code>. С версии 3.3 поставить зелёную точку на корпус и нажать <code>Connect</code> в блоке Excel справа вверху: книга подключена к этому корпусу, полоса XL пишет в неё (<a href="../ourplancore-excel-ag/#connect">Connect</a>).</li>
 <li>В Lite: щёлкнуть ячейку, выделить в Takeoffs папку или позицию <strong>этого</strong> корпуса и нажать <code>Excel</code>, <code>Value</code> или <code>Link to Excel</code>. Для <code>Auto Link</code> поставить <a href="#root">зелёную точку</a> на корпус: он берёт только его позиции.</li>
 <li>С полосой XL вместо шага 3 (в Lite её включает галка <code>Excel Strip (XL)</code> в <code>Settings &gt; Modules</code>): выделить <strong>одну</strong> папку корпуса и нажать <code>ALL</code> на полосе XL. Выделение из двух корпусов не принимается: <code>Excel ALL found more than one building/root in the selection</code>. Легенда <code>LG</code> своя на книгу: коды балок и постов корпуса.</li>
 <li>Повторить для следующего корпуса с его книгой.</li>
 </ol>
-<p>Результат: книга корпуса заполнена числами только этого корпуса. Кнопки Lite и полоса XL: <a href="../ourplancore-excel/">Экспорт в Excel</a>.</p>
+<p>Результат: книга корпуса заполнена числами только этого корпуса. Кнопки Lite и полоса XL: <a href="../ourplancore-excel/">Экспорт в Excel</a>. Книгу residential (A:G) или старую (A:F) программа заполняет сама после <code>Connect</code>: <a href="../ourplancore-excel-ag/">Книги A:G, A:F, A:H</a>.</p>
 <h2 id="pdf">Как получить PDF на корпус<a class="headerlink" href="#pdf" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Из окна: у корпуса своя папка листов в Pages, в <code>Export PDF</code> отметить её одной галкой; на общем листе спрятать позиции чужого корпуса (<code>H</code> по папке корпуса в Takeoffs), экспортировать, назвать <code>&lt;проект&gt; Bldg A.pdf</code>, вернуть видимость и повторить (<a href="../ourplancore-pdf/#buildings">PDF и сдача</a>).</p>
 <p>Конвейером: <code>OurPlanCoreCli export-pdf --grouping auto</code> делит PDF по корпусам сам: берёт сохранённый выбор зелёной точки, экспортирует каждую соседнюю ветку корпуса отдельным файлом, на общем листе печатает только замеры этой ветки. Без выбранного корня (красная точка) получается один файл; <code>--grouping single</code> даёт один файл принудительно; замеры вне папок корпусов останавливают экспорт с сообщением. Перед сдачей: <code>Ctrl+S</code>, зелёная точка на корпусе, сохранить ещё раз (<a href="../job-creation-storage/#cli">конвейер</a>).</p>

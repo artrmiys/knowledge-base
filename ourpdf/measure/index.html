@@ -944,6 +944,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1220,6 +1224,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../reference/ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../reference/ourplancore-excel/" class="md-nav__link">
         
   
@@ -1228,6 +1260,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2167,6 +2227,8 @@
       
         
       
+        
+      
     
     
     
@@ -2790,6 +2852,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#legend-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Порядок строк
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#legend-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Группы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#hidden" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2805,6 +2889,17 @@
     <span class="md-ellipsis">
       
         Оставить на листе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#legend-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Легенда в PDF
       
     </span>
   </a>
@@ -2906,6 +3001,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -8069,6 +8192,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#legend-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Порядок строк
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#legend-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Группы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#hidden" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -8084,6 +8229,17 @@
     <span class="md-ellipsis">
       
         Оставить на листе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#legend-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Легенда в PDF
       
     </span>
   </a>
@@ -8791,8 +8947,13 @@
 </tr>
 <tr>
 <td>Концы размера (R)</td>
-<td>оба конца размера (<span class="keys"><kbd class="key-r">R</kbd></span>), а также размеров Beam и Openings</td>
+<td>оба конца размера (<span class="keys"><kbd class="key-r">R</kbd></span>), а также размеров Openings</td>
 <td>засечка</td>
+</tr>
+<tr>
+<td>Концы размера балки (B)</td>
+<td>размеры, которые оставляет Beam (с версии 1.1.5)</td>
+<td>как у размера (R)</td>
 </tr>
 <tr>
 <td>Размер концов, % (25-400)</td>
@@ -9022,11 +9183,59 @@
 </tr>
 <tr>
 <td>правая кнопка</td>
-<td>Переименовать, Скрыть или Показать, Только эта строка, Показать все</td>
+<td>Переименовать, Скрыть или Показать, Только эта строка, Показать все, Группа в легенде</td>
 </tr>
 </tbody>
 </table>
 <p>Если замеры на другом листе (область "Весь PDF"), щелчок перейдёт на него; если они за краем экрана, вид сдвинется, масштаб не изменится.</p>
+<h3 id="legend-order">Порядок строк<a class="headerlink" href="#legend-order" title="Прямая ссылка на раздел">&para;</a></h3>
+<p>Список под легендой, он же в Настройках, раздел "Измерение и комментарии".</p>
+<table>
+<thead>
+<tr>
+<th>Порядок</th>
+<th>Как стоят строки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>площади, линии, точки - по названию (по умолчанию)</td>
+<td>сначала площади и joists, потом линии и размеры, потом Count, потом комментарии; каждая часть по имени, со своим заголовком</td>
+</tr>
+<tr>
+<td>по названию А-Я</td>
+<td>все строки по имени</td>
+</tr>
+<tr>
+<td>по типу и цвету (как раньше)</td>
+<td>порядок версий до 1.1.5</td>
+</tr>
+<tr>
+<td>свой порядок (перетаскивание)</td>
+<td>как расставили руками</td>
+</tr>
+</tbody>
+</table>
+<p>Как перетащить строку:</p>
+<ol>
+<li>Наведите мышь на строку: справа от названия появятся шесть точек.</li>
+<li>Тяните за них вверх или вниз. Синяя линия показывает, куда встанет строка.</li>
+<li>Отпустите. <span class="keys"><kbd class="key-escape">Esc</kbd></span> во время переноса отменяет его, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> после возвращает прежний порядок.</li>
+</ol>
+<p>Так же и в легенде на листе. Первое перетаскивание само включает "свой порядок". Если вернуть в списке автосортировку, свой порядок не пропадает и вернётся, когда его снова выберете. Числа в именах идут по значению: 4/12, 9/12, 12/12. Порядок принадлежит тейкофу во всём PDF и записывается в файл по <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span>; новый тейкоф встаёт в конец.</p>
+<h3 id="legend-groups">Группы<a class="headerlink" href="#legend-groups" title="Прямая ссылка на раздел">&para;</a></h3>
+<figure>
+<p><img alt="Группа Framing и перетаскивание строки" src="../../assets/images/ourpdf/legend-groups.png" />
+  </p>
+<figcaption>Floor joists и Posts в группе Framing: отдельный блок во вкладке и на листе. Строку Corridor тянут за точки, синяя линия показывает, что она встанет между Stair bay и Units.</figcaption>
+</figure>
+<ul>
+<li><strong>Правая кнопка по строке</strong>, "Группа в легенде": "Новая группа…" или уже готовая группа этого PDF. Строки, выбранные вместе, переходят вместе. "Без группы в легенде" возвращает строку в общий блок.</li>
+<li>Группа стоит <strong>отдельным блоком</strong> с заголовком и числом строк, например "Framing (2)", во вкладке и на листе. Остальные строки в блоке "Legend".</li>
+<li><strong>Перетащите строку в блок другой группы</strong>, и она перейдёт в эту группу.</li>
+<li><strong>Правая кнопка по заголовку группы</strong>: переименовать (имя другой группы объединит их) или убрать группу.</li>
+<li>Группа принадлежит тейкофу во всём PDF: продолжили его на другом листе, он и там в группе. Каждое действие отменяется одним <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span>.</li>
+</ul>
 <h3 id="hidden">Что значит "скрыт"<a class="headerlink" href="#hidden" title="Прямая ссылка на раздел">&para;</a></h3>
 <p>Скрыть значит убрать с экрана, и только. Это не шаг <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> и не несохранённое изменение, сама пометка в PDF не переписывается.</p>
 <table>
@@ -9074,7 +9283,15 @@
   </p>
 <figcaption>Галочка включена, панель справа закрыта: легенда стоит в углу листа.</figcaption>
 </figure>
-<p>Галочка "Оставить на листе" внизу вкладки "Легенда". Легенда остаётся в углу листа белой полупрозрачной панелью с чёрным текстом, как в OurPlanCore, в любом инструменте. Угол выбирается списком над галочкой, по умолчанию снизу слева. Значки, точка, щелчки и меню там работают так же, как во вкладке. Это экранная панель: при сохранении и печати в лист она не добавляется.</p>
+<p>Галочка "Оставить на листе" внизу вкладки "Легенда". Легенда стоит в углу листа белыми блоками с чёрным текстом, как в OurPlanCore: блок "Legend" и под ним по блоку на каждую группу. В ней тейкоффы этого листа. Угол выбирается списком над галочкой, по умолчанию снизу слева. Точка в заголовке скрывает и показывает замеры этого листа. Значки, щелчки, меню и перетаскивание работают так же, как во вкладке.</p>
+<h3 id="legend-pdf">Легенда в PDF<a class="headerlink" href="#legend-pdf" title="Прямая ссылка на раздел">&para;</a></h3>
+<ul>
+<li>Пока стоит галочка "Оставить на листе", <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> кладёт легенду в PDF на каждый лист с замерами, в том же виде. В Adobe Acrobat это один объект: его можно передвинуть или удалить.</li>
+<li>Следующее <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> заменяет её новой. Если легенду передвинули в Acrobat, OurPDF оставит её на новом месте. Другой угол, выбранный в OurPDF, важнее.</li>
+<li>Сняли галочку: при следующем <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> легенда уходит из PDF.</li>
+<li>Длинная легенда становится мельче, чтобы целиком поместиться на листе. Размер: Настройки, "Измерение и комментарии", "Легенда в PDF при сохранении: размер", по умолчанию 2, как в OurPlanCore.</li>
+<li>"Сохранить как" с редактируемыми пометками тоже пишет легенду. "Сохранить как" с вжиганием и PDF с паролем её пока не пишут.</li>
+</ul>
 <h2 id="excel">Excel: вставка в открытую книгу<a class="headerlink" href="#excel" title="Прямая ссылка на раздел">&para;</a></h2>
 <figure>
 <p><img alt="Блок вида с кнопкой Excel" src="../../assets/images/ourpdf/excel-selection.png" />

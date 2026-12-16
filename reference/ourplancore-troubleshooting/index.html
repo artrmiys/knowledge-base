@@ -949,6 +949,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1228,6 +1232,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1236,6 +1268,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2361,6 +2421,8 @@
       
         
       
+        
+      
     
     
     
@@ -2514,6 +2576,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7472,6 +7562,16 @@
 <td>галка <code>Copies keep their source folders</code></td>
 <td>в <code>Settings &gt; Sheet Takeoff Routing</code> включить или выключить, проверить строку <code>Root:</code> в диалоге вставки</td>
 </tr>
+<tr>
+<td>Позиция из шаблона не создаётся, статус просит точку W, F или S</td>
+<td>у листа нет точки этажа, а пресет идёт в папку этажа</td>
+<td>поставить точку W, F или S (<a href="../ourplancore-templates/#routing">Шаблоны позиций</a>)</td>
+</tr>
+<tr>
+<td>Замеры без точки легли в общую папку</td>
+<td>точку листа не поставили</td>
+<td>поставить точку и вставить их заново как New takeoffs (<a href="../ourplancore-templates/#paste-route">вставка по маршруту</a>)</td>
+</tr>
 </tbody>
 </table>
 <p>Разбор правил - <a href="../ourplancore-routing/">Маршрутизация takeoff</a>; какой лист под какой вид работ и копии под shear - <a href="../ourplancore-split-by-sheets/">Раскладка по листам</a>; несколько корпусов - <a href="../ourplancore-buildings/">Несколько зданий</a>.</p>
@@ -7748,6 +7848,16 @@
 <td>После правки замера число появилось в чужой строке <code>J:L</code></td>
 <td>Auto Link связал её как <code>Probable</code>: там стояло то же число</td>
 <td><code>Unlink</code> у позиции, число в ячейке поправить руками: <a href="../ourplancore-excel/#auto-link">когда Probable ошибается</a></td>
+</tr>
+<tr>
+<td>Книга A:G: ничего не записалось</td>
+<td>позиция без этажа или масштаба, книга не подключена или имена не по образцу</td>
+<td>статус называет первую причину, весь список в панели A:G (<code>XL</code>): <a href="../ourplancore-excel-ag/#errors">Книги A:G, A:F, A:H</a></td>
+</tr>
+<tr>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span> ничего не находит, счётчик <code>no text layer</code></td>
+<td>лист-скан или лист, повёрнутый кнопками ленты Page: текста PDF нет</td>
+<td>на векторном листе поиск работает: <a href="../ourplancore-pages/#find">поиск текста</a></td>
 </tr>
 </tbody>
 </table>

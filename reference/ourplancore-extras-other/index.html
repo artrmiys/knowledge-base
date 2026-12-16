@@ -949,6 +949,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1228,6 +1232,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1236,6 +1268,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -1795,7 +1855,7 @@
   <a href="#templates" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Templates: заготовки деревьев и позиций
+        Templates: правка пресетов
       
     </span>
   </a>
@@ -2311,6 +2371,8 @@
       
         
       
+        
+      
     
     
     
@@ -2464,6 +2526,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7231,7 +7321,7 @@
   <a href="#templates" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Templates: заготовки деревьев и позиций
+        Templates: правка пресетов
       
     </span>
   </a>
@@ -7279,7 +7369,7 @@
 
 
 <h1 id="_1">Прочее: закладки, калькулятор, окна листов, шаблоны, импорт<a class="headerlink" href="#_1" title="Прямая ссылка на раздел">&para;</a></h1>
-<p>Здесь: небольшие функции, которые включены по умолчанию, но в замере E-Wood почти не используются: Bookmarks, Quick Calculator, открепленные окна листов и <code>Tile M2</code>, вкладка Templates, импорт PlanSwift и PDF Takeoffs. Каждая описана коротко: что делает, где кнопка, когда может пригодиться.</p>
+<p>Здесь: небольшие функции, которые включены по умолчанию, но в замере E-Wood почти не используются: Bookmarks, Quick Calculator, открепленные окна листов и <code>Tile M2</code>, правка пресетов Templates, импорт PlanSwift и PDF Takeoffs. Каждая описана коротко: что делает, где кнопка, когда может пригодиться.</p>
 <h2 id="bookmarks">Bookmarks: закладки<a class="headerlink" href="#bookmarks" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Модуль Bookmarks (включён). Закладка запоминает лист и положение вида, чтобы вернуться к месту на большом плане.</p>
 <table>
@@ -7351,7 +7441,8 @@
 <p>В открепленном окне работают все инструменты, включая Beam и Openings, копирование <code>Ctrl+C</code> / <code>Ctrl+V</code> между окнами и <code>Ctrl+Z</code>. Клик по открепленному окну делает его целью навигации Pages: выбор позиции в дереве открывает лист в нём. Группы легенды и маска показываются одинаково в главном окне, открепленном и в PDF.</p>
 <h2 id="similar">Similar по всем листам<a class="headerlink" href="#similar" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Инструмент <code>Similar</code> ищет одинаковые символы по образцу; галка <code>Search all sheets in this job</code> расширяет поиск на весь проект (до 80 листов за прогон). Шаги, пороги и ловушки: <a href="../ourplancore-editing/">Правка и привязки</a>.</p>
-<h2 id="templates">Templates: заготовки деревьев и позиций<a class="headerlink" href="#templates" title="Прямая ссылка на раздел">&para;</a></h2>
+<h2 id="templates">Templates: правка пресетов<a class="headerlink" href="#templates" title="Прямая ссылка на раздел">&para;</a></h2>
+<p>Как работать с шаблонами каждый день (наборы <code>Residential</code> и <code>Existing / Reconstruction</code>, позиция по точке листа, своя папка пресета, фаза Existing и Demo): <a href="../ourplancore-templates/">Шаблоны позиций</a>. Здесь только правка самих пресетов.</p>
 <p>Модуль Takeoff Templates (включён). Вкладка <code>Templates</code> рядом с <code>Takeoffs</code> и <code>Estimating</code> (стыкуется и под Pages кнопкой <code>Pop Templates out into a panel docked below Takeoffs</code>) показывает дерево заготовок: папки и пресеты позиций Line, Area, Count с именем, типом и цветом.</p>
 <table>
 <thead>
@@ -7363,15 +7454,19 @@
 <tbody>
 <tr>
 <td>Создать позицию из пресета</td>
-<td>ПКМ по пресету &gt; <code>Create New Takeoff</code>: позиция создаётся в выделенной папке Takeoffs с именем и свойствами пресета</td>
+<td>двойной щелчок, <code>Create</code> или ПКМ по пресету &gt; <code>Create New Takeoff</code>; с 3.2 позиция идёт в папку по точке листа (<a href="../ourplancore-templates/#create">как создать</a>)</td>
+</tr>
+<tr>
+<td>Наборы</td>
+<td><code>Template:</code> выбирает набор; в блоке <code>Edit</code> кнопки <code>New</code> (копия текущего набора под новым именем), <code>Rename</code>, <code>Delete</code> (встроенный <code>Default</code> не удаляется)</td>
 </tr>
 <tr>
 <td>Править заготовки</td>
-<td>раскрыть <code>Edit</code>: <code>Folder</code>, <code>Line</code>, <code>Area</code>, <code>Count</code> добавляют узлы; <code>Edit</code>, <code>Dup</code>, <code>Del</code>; <code>Reset</code> возвращает встроенный набор</td>
+<td>раскрыть <code>Edit</code>: <code>Folder</code>, <code>Line</code>, <code>Area</code>, <code>Count</code> добавляют узлы; <code>Edit</code>, <code>Dup</code>, <code>Del</code>; <code>Reset</code> возвращает встроенное дерево набора; ПКМ по пресету <code>Destination Folder...</code> и <code>Joist Area</code></td>
 </tr>
 <tr>
-<td>Сохранить для проекта</td>
-<td><code>Job</code> пишет копию дерева в проект, <code>Clear</code> возвращает глобальное</td>
+<td>Сохранить</td>
+<td><code>Global</code> для всех проектов, <code>Job</code> копия в проект, <code>Clear</code> возвращает глобальное</td>
 </tr>
 <tr>
 <td>Настройки</td>
@@ -7379,7 +7474,7 @@
 </tr>
 </tbody>
 </table>
-<p>В работе E-Wood дерево строит <code>More &gt; Auto Tree</code> по COM-шаблону, а имена позиций несут числа из чертежа (<code>ext 2x6 9.09</code>), поэтому пресеты с фиксированным именем нужны редко: разве что для повторяющихся Count вроде марок крепежа.</p>
+<p>Имена позиций несут числа из чертежа (<code>ext 2x6 9.09</code>), поэтому в наборе <code>Residential</code> вместо числа стоит <code>x</code>: при создании позиции его заменяют числом. Для COM-домов дерево по-прежнему строит <code>More &gt; Auto Tree</code>.</p>
 <h2 id="import">Импорт PlanSwift и PDF Takeoffs<a class="headerlink" href="#import" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Оба импорта нужны для старых работ; новый проект E-Wood начинается с PDF (<a href="../job-creation-storage/">проекты</a>).</p>
 <table>

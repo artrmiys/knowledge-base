@@ -949,6 +949,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1228,6 +1232,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1236,6 +1268,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -2333,6 +2393,8 @@
       
         
       
+        
+      
     
     
     
@@ -2486,6 +2548,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7323,7 +7413,7 @@
 
 
 <h1 id="groups-linked-copies-of-measurements">Groups: linked copies of measurements<a class="headerlink" href="#groups-linked-copies-of-measurements" title="Link to this section">&para;</a></h1>
-<p>A group collects measurements of one sheet under one name: lines, areas, Count points, J Area, Beam, Openings and annotation takeoffs. You paste it onto other sheets and into other places of a sheet, and the copies stay linked: a change to the contents of one copy reaches all of them. You need it when an assembly repeats: a typical unit, a balcony, a stair, the same joist layout on several floors. Groups appeared in version 3.1 and work the same in Lite.</p>
+<p>A group collects measurements of one sheet under one name: lines, areas, Count points, J Area, Beam, Openings and annotation takeoffs. You paste it onto other sheets and into other places of a sheet, and the copies stay linked: a change to the contents of one copy reaches all of them. You need it when an assembly repeats: a typical unit, a balcony, a stair, the same joist layout on several floors. Groups appeared in version 3.1 and work the same in Lite. Since version 3.3 there is no <code>Groups</code> button on the bottom strip: the groups menu opens with a right-click on the sheet or from the palette <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span>.</p>
 <figure>
 <p><img alt="Two linked copies of a group on different sheets" src="../../assets/images/ourplanecore/groups-linked.svg" />
   </p>
@@ -7345,7 +7435,7 @@
 <tbody>
 <tr>
 <td><code>Create Group...</code></td>
-<td><code>Groups</code> button on the bottom strip (after <code>Cut</code>), right-click on the sheet &gt; <code>Groups</code>, palette <code>Create Group</code></td>
+<td>right-click on the sheet &gt; <code>Groups</code>, palette <code>Create Group</code></td>
 <td>makes a group from the selected measurements of the sheet</td>
 </tr>
 <tr>
@@ -7380,13 +7470,13 @@
 </tr>
 </tbody>
 </table>
-<p>These commands have no default keys; you can assign them in <code>Settings &gt; Keyboard Shortcuts</code> (<a href="../ourplancore-shortcuts/#remap">shortcuts</a>). They work in a job opened for writing.</p>
+<p><code>Groups</code> in the table is the submenu of the right-click on the sheet. These commands have no default keys; you can assign them in <code>Settings &gt; Keyboard Shortcuts</code> (<a href="../ourplancore-shortcuts/#remap">shortcuts</a>). They work in a job opened for writing.</p>
 <h2 id="create">How to make a group<a class="headerlink" href="#create" title="Link to this section">&para;</a></h2>
 <p>Why: build a repeating assembly once.
 You need: a sheet with a scale, measurements already drawn in their takeoffs, none of them in another group.</p>
 <ol>
 <li>Click <code>Select</code> (<span class="keys"><kbd class="key-e">E</kbd></span>) and select the measurements with a box or <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + click. All of them must be on one sheet.</li>
-<li>Click <code>Groups</code> on the bottom strip (or right-click on the sheet &gt; <code>Groups</code>) &gt; <code>Create Group...</code>.</li>
+<li>Right-click on the sheet and choose <code>Groups</code> &gt; <code>Create Group...</code>. The same in the palette <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span>: <code>Create Group</code>.</li>
 <li>In the <code>Create Group</code> window type a name in the <code>Group name:</code> field, for example <code>balcony A</code>, and click OK.</li>
 </ol>
 <p>Result: a click or a box on any measurement of the group selects its whole copy; the status bar shows <code>Group: balcony A (5 members). Ctrl+C copies; Groups &gt; Edit Group updates all instances.</code></p>
@@ -7413,7 +7503,7 @@ You need: a sheet with a scale, measurements already drawn in their takeoffs, no
 <h2 id="edit">How to change the contents of every copy: Edit Group<a class="headerlink" href="#edit" title="Link to this section">&para;</a></h2>
 <p>Why: a measurement in the assembly changed, and it has to change in every copy.</p>
 <ol>
-<li>Click any copy of the group and click <code>Groups</code> &gt; <code>Edit Group...</code>.</li>
+<li>Click any copy of the group, then right-click on the sheet &gt; <code>Groups</code> &gt; <code>Edit Group...</code>.</li>
 <li>
 <p>The window <code>Edit Group: &lt;name&gt; (N instances)</code> opens with the sheet of this copy:</p>
 <table>
@@ -7467,7 +7557,7 @@ You need: a sheet with a scale, measurements already drawn in their takeoffs, no
 <p>Why: a copy was pasted with the wrong building or floor, and its takeoffs landed in the wrong place.</p>
 <ol>
 <li>Give the sheet the right dot and choose the active building (green dot, <a href="../ourplancore-buildings/#root">multiple buildings</a>).</li>
-<li>Click the copy and click <code>Groups</code> &gt; <code>Route Instance by Sheet...</code>.</li>
+<li>Click the copy, then right-click on the sheet &gt; <code>Groups</code> &gt; <code>Route Instance by Sheet...</code>.</li>
 <li>In the <code>Route Instance: &lt;name&gt;</code> window check the <code>Takeoff</code>, <code>Current folder</code>, <code>Destination folder</code> table and click <strong>Apply to this instance</strong>.</li>
 </ol>
 <p>Result: only the takeoffs of this copy moved; the geometry and the link stayed, the other copies are untouched. New measurements of this copy go to the new place from now on. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> undoes the move.</p>

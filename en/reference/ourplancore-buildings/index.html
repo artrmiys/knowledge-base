@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1393,6 +1397,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1401,6 +1433,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -2350,6 +2410,8 @@
       
         
       
+        
+      
     
     
     
@@ -2503,6 +2565,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7435,12 +7525,12 @@ You need: building <code>A</code> measured, folder <code>B</code> created, build
 You need: copies of <code>TemplateCom.xlsm</code> per building, Excel open with macros enabled.</p>
 <ol>
 <li>Each building gets its own copy of <code>TemplateCom.xlsm</code>: workbook names by building (<code>Bldng A.xlsm</code>, <code>Bldng B.xlsm</code>), workbook name equals the Job Name on the Front Page.</li>
-<li>Open the building workbook, activate <code>Detailed Frame List</code>.</li>
+<li>Open the building workbook, activate <code>Detailed Frame List</code>. Since 3.3 put the green dot on the building and press <code>Connect</code> in the Excel block at the upper right: the workbook is connected to this building and the XL strip writes into it (<a href="../ourplancore-excel-ag/#connect">Connect</a>).</li>
 <li>In Lite: click a cell, select a folder or takeoff of <strong>this</strong> building in Takeoffs and press <code>Excel</code>, <code>Value</code> or <code>Link to Excel</code>. For <code>Auto Link</code> put the <a href="#root">green dot</a> on the building: it takes only that building's takeoffs.</li>
 <li>With the XL strip, instead of step 3 (in Lite the <code>Excel Strip (XL)</code> checkbox in <code>Settings &gt; Modules</code> turns it on): select <strong>one</strong> building folder and press <code>ALL</code> on the XL strip. A selection from two buildings is not accepted: <code>Excel ALL found more than one building/root in the selection</code>. The <code>LG</code> legend is per workbook: the beam and post codes of that building.</li>
 <li>Repeat for the next building with its workbook.</li>
 </ol>
-<p>Result: the building workbook is filled with the numbers of this building only. The Lite buttons and the XL strip: <a href="../ourplancore-excel/">Export to Excel</a>.</p>
+<p>Result: the building workbook is filled with the numbers of this building only. The Lite buttons and the XL strip: <a href="../ourplancore-excel/">Export to Excel</a>. A residential (A:G) or old (A:F) workbook is filled by the app itself after <code>Connect</code>: <a href="../ourplancore-excel-ag/">Workbooks A:G, A:F, A:H</a>.</p>
 <h2 id="pdf">How to get a PDF per building<a class="headerlink" href="#pdf" title="Link to this section">&para;</a></h2>
 <p>From the window: the building has its own sheet folder in Pages; in <code>Export PDF</code> tick it with one checkbox; on a shared sheet hide the other building's takeoffs (<code>H</code> on the building folder in Takeoffs), export, name it <code>&lt;job&gt; Bldg A.pdf</code>, restore visibility and repeat (<a href="../ourplancore-pdf/#buildings">PDF and delivery</a>).</p>
 <p>With the pipeline: <code>OurPlanCoreCli export-pdf --grouping auto</code> splits the PDF by building on its own: it takes the saved green dot choice, exports each sibling building branch as a separate file, and on a shared sheet prints only that branch's measurements. With no root selected (red dot) you get one file; <code>--grouping single</code> forces one file; measurements outside the building folders stop the export with a message. Before delivery: <code>Ctrl+S</code>, green dot on the building, save again (<a href="../job-creation-storage/#cli">pipeline</a>).</p>

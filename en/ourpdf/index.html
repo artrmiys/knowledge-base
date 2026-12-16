@@ -944,6 +944,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1220,6 +1224,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../reference/ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../reference/ourplancore-excel/" class="md-nav__link">
         
   
@@ -1228,6 +1260,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -2167,6 +2227,8 @@
       
         
       
+        
+      
     
     
     
@@ -2323,6 +2385,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7098,6 +7188,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#whats-new-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's new in 1.1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#whats-new" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7149,7 +7250,7 @@
 
 
 <h1 id="ourpdf">OurPDF<a class="headerlink" href="#ourpdf" title="Link to this section">&para;</a></h1>
-<p>OurPDF is an app for viewing and marking up construction drawings in PDF. The window and comments work like Adobe Acrobat, and measurements work like OurPlanCore: the same keys <code>R</code>, <code>L</code>, <code>A</code>, <code>J</code>, <code>X</code>, Box by two corners, Tab along a drawing line, cutouts from an area, and joists. This description is checked against OurPDF 1.0.0 (November 8, 2026); what changed: <a href="#whats-new">What's new in 1.0</a>.</p>
+<p>OurPDF is an app for viewing and marking up construction drawings in PDF. The window and comments work like Adobe Acrobat, and measurements work like OurPlanCore: the same keys <code>R</code>, <code>L</code>, <code>A</code>, <code>J</code>, <code>X</code>, Box by two corners, Tab along a drawing line, cutouts from an area, and joists. The current version is 1.1.6 (December 16, 2026). The main sections are checked against OurPDF 1.0.0, what is new in 1.1 is collected separately: <a href="#whats-new-11">What's new in 1.1</a>.</p>
 <figure>
 <p><img alt="OurPDF window with the demo sheet open" src="../../assets/images/ourpdf/window.png" />
   </p>
@@ -7159,6 +7260,8 @@
 <ul>
 <li>Opens PDFs in tabs, pages through them, searches text, shows layers, bookmarks and attachments.</li>
 <li>Measures lengths, polylines, areas with cutouts, joists / rafters and pieces (Count) by the sheet scale; the total shows on the sheet, in the legend, in the list and exports to Excel; a legend row can be <a href="excel-link/">linked to a workbook cell</a>.</li>
+<li>Fills a DFL workbook of the A:G or A:F layout by itself and keeps the numbers linked to the measurements; ready measuring tools in the Template panel (<a href="template-excel/">Template and Excel A:G, A:F</a>).</li>
+<li>Makes a PDF bundle: separate PDFs by section Walls, SQFT, Roof, Framing from one working PDF.</li>
 <li>Adds comments: notes, text, highlight, freehand drawing, shapes, clouds.</li>
 <li>Writes markups and measurements into the PDF itself on <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span>, like Acrobat, and before writing puts a copy of the previous file into backups.</li>
 <li>Moves, rotates, deletes and extracts pages, edits sheet content (text, images, objects).</li>
@@ -7200,7 +7303,7 @@
 <h2 id="built-in-guide">Built-in guide<a class="headerlink" href="#built-in-guide" title="Link to this section">&para;</a></h2>
 <ul>
 <li><span class="keys"><kbd class="key-f1">F1</kbd></span> or <code>Help &gt; Keyboard shortcuts</code>: a panel with all active keys.</li>
-<li><code>Help &gt; How everything works</code>: this same guide as a PDF, opens in a tab. All tabs, with a focus on measurements.</li>
+<li><code>Help &gt; How everything works</code>: this same guide as a PDF, opens in a tab. All tabs, with a focus on measurements. The same file is in the shared Dropbox folder: <code>Office Folder\programs\Instructions\OurPDF - инструкция.pdf</code> (Russian), DFL workbooks are in the chapter "Excel A:G и A:F: заполнение".</li>
 <li><code>Help &gt; For AI agents: driving OurPDF</code>: a description of the bridge Claude and Codex use to drive an open OurPDF (<a href="ai/">AI agent control</a>).</li>
 <li><code>Help &gt; Keyboard shortcuts and settings</code>: the Settings window with a list of all keys.</li>
 <li><code>Help &gt; Open logs folder</code>: the work log, if something went wrong.</li>
@@ -7217,6 +7320,7 @@
 <li><a href="how-to-measure/">How to measure step by step</a>: walls, areas, elevations, joists, checking, editing, export</li>
 <li><a href="measure/">Measurements</a>: scale, snapping, distance, line, area, Box, Tab, cutouts, joists, Count, editing points and edges, legend, list and Excel</li>
 <li><a href="excel-link/">Excel link</a>: a legend row number in a workbook cell, updates by itself; Auto Link for the whole DFL, reset all links</li>
+<li><a href="template-excel/">Template and Excel A:G, A:F</a>: ready tools, measurements write themselves into an A:G or A:F workbook, XL strip, DFL Tools</li>
 </ul>
 </li>
 <li>
@@ -7240,6 +7344,84 @@
 </li>
 </ul>
 </div>
+<h2 id="whats-new-11">What's new in 1.1<a class="headerlink" href="#whats-new-11" title="Link to this section">&para;</a></h2>
+<p>Changes after version 1.0.1. Version 1.1.0 came out on November 20, 2026; before it there were 1.1.0-preview builds. Version 1.1.6 came out on December 16, 2026.</p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>What changed</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1.6</td>
+<td>the order of legend rows is picked from the list under it: areas, lines, points by name; by name A-Z; by type and colour; manual order. Rows are dragged with the mouse by the dots to the right of the name</td>
+<td><a href="measure/#legend-order">Row order</a></td>
+</tr>
+<tr>
+<td>1.1.6</td>
+<td>legend groups, as in OurPlanCore: right-click a row, "Legend group"; a group is a block of its own</td>
+<td><a href="measure/#legend-groups">Groups</a></td>
+</tr>
+<tr>
+<td>1.1.6</td>
+<td>the legend on the sheet in white blocks, as in OurPlanCore; with "Keep on sheet" on, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> puts it into the PDF, Acrobat shows it the same way</td>
+<td><a href="measure/#legend-pdf">Legend in the PDF</a></td>
+</tr>
+<tr>
+<td>1.1.6</td>
+<td>Beam dimension ends are set apart from R dimensions, for example an arrow on beams and a tick on dimensions</td>
+<td><a href="measure/#line-ends">Line ends</a></td>
+</tr>
+<tr>
+<td>1.1.0</td>
+<td>the old A:F workbook (<code>1.Template.xls</code>) is filled too: the same rows as A:G, one column to the left, new openings in M, N, O. The app recognises the layout by the cells; after <code>XL</code> the status bar starts with <code>Excel: A:F</code></td>
+<td><a href="template-excel/#af">A:F</a></td>
+</tr>
+<tr>
+<td>1.1.0</td>
+<td>A:F has no existing openings, opening type, joist table or framing cells: such measurements stay ordinary, the skipped list is in the XL window. DFL Tools refuse an A:F workbook</td>
+<td><a href="template-excel/#af">A:F</a></td>
+</tr>
+<tr>
+<td>1.1.0</td>
+<td>the app and the guide call the template A:G or A:F; the file name is written only where the file itself is meant. The version number is a plain 1.1.0, no preview</td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>the Template panel on the right rail: ready <code>Residential</code> and <code>Existing / Reconstruction</code> tools with name, color and folder; <code>x</code> in the name is replaced with a height or pitch</td>
+<td><a href="template-excel/#template">Template panel</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>measurements write themselves into an A:G workbook and stay linked; the <code>XL ALL PG SEL SF WL OP RF GB UP</code> strip to the left of the legend, the W and OP dots under the legend set the floor</td>
+<td><a href="template-excel/#fill">How to fill</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>DFL Tools: OSB/Ply or ZIP sheathing, wall, roof and subfloor materials, Frame Only; a copy of the workbook before the edit</td>
+<td><a href="template-excel/#dfl-tools">DFL Tools</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>the <code>PDF bundle...</code> button in the menu row to the right of Help: separate PDFs by section Walls, SQFT, Roof, Framing from the working PDF, in <code>Documents\OurPDF\Bundles</code>, the measurements in them stay editable; whatever found no section goes to <code>00 Unassigned.pdf</code> with a <code>REVIEW.txt</code> file</td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>Shift and <span class="keys"><kbd class="key-f8">F8</kbd></span>: the straight-line preview updates as soon as Shift is pressed or released; when dragging a point of a finished measurement, Shift keeps the direction from its previous place</td>
+<td><a href="measure/#snap">Snaps</a></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>legend: Shift+click selects a range of rows, Ctrl+Shift adds a range, a mouse box selects rows</td>
+<td><a href="measure/#legend">Legend</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="whats-new">What's new in 1.0<a class="headerlink" href="#whats-new" title="Link to this section">&para;</a></h2>
 <p>Changes after version 0.9.27, in order.</p>
 <table>
@@ -7342,6 +7524,10 @@
 <tr>
 <td>OurPlanCore project snapshots</td>
 <td><code>Documents\OurPDF\Снимки</code> (the folder name is Russian)</td>
+</tr>
+<tr>
+<td>PDF bundles</td>
+<td><code>Documents\OurPDF\Bundles</code></td>
 </tr>
 </tbody>
 </table>

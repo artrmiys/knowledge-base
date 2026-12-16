@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+  <title id="title">OurPDF: замер идёт в ячейку книги A:G или A:F</title>
+  <desc id="desc">Замер ridge 40 LF после кнопки XL пишется в книгу DFL. Вид книги программа узнаёт по её ячейкам. В книге A:G число идёт в ячейку I321, в книге A:F в ту же строку на столбец левее, H321. Новый проём: в A:G ширина, высота и штуки в столбцы I, J, K и тип в L; в A:F в столбцы M, N, O, столбца типа нет. Только в A:G есть блок существующих проёмов, тип проёма, таблица joists, ячейки framing LFT и DFL Tools.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L10 5L0 9Z" fill="#2e7d32"/></marker>
+  </defs>
+  <rect width="900" height="470" rx="12" fill="#f5f7f5"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#183323">
+    <text x="30" y="40" font-size="22" font-weight="600">A:F: те же строки, что в A:G, на столбец левее</text>
+
+    <g fill="#fff" stroke="#a8bcab" stroke-width="1.5">
+      <rect x="30" y="62" width="210" height="104" rx="8"/>
+      <rect x="290" y="62" width="230" height="104" rx="8"/>
+      <rect x="570" y="62" width="300" height="46" rx="8" stroke="#2e7d32" stroke-width="2"/>
+      <rect x="570" y="120" width="300" height="46" rx="8" stroke="#2e7d32" stroke-width="2"/>
+    </g>
+    <text x="48" y="90" font-size="16" font-weight="600">Замер на листе</text>
+    <text x="48" y="122" font-size="18" font-family="JetBrains Mono, Consolas, monospace">ridge</text>
+    <text x="48" y="150" font-size="13.5" fill="#4b5563">40 LF, линия в плане</text>
+
+    <path d="M243 114H282" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <text x="308" y="90" font-size="16" font-weight="600">XL</text>
+    <text x="308" y="118" font-size="14" fill="#4b5563">находит открытый шаблон,</text>
+    <text x="308" y="138" font-size="14" fill="#4b5563">вид узнаёт по ячейкам,</text>
+    <text x="308" y="158" font-size="14" fill="#4b5563">не по имени файла</text>
+
+    <path d="M523 100L562 85" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M523 128L562 143" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <text x="588" y="91" font-size="15" font-weight="600">A:G</text>
+    <text x="630" y="91" font-size="15" font-family="JetBrains Mono, Consolas, monospace">I321</text>
+    <text x="588" y="149" font-size="15" font-weight="600">A:F</text>
+    <text x="630" y="149" font-size="15" font-family="JetBrains Mono, Consolas, monospace">H321</text>
+    <text x="690" y="149" font-size="13.5" fill="#4b5563">та же строка, левее</text>
+
+    <rect x="30" y="186" width="840" height="166" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <text x="48" y="214" font-size="16" font-weight="600">Новый проём <tspan font-family="JetBrains Mono, Consolas, monospace" font-weight="400">3x5 d</tspan>, этаж из точки OP</text>
+
+    <text x="48" y="256" font-size="15" font-weight="600">A:G</text>
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="100" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="176" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="252" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="328" y="236" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <text x="135" y="256">I</text>
+      <text x="211" y="256">J</text>
+      <text x="287" y="256">K</text>
+      <text x="363" y="256">L</text>
+    </g>
+    <text x="420" y="256" font-size="14" fill="#4b5563">ширина, высота, штуки, тип проёма</text>
+
+    <text x="48" y="316" font-size="15" font-weight="600">A:F</text>
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="100" y="296" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="176" y="296" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="252" y="296" width="70" height="30" rx="4" fill="#e8f3ea" stroke="#2e7d32"/>
+      <rect x="328" y="296" width="70" height="30" rx="4" fill="#f1f3f1" stroke="#c62828" stroke-dasharray="4 3"/>
+      <text x="135" y="316">M</text>
+      <text x="211" y="316">N</text>
+      <text x="287" y="316">O</text>
+      <text x="363" y="316" fill="#c62828">нет</text>
+    </g>
+    <text x="420" y="316" font-size="14" fill="#4b5563">ширина, высота, штуки; столбца типа нет,</text>
+    <text x="420" y="335" font-size="14" fill="#4b5563">H:J в A:F формулы, их программа не трогает</text>
+
+    <rect x="30" y="368" width="840" height="84" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <text x="48" y="396" font-size="16" font-weight="600">Только в A:G</text>
+    <text x="48" y="422" font-size="14" fill="#4b5563">блок существующих проёмов, тип проёма, таблица joists, ячейки framing LFT, DFL Tools.</text>
+    <text x="48" y="441" font-size="14" fill="#4b5563">В книге A:F такие замеры остаются обычными: список пропущенного в окне XL.</text>
+  </g>
+</svg>

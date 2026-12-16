@@ -13,10 +13,10 @@
       
       
       
-        <link rel="prev" href="../takeoff-naming/">
+        <link rel="prev" href="../ourplancore-templates/">
       
       
-        <link rel="next" href="../ourplancore-pdf/">
+        <link rel="next" href="../ourplancore-excel-ag/">
       
       
         
@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1227,6 +1231,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1479,6 +1511,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#rl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Кровля в COM: кнопка RL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#framing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1542,6 +1585,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2483,6 +2554,8 @@
       
         
       
+        
+      
     
     
     
@@ -2636,6 +2709,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7545,6 +7646,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#rl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Кровля в COM: кнопка RL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#framing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7624,6 +7736,7 @@
 
 <h1 id="excel">Экспорт в Excel<a class="headerlink" href="#excel" title="Прямая ссылка на раздел">&para;</a></h1>
 <p>Здесь: как перенести числа из дерева Takeoffs в книгу DFL. В Lite это кнопки <code>Excel</code> и <code>Value</code> внизу слева, постоянная связь позиции с ячейкой <code>Link to Excel</code>, <code>Auto Link</code> на весь DFL, сброс связей и <code>Export &gt; Export Excel</code> в файл. Полоса XL справа от листа, которая пишет секции в <code>TemplateCom.xlsm</code> и сама запускает макросы книги, в Lite по умолчанию выключена и включается галкой в <code>Settings &gt; Modules</code>; она описана в конце страницы (<a href="#xl">Полоса XL</a>). Нужно после замеров, перед работой в DFL.</p>
+<p>С версии 3.3 в правом верхнем углу окна есть блок Excel: он показывает, какая книга DFL открыта, её вид (A:G, A:F или A:H) и подключена ли она к дому. Книги A:G и A:F программа заполняет сама, без макросов: <a href="../ourplancore-excel-ag/">Excel: книги A:G, A:F и A:H</a>. Кровлю в <code>TemplateCom.xlsm</code> с 3.4.2 пишет кнопка <code>RL</code> (<a href="#rl">ниже</a>).</p>
 <h2 id="lite">Excel в Lite<a class="headerlink" href="#lite" title="Прямая ссылка на раздел">&para;</a></h2>
 <table>
 <thead>
@@ -7658,6 +7771,11 @@
 <td><code>Export &gt; Export Excel</code></td>
 <td>меню <code>Export</code> панели Takeoffs</td>
 <td>выгрузка дерева в файл <code>.xlsx</code>, колонки J/K/L от строки 10</td>
+</tr>
+<tr>
+<td>блок Excel, <code>Connect</code></td>
+<td>правый верхний угол окна</td>
+<td>какая книга DFL открыта и подключена ли она к дому (<a href="../ourplancore-excel-ag/#block">Книги A:G, A:F, A:H</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -8040,15 +8158,16 @@
 <h2 id="xl">Полоса XL: модуль Excel Strip (XL)<a class="headerlink" href="#xl" title="Прямая ссылка на раздел">&para;</a></h2>
 <div class="admonition info">
 <p class="admonition-title">В Lite полоса включается галкой</p>
-<p>В OurPlanCore Lite полоса XL по умолчанию выключена. Чтобы включить: <code>Settings &gt; Modules</code>, галка <code>Excel Strip (XL)</code> (галка <code>Excel Integration</code> тоже нужна, она стоит по умолчанию), затем <code>Apply</code> или <code>Save global default</code>. Появятся полоса XL справа от листа, кнопка <code>XLS</code> на правой полосе команд и разделы <code>Settings &gt; Excel Actions</code> и <code>Excel Rules</code>. Снимите галку, и всё это снова спрячется. Команды <code>Create Project Excel Workbook</code> в Lite нет: шаблон берите из папки <code>templates</code> в Dropbox (<a href="#template">Шаблон TemplateCom</a>). Чем версии отличаются: <a href="../ourplancore-lite/">Lite и полная версия</a>.</p>
+<p>В OurPlanCore Lite полоса XL по умолчанию выключена. Чтобы включить: <code>Settings &gt; Modules</code>, галка <code>Excel Strip (XL)</code> (галка <code>Excel Integration</code> тоже нужна, она стоит по умолчанию), затем <code>Apply</code> или <code>Save global default</code>. Появятся полоса XL справа от листа, кнопка <code>XLS</code> на правой полосе команд и разделы <code>Settings &gt; Excel Actions</code> и <code>Excel Rules</code>. С этой же галкой появляются кнопки книг A:G и A:F и кнопка <code>RL</code>. Снимите галку, и всё это снова спрячется. Команды <code>Create Project Excel Workbook</code> в Lite нет: шаблон берите из папки <code>templates</code> в Dropbox (<a href="#template">Шаблон TemplateCom</a>). Чем версии отличаются: <a href="../ourplancore-lite/">Lite и полная версия</a>.</p>
 </div>
 <p>Полоса XL - вертикальная полоса кнопок справа от листа. Её показывает модуль <code>Excel Strip (XL)</code> в <code>Settings &gt; Modules</code>: в полной версии он включён по умолчанию, в Lite выключен. Полосе нужен и модуль <code>Excel Integration</code> (включён в обеих версиях), который показывает кнопки <code>Excel</code>, <code>Value</code>, <code>Link to Excel</code> и <code>Auto Link</code>. Если полосы не видно, первым делом проверьте обе галки.</p>
+<p>Ниже описаны кнопки COM для <code>TemplateCom.xlsm</code> (A:H): их полоса показывает по умолчанию. Если к активному дому подключена книга A:G или A:F, полоса показывает вместо них <code>XL ALL PG SEL SF WL OP RF GB UP</code> (<a href="../ourplancore-excel-ag/#strip">Полоса XL по виду книги</a>).</p>
 <!-- DEMO: d-excel-xl -->
 
 <figure>
 <p><img alt="Кнопки полосы XL с подписями" src="../../assets/images/ourplancore/v3/excel-strip.svg" />
   </p>
-<figcaption>Верх полосы: <code>ALL</code> и <code>LG</code>, ниже кнопки стен и площадей, дальше начинается framing (<code>FR</code>). На низком окне полоса прокручивается колесом мыши до нижних кнопок framing. Подсказка каждой кнопки говорит, что она делает.</figcaption>
+<figcaption>Верх полосы: <code>ALL</code> и <code>LG</code>, ниже кнопки стен, площадей и кровли (<code>RL</code> после <code>E/R</code>), дальше начинается framing (<code>FR</code>). На низком окне полоса прокручивается колесом мыши до нижних кнопок framing. Подсказка каждой кнопки говорит, что она делает.</figcaption>
 </figure>
 <figure>
 <video class="kb-demo" loop="loop" muted="muted" playsinline="playsinline" poster="../../assets/images/ourplancore/demo/d-xl-scroll.png" preload="none"><source src="../../assets/images/ourplancore/demo/d-xl-scroll.mp4" type="video/mp4"></video>
@@ -8056,7 +8175,7 @@
 </figure>
 <h3 id="_1">Что нужно до нажатия<a class="headerlink" href="#_1" title="Прямая ссылка на раздел">&para;</a></h3>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> В Excel открыта книга корпуса, сделанная из <code>TemplateCom.xlsm</code> (копия шаблона из папки <code>templates</code> в Dropbox), макросы разрешены. Программа ищет открытую книгу <code>TemplateCom.xlsm</code>; если её нет, берёт активную книгу с макросами (<code>.xlsm</code>), в которой есть лист <code>Detailed Frame List</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> В Excel открыта книга корпуса, сделанная из <code>TemplateCom.xlsm</code> (копия шаблона из папки <code>templates</code> в Dropbox), макросы разрешены. Программа ищет открытую книгу <code>TemplateCom.xlsm</code>; если её нет, берёт активную книгу с макросами (<code>.xlsm</code>), в которой есть лист <code>Detailed Frame List</code>. С 3.3 книгу можно подключить к корпусу кнопкой <code>Connect</code> в блоке Excel: тогда кнопки пишут в неё (<a href="../ourplancore-excel-ag/#connect">Connect</a>).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Модули <code>Excel Integration</code> и <code>Excel Strip (XL)</code> включены (<code>Settings &gt; Modules</code>; в Lite <code>Excel Strip (XL)</code> по умолчанию выключен).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> В дереве Takeoffs выделен <strong>один</strong> корпус (папка с корнями) или одна папка экспорта (<code>walls</code>, <code>sqfts</code>...). Для <code>ALL</code> выделение из двух корпусов не принимается (<a href="../ourplancore-buildings/#excel">несколько зданий</a>).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Легенда <code>LG</code> заполнена кодами балок, постов и headers проекта (иначе в книге останутся коды вместо размеров).</li>
@@ -8075,7 +8194,7 @@
 <li>Сохраните книгу в Excel сами: программа её не сохраняет.</li>
 </ol>
 <p>Результат: книга корпуса заполнена; поправили замер в программе - повторите нужную кнопку, не весь <code>ALL</code>.</p>
-<p><code>ALL</code> по порядку: <code>UN</code>, <code>SF</code>, <code>WL</code> (сразу за ним <code>SH</code> и <code>SW</code>), <code>GB</code>, <code>TH</code>, <code>PP</code>, <code>E/R</code>, <code>OP</code>, <code>SHF</code>, затем framing целиком (<code>FR</code>), в конце <code>BL</code> (в <code>ALL</code> по умолчанию выключен). Что входит в <code>ALL</code>, настраивается в <code>Settings &gt; Excel Actions</code>.</p>
+<p><code>ALL</code> по порядку: <code>UN</code>, <code>SF</code>, <code>WL</code> (сразу за ним <code>SH</code> и <code>SW</code>), <code>GB</code>, <code>TH</code>, <code>PP</code>, <code>E/R</code>, <code>OP</code>, <code>SHF</code>, <code>RL</code>, затем framing целиком (<code>FR</code>), в конце <code>BL</code> (в <code>ALL</code> по умолчанию выключен). Что входит в <code>ALL</code>, настраивается в <code>Settings &gt; Excel Actions</code>.</p>
 <h3 id="buttons">Кнопки полосы XL: справка<a class="headerlink" href="#buttons" title="Прямая ссылка на раздел">&para;</a></h3>
 <p>Общая схема: позиции ветки пишутся в рабочую зону <code>J:L</code> листа (имя, число, единица; первое свободное место от строки 10), программа выделяет записанное и запускает макрос книги, макрос раскладывает строки в сдаваемые колонки <code>A:H</code>. Как устроена книга - <a href="../dfl-overview/">DFL: как устроена книга</a>, что делает каждый макрос - <a href="../excel-hotkeys/">Макросы и клавиши Excel</a>.</p>
 <table>
@@ -8128,6 +8247,11 @@
 <td><code>J:L</code>: eve по убыванию LF, потом rake; <code>A6_Eve_Rakes</code></td>
 </tr>
 <tr>
+<td><code>RL</code></td>
+<td>линии <code>ridge</code>, <code>roof to wall</code>, <code>hip 6 8</code>, <code>valley 6 6</code> из любой папки корпуса</td>
+<td>блок Roof and Soffits: LF в <code>Ridge Line</code> и <code>Roof to wall Line</code>, строки таблиц Hips и Valleys; без макроса (<a href="#rl">ниже</a>)</td>
+</tr>
+<tr>
 <td><code>OP</code></td>
 <td><code>openings/&lt;этаж&gt;</code></td>
 <td>зона от <code>Z158</code> по этажам; на каждый этаж <code>C_SumNearWindowValues</code>, затем <code>A5_Openings</code>: headers по корзинам ширины и flashing. Имя должно начинаться с размера <code>ШxВ</code>, иначе позиция пропускается с предупреждением</td>
@@ -8163,6 +8287,86 @@
 <summary>BL отдельно от ALL</summary>
 <p>Макрос блоков балконов пишет формулы в локализованной записи и рассчитан на русский интерфейс Excel; поэтому в <code>ALL</code> он выключен и запускается кнопкой <code>BL</code>. Включается в <code>Settings &gt; Excel Actions</code>. Как выглядят блоки - <a href="../dfl-blocks/">Блоки балконов, porch и holdowns</a>.</p>
 </details>
+<h3 id="rl">Кровля в COM: кнопка RL<a class="headerlink" href="#rl" title="Прямая ссылка на раздел">&para;</a></h3>
+<p>Зачем: ridge, roof to wall, hips и valleys в блок Roof and Soffits книги <code>TemplateCom.xlsm</code> одной кнопкой. С версии 3.4.2.
+Нужно: книга корпуса из <code>TemplateCom.xlsm</code> открыта или подключена (<code>Connect</code>), линии кровли нарисованы Line и названы как в таблице, у листа масштаб.</p>
+<table>
+<thead>
+<tr>
+<th>Имя позиции</th>
+<th>Что это</th>
+<th>Куда пишет <code>RL</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ridge</code></td>
+<td>конёк</td>
+<td>сумма LF в ячейку P строки <code>Ridge Line</code></td>
+</tr>
+<tr>
+<td><code>roof to wall</code></td>
+<td>примыкание кровли к стене</td>
+<td>сумма LF в ячейку P строки <code>Roof to wall Line</code></td>
+</tr>
+<tr>
+<td><code>hip 6 8</code></td>
+<td>hip: уклон ската A 6, ската B 8</td>
+<td>строка таблицы Hips</td>
+</tr>
+<tr>
+<td><code>valley 6 6</code> или <code>valley 6</code></td>
+<td>valley; одно число значит оба ската</td>
+<td>строка таблицы Valleys</td>
+</tr>
+</tbody>
+</table>
+<p>Уклон можно писать и как <code>6/12</code>. Имя <code>hip x x</code> из шаблона без чисел не пишется: программа предупредит <code>has no slopes; name it like 'hip 6 8'</code>.</p>
+<ol>
+<li>Нарисуйте линии кровли инструментом Line: каждый hip и каждый valley отдельным замером, от начала до конца линии. Папка любая внутри корпуса, в шаблоне Residential это <code>roof lines</code>.</li>
+<li>Выделите в Takeoffs папку корпуса (корень), не подпапку.</li>
+<li>Нажмите <code>RL</code> на полосе XL, кнопка стоит после <code>E/R</code>.</li>
+<li>Прочитайте статус: <code>Roof lines: ridge 40 LF, roof to wall 12 LF, 3 hip line(s) in 2 row(s), ...</code> и предупреждения.</li>
+<li>Проверьте блок Roof and Soffits и сохраните книгу в Excel.</li>
+</ol>
+<p>Результат: ridge и roof to wall стоят суммой LF, каждая своя линия hip и valley заняла строку своей таблицы. <code>RL</code> входит и в <code>ALL</code> (после <code>SHF</code>, перед framing).</p>
+<p>Что пишется в строку таблиц Hips и Valleys:</p>
+<table>
+<thead>
+<tr>
+<th>Столбец</th>
+<th>Что пишет <code>RL</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O</td>
+<td>длина линии в плане, ft; длину по скату считает шаблон</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Slope A</td>
+</tr>
+<tr>
+<td>S</td>
+<td>Slope B</td>
+</tr>
+<tr>
+<td>T</td>
+<td>Dpth, глубина в дюймах; по умолчанию 12</td>
+</tr>
+<tr>
+<td>U</td>
+<td>Qnt: сколько одинаковых линий, той же длины и с теми же уклонами</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Строки программа находит по подписям в столбце O (<code>Ridge Line</code>, <code>Roof to wall Line</code>, <code>Hips total</code>, <code>Valleys total</code>), поэтому вставленные строки ей не мешают.</li>
+<li>Повторный <code>RL</code> заменяет свои строки; ненужные строки прошлой выгрузки возвращаются к пустой строке шаблона.</li>
+<li>Таблицу, в которую не идёт ни одной линии, <code>RL</code> оставляет как есть.</li>
+<li>Настройки: <code>Settings &gt; Excel Actions</code>, блок walls extras: галка <code>Roof lines in ALL</code> (включена) и поле <code>Hip / valley depth (in)</code> (12).</li>
+</ul>
 <h3 id="framing">Framing<a class="headerlink" href="#framing" title="Прямая ссылка на раздел">&para;</a></h3>
 <table>
 <thead>
@@ -8270,7 +8474,7 @@
 <li>Нажмите <strong>Save as this job</strong> (только этот проект) или <strong>Save global default</strong> (все проекты).</li>
 </ol>
 <p>Результат: кнопки полосы XL работают по новым правилам. <strong>Use global for this job</strong> снимает правила проекта, <strong>Reset built-in</strong> загружает встроенные правила как черновик (сохраняются кнопками шага 4).</p>
-<p>Раздел состоит из четырёх блоков: <code>Excel macro actions</code>, <code>Floor folder matching</code>, <code>Framing folders - Excel blocks</code>, <code>Walls extras: sheathing, shear walls, shaft, units, balconies</code>.</p>
+<p>Раздел состоит из четырёх блоков: <code>Excel macro actions</code>, <code>Floor folder matching</code>, <code>Framing folders - Excel blocks</code>, <code>Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines</code>.</p>
 <details class="note">
 <summary>Поля всех четырёх блоков</summary>
 <table>
@@ -8294,15 +8498,15 @@
 <td><code>Include framing export in ALL</code>, <code>Framing root aliases</code>, <code>Pair joists up to (ft)</code> (по умолчанию 7, 0 выключает сдвоенный сток), <code>Add Extra joists of the same size and length to the regular joist row</code>, <code>Add a framing list the workbook lacks (6th floor, balcony) from the nearest floor list</code>, таблицы правил этажей и категорий, галка запуска макроса деталей</td>
 </tr>
 <tr>
-<td><code>Walls extras: sheathing, shear walls, shaft, units, balconies</code></td>
-<td>галки <code>Units in ALL</code>, <code>Sheathing in ALL</code>, <code>Shear walls in ALL</code>, <code>Shaft block in ALL</code>, <code>Balconies in ALL</code>; поля <code>Sheathing VBA</code>, <code>Units table at</code> (ячейка таблицы units, по умолчанию <code>AM3</code>), <code>Shear root folders</code>, <code>Holdown folders</code>, <code>Balcony area names</code>, <code>Porch area names</code></td>
+<td><code>Walls extras: sheathing, shear walls, shaft, units, balconies, roof lines</code></td>
+<td>галки <code>Units in ALL</code>, <code>Sheathing in ALL</code>, <code>Shear walls in ALL</code>, <code>Shaft block in ALL</code>, <code>Balconies in ALL</code>, <code>Roof lines in ALL</code>; поля <code>Sheathing VBA</code>, <code>Units table at</code> (ячейка таблицы units, по умолчанию <code>AM3</code>), <code>Shear root folders</code>, <code>Holdown folders</code>, <code>Balcony area names</code>, <code>Porch area names</code>, <code>Hip / valley depth (in)</code> (глубина Dpth для <code>RL</code>, по умолчанию 12)</td>
 </tr>
 </tbody>
 </table>
 </details>
 <p>Обзор всех разделов Settings: <a href="../ourplancore-settings/">Settings</a>.</p>
 <h2 id="errors">Частые ошибки<a class="headerlink" href="#errors" title="Прямая ссылка на раздел">&para;</a></h2>
-<p>Первые строки таблицы - сообщения полосы XL (в Lite, когда полоса включена), дальше сообщения <code>Link to Excel</code> и <code>Auto Link</code>.</p>
+<p>Первые строки таблицы - сообщения полосы XL (в Lite, когда полоса включена), дальше сообщения <code>Link to Excel</code>, <code>Auto Link</code> и кнопки <code>RL</code>. Сообщения блока Excel и книг A:G: <a href="../ourplancore-excel-ag/#errors">Книги A:G, A:F, A:H</a>.</p>
 <table>
 <thead>
 <tr>
@@ -8383,6 +8587,26 @@
 <td><code>Auto Link works only with a DFL...</code></td>
 <td>активная книга не DFL: нет листа <code>Detailed Frame List</code>, слова <code>Description</code> в столбце A или книга без макросов. <code>Link to Excel</code> работает на любой книге</td>
 </tr>
+<tr>
+<td><code>No ridge, roof to wall, hip or valley lines in this building.</code></td>
+<td><code>RL</code>: выделена не папка корпуса или линии кровли названы иначе (<code>ridge</code>, <code>roof to wall</code>, <code>hip 6 8</code>, <code>valley 6 6</code>)</td>
+</tr>
+<tr>
+<td><code>Roof lines: '...' has no slopes; name it like 'hip 6 8'...</code></td>
+<td>у hip или valley нет уклонов в имени (<code>hip x x</code>); впишите уклоны</td>
+</tr>
+<tr>
+<td><code>Roof lines: '...' is not a line, skipped.</code>, <code>a line of '...' has no length (scale?), skipped.</code></td>
+<td>позиция не Line или у листа нет масштаба</td>
+</tr>
+<tr>
+<td><code>Roof lines: this workbook has no Roof and Soffits block in column O...</code></td>
+<td>книга не из <code>TemplateCom.xlsm</code> или подписи блока в столбце O изменены</td>
+</tr>
+<tr>
+<td><code>Roof lines: N hip and M valley rows are needed, the tables have ...</code></td>
+<td>разных линий больше, чем строк в таблице шаблона; одинаковые линии идут одной строкой с Qnt, проверьте длины и уклоны</td>
+</tr>
 </tbody>
 </table>
 <p>Все ошибки по книге: <a href="../../start/common-mistakes/#excel">Частые ошибки, Excel DFL и ноты</a>.</p>
@@ -8390,6 +8614,7 @@
 <ul>
 <li><a href="../dfl-overview/">DFL: как устроена книга</a>, <a href="../excel-hotkeys/">Макросы и клавиши Excel</a>, <a href="../dfl-blocks/">Блоки балконов, porch и holdowns</a></li>
 <li><a href="../../start/takeoff-structure/">Дерево takeoff и имена листов</a>: числа в имени и коды деталей</li>
+<li><a href="../ourplancore-excel-ag/">Excel: книги A:G, A:F и A:H</a>: блок Excel, <code>Connect</code>, полоса для книг A:G и A:F</li>
 <li><a href="../ourplancore-buildings/#excel">Несколько зданий</a>: книга на корпус</li>
 <li><a href="../../start/workflow/">Процесс работы: Excel DFL и ноты</a></li>
 </ul>
@@ -8436,7 +8661,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Нижний колонтитул" >
         
           
-          <a href="../takeoff-naming/" class="md-footer__link md-footer__link--prev" aria-label="Назад: Имена и автомаршрут">
+          <a href="../ourplancore-templates/" class="md-footer__link md-footer__link--prev" aria-label="Назад: Шаблоны позиций">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -8446,20 +8671,20 @@
                 Назад
               </span>
               <div class="md-ellipsis">
-                Имена и автомаршрут
+                Шаблоны позиций
               </div>
             </div>
           </a>
         
         
           
-          <a href="../ourplancore-pdf/" class="md-footer__link md-footer__link--next" aria-label="Вперед: PDF и сдача">
+          <a href="../ourplancore-excel-ag/" class="md-footer__link md-footer__link--next" aria-label="Вперед: Книги A:G, A:F, A:H">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Вперед
               </span>
               <div class="md-ellipsis">
-                PDF и сдача
+                Книги A:G, A:F, A:H
               </div>
             </div>
             <div class="md-footer__button md-icon">

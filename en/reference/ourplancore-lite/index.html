@@ -1084,6 +1084,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1363,6 +1367,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Takeoff templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1371,6 +1403,34 @@
     
   
     Export to Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workbooks A:G, A:F, A:H
   
 
     
@@ -2320,6 +2380,8 @@
       
         
       
+        
+      
     
     
     
@@ -2473,6 +2535,34 @@
     
   
     Excel link
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template and Excel A:G, A:F
   
 
     
@@ -7342,7 +7432,7 @@
 </tr>
 <tr>
 <td>Excel templates</td>
-<td>in the same place, the <code>templates</code> folder: <code>TemplateCom.xlsm</code>, <code>TemplateResidential.xlsm</code></td>
+<td>in the same place, the <code>templates</code> folder: <code>TemplateCom.xlsm</code>, <code>TemplateResidential.xlsm</code>; the A:G and A:F workbook templates are in the <code>Office Folder</code> itself (<a href="../ourplancore-excel-ag/#layouts">workbook layouts</a>)</td>
 </tr>
 <tr>
 <td>What changed</td>
@@ -7354,7 +7444,7 @@
 </tr>
 <tr>
 <td>Version</td>
-<td>in the window title: <code>OurPlanCore 3.1 - &lt;job&gt;</code>. Since version 3.1 Lite and the full version show the same number, without a <code>-lite</code> tail (before 3.1 it was <code>3.0.x-lite</code>); how to tell them apart, <a href="#which">below</a></td>
+<td>in the window title: <code>OurPlanCore 3.4.2 - &lt;job&gt;</code>. Since version 3.1 Lite and the full version show the same number, without a <code>-lite</code> tail (before 3.1 it was <code>3.0.x-lite</code>); how to tell them apart, <a href="#which">below</a></td>
 </tr>
 </tbody>
 </table>
@@ -7369,12 +7459,12 @@
 </thead>
 <tbody>
 <tr>
-<td>Lite 3.1 (build of 11/17/2026)</td>
-<td>92.4 MB</td>
+<td>Lite 3.4.2 (build of 11/20/2026)</td>
+<td>93.7 MB</td>
 </tr>
 <tr>
-<td>Full version (3.1, build of 11/17/2026)</td>
-<td>about 254 MB</td>
+<td>Full version (3.4.2, build of 11/20/2026)</td>
+<td>about 255 MB</td>
 </tr>
 </tbody>
 </table>
@@ -7437,7 +7527,8 @@
 <li>Sheets, scale, W/F/S/U dots, all measuring tools, the Takeoffs tree, editing and snaps, crops, the Hide mask, overlays, the legend.</li>
 <li>Detailed sheet rendering, PDF layers, Layer Trace, Count Similar, sheet names and scales from the PDF text: Python and PyMuPDF are kept in Lite for these.</li>
 <li>PDF export, including the PDF for editing in Adobe (<a href="../ourplancore-pdf/">PDF and delivery</a>).</li>
-<li>Excel: <code>Export &gt; Export Excel</code> to an <code>.xlsx</code> file, the <code>Excel</code> and <code>Value</code> buttons at the bottom (they write from the active cell of the open workbook), <code>Link to Excel</code>, <code>Auto Link</code>, <code>Settings &gt; Excel Links</code> (<a href="../ourplancore-excel/#lite">Export to Excel, Lite</a>).</li>
+<li>Excel: <code>Export &gt; Export Excel</code> to an <code>.xlsx</code> file, the <code>Excel</code> and <code>Value</code> buttons at the bottom (they write from the active cell of the open workbook), <code>Link to Excel</code>, <code>Auto Link</code>, <code>Settings &gt; Excel Links</code> (<a href="../ourplancore-excel/#lite">Export to Excel, Lite</a>). The Excel block in the upper right corner and <code>Connect</code> are there right away too (<a href="../ourplancore-excel-ag/#block">Workbooks A:G, A:F, A:H</a>).</li>
+<li>Text search <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span> (<a href="../ourplancore-pages/#find">Sheets</a>), the Templates tab with the <code>Residential</code> and <code>Existing / Reconstruction</code> sets (<a href="../ourplancore-templates/">Takeoff templates</a>).</li>
 <li>The <code>.ourplan</code> job format is the same: it is one app built with a different switch.</li>
 <li><code>Settings &gt; Agent Bridge</code> stayed, but without the terminal the bridge is needed only by an external agent; an estimator does not need it in Lite.</li>
 </ul>
@@ -7464,7 +7555,7 @@
 </tr>
 <tr>
 <td>The XL strip</td>
-<td>off by default. To turn it on: <code>Settings &gt; Modules</code>, check <code>Excel Strip (XL)</code> (together with <code>Excel Integration</code>, which is on from the start). You get the <code>ALL</code>, <code>LG</code>, <code>SF</code>, <code>WL</code> ... <code>ST</code> strip to the right of the sheet, the <code>XLS</code> button on the right command strip, the <code>Settings &gt; Excel Actions</code> and <code>Excel Rules</code> sections; uncheck it and they hide. <a href="../ourplancore-excel/#xl">XL strip</a></td>
+<td>off by default. To turn it on: <code>Settings &gt; Modules</code>, check <code>Excel Strip (XL)</code> (together with <code>Excel Integration</code>, which is on from the start). You get the <code>ALL</code>, <code>LG</code>, <code>SF</code>, <code>WL</code> ... <code>ST</code> strip to the right of the sheet, the <code>XLS</code> button on the right command strip, the <code>Settings &gt; Excel Actions</code> and <code>Excel Rules</code> sections; uncheck it and they hide. The same checkbox brings the A:G and A:F workbook buttons and the <code>RL</code> button. <a href="../ourplancore-excel/#xl">XL strip</a>, <a href="../ourplancore-excel-ag/#strip">A:G workbooks</a></td>
 </tr>
 <tr>
 <td>Both versions on one computer</td>
@@ -7475,8 +7566,8 @@
 <h2 id="which">How to tell which version is open<a class="headerlink" href="#which" title="Link to this section">&para;</a></h2>
 <ol>
 <li>Look at the right command strip next to the sheet: Lite has no <code>&gt;_</code> button. The XL strip with the <code>ALL</code>, <code>LG</code>, <code>SF</code> buttons does not tell the versions apart: Lite can have it turned on.</li>
-<li>The window title gives Lite away only before version 3.1: it had a <code>-lite</code> tail (<code>OurPlanCore 3.0.37-lite - &lt;job&gt;</code>). Since 3.1 both versions show just <code>OurPlanCore 3.1 - &lt;job&gt;</code>.</li>
-<li>The Lite log is in <code>%LOCALAPPDATA%\OurPlanCore Lite\roaming\logs</code>, the full version log in <code>%APPDATA%\OurPlanCore\logs</code>. The Lite file is about 92 MB, the full version about 254 MB.</li>
+<li>The window title gives Lite away only before version 3.1: it had a <code>-lite</code> tail (<code>OurPlanCore 3.0.37-lite - &lt;job&gt;</code>). Since 3.1 both versions show just the number: <code>OurPlanCore 3.4.2 - &lt;job&gt;</code>.</li>
+<li>The Lite log is in <code>%LOCALAPPDATA%\OurPlanCore Lite\roaming\logs</code>, the full version log in <code>%APPDATA%\OurPlanCore\logs</code>. The Lite file is about 94 MB, the full version about 255 MB.</li>
 </ol>
 <p>If you need AI models, the terminal or 3D: that is the full version, everything about it is in the menu block "AI, terminal and 3D (full version)", starting with <a href="../ourplancore-ai/">AI in the app</a>.</p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Link to this section">&para;</a></h2>

@@ -16,7 +16,7 @@
         <link rel="prev" href="../ourplancore-buildings/">
       
       
-        <link rel="next" href="../ourplancore-excel/">
+        <link rel="next" href="../ourplancore-templates/">
       
       
         
@@ -951,6 +951,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1376,6 +1380,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1384,6 +1416,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2333,6 +2393,8 @@
       
         
       
+        
+      
     
     
     
@@ -2486,6 +2548,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7339,7 +7429,7 @@
 <li><strong>Лист без точки</strong>: старый классификатор по словам имени и этажу из имени листа (<a href="#tokens">запасной путь</a>).</li>
 <li>Ничего не подошло: позиция остаётся в выделенной папке дерева.</li>
 </ol>
-<p><code>Record</code> продолжает выбранную позицию и правила не трогает. Переименование готовой позиции её не переносит; перенос руками всегда побеждает.</p>
+<p><code>Record</code> продолжает выбранную позицию и правила не трогает. Переименование готовой позиции её не переносит; перенос руками всегда побеждает. Позиция из шаблона (вкладка Templates) идёт в папку своего пресета, этаж берёт из точки листа: <a href="../ourplancore-templates/#routing">Шаблоны позиций</a>.</p>
 <h2 id="sheet-dots">Точка листа W/F/S/U<a class="headerlink" href="#sheet-dots" title="Прямая ссылка на раздел">&para;</a></h2>
 <figure>
 <p><img alt="Точки W/F/S/U под заголовком Scale" src="../../assets/images/ourplancore/v3/sheet-dots.png" />
@@ -7494,7 +7584,7 @@
 </ol>
 <p>Результат: позиция на месте, <code>Total</code> не изменился. Копия листа под shear walls и другие типовые случаи: <a href="../ourplancore-split-by-sheets/#fix">Раскладка по листам</a>.</p>
 <h2 id="excel">Что читают макросы Excel из имени<a class="headerlink" href="#excel" title="Прямая ссылка на раздел">&para;</a></h2>
-<p>Имя позиции - вход для книги DFL: стена <code>ext 2x6 9.09</code> даёт сечение и высоту, проём <code>4.3x7.8 d</code> размер и тип, <code>eve 24 main</code> вынос в дюймах, <code>rf 6</code> уклон, <code>prpt 6.4 5.3 0.5</code> три высоты, детали <code>rim</code>, <code>ledger</code>, <code>bft</code> флаги колонки M. Числа в своей единице и в своём месте: таблица единиц и примеры - <a href="../../start/takeoff-structure/">Дерево takeoff, числа в имени</a>; как кнопки XL читают дерево - <a href="../ourplancore-excel/">Экспорт в Excel</a>.</p>
+<p>Имя позиции - вход для книги DFL: стена <code>ext 2x6 9.09</code> даёт сечение и высоту, проём <code>4.3x7.8 d</code> размер и тип, <code>eve 24 main</code> вынос в дюймах, <code>rf 6</code> уклон, <code>prpt 6.4 5.3 0.5</code> три высоты, детали <code>rim</code>, <code>ledger</code>, <code>bft</code> флаги колонки M. Числа в своей единице и в своём месте: таблица единиц и примеры - <a href="../../start/takeoff-structure/">Дерево takeoff, числа в имени</a>; как кнопки XL читают дерево - <a href="../ourplancore-excel/">Экспорт в Excel</a>. Книга A:G понимает и высоту стены в скобках после высоты этажа: <code>ext 2x6 10.67 (10.48)</code> пишет 10.48; какие имена она читает - <a href="../ourplancore-excel-ag/#names">Книги A:G, A:F, A:H</a>.</p>
 <h2 id="colors">Цвета<a class="headerlink" href="#colors" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Имя ровно <code>bft</code> всегда светло-серое: при создании, переименовании, случайных цветах и копировании (<code>Settings &gt; Takeoff Colors</code>, <code>Exact name</code>, <code>Fixed color</code>). Остальные позиции получают случайный цвет без серого, чёрного и белого; <code>Split</code> даёт новой части новый цвет.</p>
 <h2 id="legend-order">Порядок легенды листа<a class="headerlink" href="#legend-order" title="Прямая ссылка на раздел">&para;</a></h2>
@@ -7566,13 +7656,13 @@
         
         
           
-          <a href="../ourplancore-excel/" class="md-footer__link md-footer__link--next" aria-label="Вперед: Экспорт в Excel">
+          <a href="../ourplancore-templates/" class="md-footer__link md-footer__link--next" aria-label="Вперед: Шаблоны позиций">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Вперед
               </span>
               <div class="md-ellipsis">
-                Экспорт в Excel
+                Шаблоны позиций
               </div>
             </div>
             <div class="md-footer__button md-icon">

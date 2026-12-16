@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Позиция из шаблона ложится в папку этажа по точке листа</title>
+  <desc id="desc">Пресет ext 2x6 x из набора Residential плюс точка листа W 2 дают позицию ext 2x6 9 в папке walls/2nd floor walls. Ниже примеры: joists x с точкой F 3 идёт в framing/3rd floor framing/joists, beam x с F 1 в framing/1st floor framing/beams, rf x с W 2 остаётся в sqfts, ext 2x6 x в фазе Existing с W 1 идёт в existing/walls/1st floor walls, пресет этажа на листе без точки этажа не создаётся.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L10 5L0 9Z" fill="#2e7d32"/></marker>
+  </defs>
+  <rect width="900" height="420" rx="12" fill="#f5f7f5"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#183323">
+    <text x="30" y="40" font-size="22" font-weight="600">Пресет знает папку, точка листа даёт этаж</text>
+
+    <g fill="#fff" stroke="#a8bcab" stroke-width="1.5">
+      <rect x="30" y="62" width="250" height="104" rx="8"/>
+      <rect x="325" y="62" width="250" height="104" rx="8"/>
+      <rect x="620" y="62" width="250" height="104" rx="8" stroke="#2e7d32" stroke-width="2"/>
+    </g>
+    <text x="48" y="90" font-size="16" font-weight="600">Пресет Residential</text>
+    <text x="48" y="122" font-size="18" font-family="JetBrains Mono, Consolas, monospace">ext 2x6 x</text>
+    <text x="48" y="150" font-size="13.5" fill="#4b5563">папка: walls, этаж по точке</text>
+
+    <text x="302" y="124" font-size="28" font-weight="600" text-anchor="middle" fill="#4b5563">+</text>
+
+    <text x="343" y="90" font-size="16" font-weight="600">Точка листа</text>
+    <circle cx="353" cy="116" r="8" fill="#2e7d32"/>
+    <text x="370" y="122" font-size="18" font-weight="600">W 2</text>
+    <text x="343" y="150" font-size="13.5" fill="#4b5563">лист a201 2nd: стены 2-го этажа</text>
+
+    <path d="M578 114H612" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <text x="638" y="90" font-size="16" font-weight="600">Новая позиция</text>
+    <text x="638" y="122" font-size="18" font-family="JetBrains Mono, Consolas, monospace">ext 2x6 9</text>
+    <text x="638" y="150" font-size="13.5" font-weight="600" fill="#2e7d32">walls/2nd floor walls</text>
+
+    <rect x="30" y="186" width="840" height="214" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <g font-size="14" font-weight="600" fill="#4b5563">
+      <text x="48" y="214">Пресет</text>
+      <text x="300" y="214">Точка листа</text>
+      <text x="470" y="214">Куда ляжет</text>
+    </g>
+    <path d="M48 224H852" stroke="#d5ddd6" stroke-width="1.2"/>
+    <g font-size="15">
+      <text x="48" y="250" font-family="JetBrains Mono, Consolas, monospace">joists x</text>
+      <text x="300" y="250">F 3</text>
+      <text x="470" y="250" font-family="JetBrains Mono, Consolas, monospace">framing/3rd floor framing/joists</text>
+
+      <text x="48" y="282" font-family="JetBrains Mono, Consolas, monospace">beam x</text>
+      <text x="300" y="282">F 1</text>
+      <text x="470" y="282" font-family="JetBrains Mono, Consolas, monospace">framing/1st floor framing/beams</text>
+
+      <text x="48" y="314" font-family="JetBrains Mono, Consolas, monospace">rf x</text>
+      <text x="300" y="314">W 2</text>
+      <text x="470" y="314"><tspan font-family="JetBrains Mono, Consolas, monospace">sqfts</tspan><tspan dx="10" fill="#4b5563" font-size="13.5">папка шаблона, этаж не нужен</tspan></text>
+
+      <text x="48" y="346"><tspan font-family="JetBrains Mono, Consolas, monospace">ext 2x6 x</tspan><tspan dx="10" fill="#4b5563" font-size="13.5">фаза Existing</tspan></text>
+      <text x="300" y="346">W 1</text>
+      <text x="470" y="346" font-family="JetBrains Mono, Consolas, monospace">existing/walls/1st floor walls</text>
+
+      <text x="48" y="378" font-family="JetBrains Mono, Consolas, monospace">ext 2x6 x</text>
+      <text x="300" y="378" fill="#c62828">нет точки этажа</text>
+      <text x="470" y="378" fill="#c62828" font-weight="600">не создаётся: программа просит поставить точку</text>
+    </g>
+  </g>
+</svg>

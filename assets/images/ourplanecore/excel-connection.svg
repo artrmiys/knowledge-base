@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+  <title id="title">Блок Excel в правом верхнем углу: цвет цепочки и кнопки полосы XL по виду книги</title>
+  <desc id="desc">Четыре состояния блока: серая цепочка, книги DFL нет; жёлтая, книга найдена и не подключена, есть кнопка Connect; зелёная, книга подключена и все ячейки совпадают; оранжевая или красная, есть связи, которые надо проверить. Ниже: для книги A:G или A:F полоса XL показывает XL ALL PG SEL SF WL OP RF GB UP, для книги A:H или без подключения показывает кнопки COM, среди них новая RL.</desc>
+  <defs>
+    <g id="chain" fill="none" stroke-width="2.4" stroke-linecap="round">
+      <rect x="-10" y="-4" width="12" height="8" rx="4" transform="rotate(-45)"/>
+      <rect x="-2" y="-4" width="12" height="8" rx="4" transform="rotate(-45)"/>
+    </g>
+  </defs>
+  <rect width="900" height="470" rx="12" fill="#f5f7f5"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#183323">
+    <text x="30" y="40" font-size="22" font-weight="600">Блок Excel: к какой книге подключён дом</text>
+
+    <g fill="#fff" stroke="#a8bcab" stroke-width="1.5">
+      <rect x="30" y="62" width="470" height="38" rx="6"/>
+      <rect x="30" y="110" width="470" height="38" rx="6"/>
+      <rect x="30" y="158" width="470" height="38" rx="6"/>
+      <rect x="30" y="206" width="470" height="38" rx="6"/>
+    </g>
+    <use href="#chain" xlink:href="#chain" x="48" y="81" stroke="#6b7378"/>
+    <use href="#chain" xlink:href="#chain" x="48" y="129" stroke="#c9970c"/>
+    <use href="#chain" xlink:href="#chain" x="48" y="177" stroke="#2e7d32"/>
+    <use href="#chain" xlink:href="#chain" x="48" y="225" stroke="#e07b00"/>
+    <g font-size="13.5" font-family="JetBrains Mono, Consolas, monospace">
+      <text x="68" y="86">Excel: no DFL workbook open</text>
+      <text x="68" y="134">Excel: Bldng A.xlsm | A:G (not connected)</text>
+      <text x="68" y="182">Excel: Bldng A.xlsm | A:G | 12 links</text>
+      <text x="68" y="230">Excel: Bldng A.xlsm | A:G | 12 links, 1 to check</text>
+    </g>
+    <rect x="416" y="118" width="74" height="22" rx="4" fill="#e8f3ea" stroke="#2e7d32" stroke-width="1.2"/>
+    <text x="453" y="134" font-size="12.5" font-weight="600" text-anchor="middle">Connect</text>
+
+    <g font-size="15" font-weight="600">
+      <text x="520" y="77" fill="#6b7378">серая</text>
+      <text x="520" y="125" fill="#a87d05">жёлтая</text>
+      <text x="520" y="173" fill="#2e7d32">зелёная</text>
+      <text x="520" y="221" fill="#c25f00">оранжевая или красная</text>
+    </g>
+    <g font-size="14" fill="#4b5563">
+      <text x="520" y="95">книги DFL нет или она не узнана</text>
+      <text x="520" y="143">книга найдена, не подключена: нажмите Connect</text>
+      <text x="520" y="191">подключена, все связанные ячейки совпадают</text>
+      <text x="520" y="239">ячейку поправили руками или связь оборвалась</text>
+    </g>
+
+    <rect x="30" y="266" width="840" height="88" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <text x="48" y="292" font-size="16" font-weight="600">К дому подключена книга A:G или A:F: полоса XL показывает свои кнопки</text>
+    <g fill="#e8f3ea" stroke="#2e7d32" stroke-width="1.2">
+      <rect x="48" y="306" width="44" height="30" rx="5"/>
+      <rect x="98" y="306" width="44" height="30" rx="5"/>
+      <rect x="148" y="306" width="44" height="30" rx="5"/>
+      <rect x="198" y="306" width="44" height="30" rx="5"/>
+      <rect x="248" y="306" width="44" height="30" rx="5"/>
+      <rect x="298" y="306" width="44" height="30" rx="5"/>
+      <rect x="348" y="306" width="44" height="30" rx="5"/>
+      <rect x="398" y="306" width="44" height="30" rx="5"/>
+      <rect x="448" y="306" width="44" height="30" rx="5"/>
+      <rect x="498" y="306" width="44" height="30" rx="5"/>
+    </g>
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <text x="70" y="326">XL</text>
+      <text x="120" y="326">ALL</text>
+      <text x="170" y="326">PG</text>
+      <text x="220" y="326">SEL</text>
+      <text x="270" y="326">SF</text>
+      <text x="320" y="326">WL</text>
+      <text x="370" y="326">OP</text>
+      <text x="420" y="326">RF</text>
+      <text x="470" y="326">GB</text>
+      <text x="520" y="326">UP</text>
+    </g>
+    <text x="562" y="318" font-size="14" fill="#4b5563">программа пишет ячейки сама, без макросов;</text>
+    <text x="562" y="337" font-size="14" fill="#4b5563">XL открывает панель A:G справа</text>
+
+    <rect x="30" y="366" width="840" height="88" rx="8" fill="#fff" stroke="#a8bcab" stroke-width="1.5"/>
+    <text x="48" y="392" font-size="16" font-weight="600">Книга A:H (COM) или книга не подключена: кнопки COM, дальше считают макросы книги</text>
+    <g fill="#f1f3f1" stroke="#8a98a5" stroke-width="1.1">
+      <rect x="48" y="406" width="32" height="30" rx="5"/>
+      <rect x="84.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="121" y="406" width="32" height="30" rx="5"/>
+      <rect x="157.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="194" y="406" width="32" height="30" rx="5"/>
+      <rect x="230.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="267" y="406" width="32" height="30" rx="5"/>
+      <rect x="303.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="376.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="413" y="406" width="32" height="30" rx="5"/>
+      <rect x="449.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="486" y="406" width="32" height="30" rx="5"/>
+      <rect x="522.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="559" y="406" width="32" height="30" rx="5"/>
+      <rect x="595.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="632" y="406" width="32" height="30" rx="5"/>
+      <rect x="668.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="705" y="406" width="32" height="30" rx="5"/>
+      <rect x="741.5" y="406" width="32" height="30" rx="5"/>
+      <rect x="778" y="406" width="32" height="30" rx="5"/>
+      <rect x="814.5" y="406" width="32" height="30" rx="5"/>
+    </g>
+    <rect x="340" y="406" width="32" height="30" rx="5" fill="#e8f3ea" stroke="#2e7d32" stroke-width="2"/>
+    <g font-size="11" font-weight="600" text-anchor="middle">
+      <text x="64" y="425">ALL</text>
+      <text x="100.5" y="425">LG</text>
+      <text x="137" y="425">SF</text>
+      <text x="173.5" y="425">WL</text>
+      <text x="210" y="425">GB</text>
+      <text x="246.5" y="425">TH</text>
+      <text x="283" y="425">PP</text>
+      <text x="319.5" y="425">E/R</text>
+      <text x="356" y="425" fill="#2e7d32">RL</text>
+      <text x="392.5" y="425">OP</text>
+      <text x="429" y="425">SH</text>
+      <text x="465.5" y="425">SW</text>
+      <text x="502" y="425">SHF</text>
+      <text x="538.5" y="425">UN</text>
+      <text x="575" y="425">BL</text>
+      <text x="611.5" y="425">FR</text>
+      <text x="648" y="425">PS</text>
+      <text x="684.5" y="425">BM</text>
+      <text x="721" y="425">HD</text>
+      <text x="757.5" y="425">JS</text>
+      <text x="794" y="425">DT</text>
+      <text x="830.5" y="425">ST</text>
+    </g>
+  </g>
+</svg>

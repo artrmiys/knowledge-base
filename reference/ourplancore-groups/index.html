@@ -949,6 +949,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1228,6 +1232,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../ourplancore-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны позиций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ourplancore-excel/" class="md-nav__link">
         
   
@@ -1236,6 +1268,34 @@
     
   
     Экспорт в Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ourplancore-excel-ag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книги A:G, A:F, A:H
   
 
     
@@ -2333,6 +2393,8 @@
       
         
       
+        
+      
     
     
     
@@ -2486,6 +2548,34 @@
     
   
     Связь с Excel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ourpdf/template-excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template и Excel A:G, A:F
   
 
     
@@ -7323,7 +7413,7 @@
 
 
 <h1 id="_1">Группы: связанные копии замеров<a class="headerlink" href="#_1" title="Прямая ссылка на раздел">&para;</a></h1>
-<p>Группа собирает замеры одного листа под одним именем: линии, площади, точки Count, J Area, Beam, Openings и позиции-аннотации. Её вставляют на другие листы и в другие места листа, и копии остаются связанными: правка состава в одной копии приходит во все. Это нужно, когда узел повторяется: типовой юнит, балкон, лестница, одна и та же раскладка балок на нескольких этажах. Группы появились в версии 3.1, в Lite работают так же.</p>
+<p>Группа собирает замеры одного листа под одним именем: линии, площади, точки Count, J Area, Beam, Openings и позиции-аннотации. Её вставляют на другие листы и в другие места листа, и копии остаются связанными: правка состава в одной копии приходит во все. Это нужно, когда узел повторяется: типовой юнит, балкон, лестница, одна и та же раскладка балок на нескольких этажах. Группы появились в версии 3.1, в Lite работают так же. С версии 3.3 кнопки <code>Groups</code> на нижней полосе нет: меню групп открывается ПКМ по листу или из палитры <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span>.</p>
 <figure>
 <p><img alt="Две связанные копии группы на разных листах" src="../../assets/images/ourplanecore/groups-linked.svg" />
   </p>
@@ -7345,7 +7435,7 @@
 <tbody>
 <tr>
 <td><code>Create Group...</code></td>
-<td>кнопка <code>Groups</code> на нижней полосе (после <code>Cut</code>), ПКМ по листу &gt; <code>Groups</code>, палитра <code>Create Group</code></td>
+<td>ПКМ по листу &gt; <code>Groups</code>, палитра <code>Create Group</code></td>
 <td>делает группу из выбранных замеров листа</td>
 </tr>
 <tr>
@@ -7380,13 +7470,13 @@
 </tr>
 </tbody>
 </table>
-<p>Клавиш по умолчанию у этих команд нет, назначить их можно в <code>Settings &gt; Keyboard Shortcuts</code> (<a href="../ourplancore-shortcuts/#remap">горячие клавиши</a>). Команды работают в проекте, открытом на запись.</p>
+<p><code>Groups</code> в таблице - это подменю ПКМ по листу. Клавиш по умолчанию у этих команд нет, назначить их можно в <code>Settings &gt; Keyboard Shortcuts</code> (<a href="../ourplancore-shortcuts/#remap">горячие клавиши</a>). Команды работают в проекте, открытом на запись.</p>
 <h2 id="create">Как сделать группу<a class="headerlink" href="#create" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Зачем: один раз собрать узел, который повторяется.
 Нужно: лист с масштабом, замеры уже нарисованы в своих позициях, ни один из них не состоит в другой группе.</p>
 <ol>
 <li>Нажмите <code>Select</code> (<span class="keys"><kbd class="key-e">E</kbd></span>) и выделите замеры рамкой или <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + щелчок. Все замеры должны быть на одном листе.</li>
-<li>Нажмите <code>Groups</code> на нижней полосе (или ПКМ по листу &gt; <code>Groups</code>) &gt; <code>Create Group...</code>.</li>
+<li>Щёлкните ПКМ по листу и выберите <code>Groups</code> &gt; <code>Create Group...</code>. То же в палитре <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span>: <code>Create Group</code>.</li>
 <li>В окне <code>Create Group</code> впишите имя в поле <code>Group name:</code>, например <code>balcony A</code>, и нажмите OK.</li>
 </ol>
 <p>Результат: щелчок или рамка по любому замеру группы выделяет её копию целиком, в статусе <code>Group: balcony A (5 members). Ctrl+C copies; Groups &gt; Edit Group updates all instances.</code></p>
@@ -7413,7 +7503,7 @@
 <h2 id="edit">Как поменять состав во всех копиях: Edit Group<a class="headerlink" href="#edit" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Зачем: в узле поменялся замер, и так должно быть во всех копиях.</p>
 <ol>
-<li>Щёлкните по любой копии группы и нажмите <code>Groups</code> &gt; <code>Edit Group...</code>.</li>
+<li>Щёлкните по любой копии группы, затем ПКМ по листу &gt; <code>Groups</code> &gt; <code>Edit Group...</code>.</li>
 <li>
 <p>Откроется окно <code>Edit Group: &lt;имя&gt; (N instances)</code> с листом этой копии:</p>
 <table>
@@ -7467,7 +7557,7 @@
 <p>Зачем: копию вставили не с тем корпусом или этажом, и её позиции легли не туда.</p>
 <ol>
 <li>Поставьте листу нужную точку и выберите активный корпус (зелёная точка, <a href="../ourplancore-buildings/#root">несколько зданий</a>).</li>
-<li>Щёлкните по копии и нажмите <code>Groups</code> &gt; <code>Route Instance by Sheet...</code>.</li>
+<li>Щёлкните по копии, затем ПКМ по листу &gt; <code>Groups</code> &gt; <code>Route Instance by Sheet...</code>.</li>
 <li>В окне <code>Route Instance: &lt;имя&gt;</code> проверьте таблицу <code>Takeoff</code>, <code>Current folder</code>, <code>Destination folder</code> и нажмите <strong>Apply to this instance</strong>.</li>
 </ol>
 <p>Результат: переехали позиции только этой копии, геометрия и связь остались, другие копии не тронуты. Новые замеры этой копии дальше идут в новое место. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> отменяет перенос.</p>
