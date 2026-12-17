@@ -104,7 +104,7 @@ When you close a file with changes, the app asks whether to save them. Yes: writ
 | hidden in the legend | stay in the file | stay in the copy | no | no |
 | [overlays](overlay.md) | **no**, profile only | **no** | visible layers, under the markups | **no** |
 | [crops](crop.md) | into the file, as a stamp | into the copy, as a stamp | into the sheet | only those written to the file |
-| [legend on the sheet](measure.md#legend-pdf) | into the file, if "Keep on sheet" is on | into the copy, the same | no | only what is written in the file |
+| [legend on the sheet](measure.md#legend-pdf) | into the file, if "Keep on sheet" is on, written again only on changed sheets | into the copy, the same | no | only what is written in the file |
 | [Excel links](excel-link.md) | **no**, profile only; waiting numbers are written into closed workbooks | no, they stay with the open file | no | no |
 
 ## Printing { #print }

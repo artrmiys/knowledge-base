@@ -176,6 +176,7 @@ A snapshot (formerly called a "shadow") is a light PDF with the data of a saved 
 
 ### Work with a snapshot
 
+- The snapshot's sheet shows at once; the project data is read in the background and comes in right after: the takeoff tree and live measurements. The window does not freeze meanwhile, even for a large snapshot.
 - On the right, the takeoff tree with quantities, a name filter and the "This sheet only" checkbox.
 - A click on a takeoff highlights its measurements on the sheet and its row in the legend.
 - The "Select" tool picks a measurement with a click on the sheet or on a legend row. A click on a measurement on the sheet opens the takeoff tree on the right, expands its folders and shows the takeoff. Folders you expanded stay expanded when you pick another takeoff.

@@ -502,12 +502,13 @@ Its own tab in the right panel: the icon with green rows, the top one on the rig
   <figcaption markdown="span">What each action does to a row.</figcaption>
 </figure>
 
-### What is in a row
+### What is in a row { #legend-row }
 
 - One row is one takeoff type, color and name. The scope is picked at the top: **Current sheet** or **Entire PDF**.
 - **Type icon**, as in OurPlanCore: a thick line with dots for distance and line, a rounded square for area, the same with joists for joists, a dot for Count.
 - **Numbers**, as in the OurPlanCore sheet legend: `ft` for lines, `sf` for areas and joists, `ea` for pieces and regular comments. Without a scale the row shows the number of segments or points. In Settings, "Numbers in the legend", you can turn on measurement units (ft-in and others).
 - Each measurement is counted at its own scale if it has one, otherwise at the sheet scale. Measurements without a scale are not added to physical lengths and areas, they are listed separately.
+- Panning and zooming inside a sheet do not recount the legend, so even with **Entire PDF** and hundreds of measurements the sheet moves without delay.
 - The drawing's own content, OurPlanCore snapshot takeoffs and crops are not part of the legend.
 
 ### What you can do
@@ -583,7 +584,8 @@ The "Keep on sheet" checkbox at the bottom of the "Legend" tab. The legend stand
 ### Legend in the PDF { #legend-pdf }
 
 - While "Keep on sheet" is on, ++ctrl+s++ puts the legend into the PDF on every sheet with measurements, looking the same. In Adobe Acrobat it is one object: it can be moved or deleted.
-- The next ++ctrl+s++ replaces it with a new one. If the legend was moved in Acrobat, OurPDF keeps it in the new place. Another corner picked in OurPDF wins.
+- The next ++ctrl+s++ writes the legend again **only on the sheets where something changed**: measurements, names, groups, order or corner. On the other sheets it stays in the file as it was, so saving a large PDF does not slow down and the file does not grow.
+- If the legend was moved in Acrobat, OurPDF keeps it in the new place. Another corner picked in OurPDF wins.
 - Checkbox off: the next ++ctrl+s++ takes the legend out of the PDF.
 - A long legend gets smaller to fit on the sheet whole. Size: Settings, "Measure and comments", "Legend in the PDF on save: size", 2 by default, as in OurPlanCore.
 - "Save As" with editable markups writes the legend too. "Save As" burned in and password-protected PDFs do not write it yet.

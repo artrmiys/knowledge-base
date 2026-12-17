@@ -92,10 +92,12 @@ Good to know:
 
 ## What's new in 1.1 { #whats-new-11 }
 
-Changes after version 1.0.1. Version 1.1.0 came out on November 20, 2026; before it there were 1.1.0-preview builds. Version 1.1.6 came out on December 16, 2026.
+Changes after version 1.0.1. Version 1.1.0 came out on November 20, 2026; before it there were 1.1.0-preview builds. Versions 1.1.6, 1.1.7 and 1.1.8 came out on December 16, 2026.
 
 | Version | What changed | Details |
 | --- | --- | --- |
+| 1.1.8 | panning and zooming inside a sheet no longer recount the legend, a sheet with hundreds of measurements moves as easily as an empty one; OurPlanCore snapshot data is read in the background, the window does not freeze on opening | [What is in a row](measure.md#legend-row), [Snapshots](pages-edit.md#snapshots) |
+| 1.1.7 | with "Keep on sheet" on, ++ctrl+s++ writes the legend again only on sheets where something changed: saving a large PDF does not slow down and the file does not grow | [Legend in the PDF](measure.md#legend-pdf) |
 | 1.1.6 | the order of legend rows is picked from the list under it: areas, lines, points by name; by name A-Z; by type and colour; manual order. Rows are dragged with the mouse by the dots to the right of the name | [Row order](measure.md#legend-order) |
 | 1.1.6 | legend groups, as in OurPlanCore: right-click a row, "Legend group"; a group is a block of its own | [Groups](measure.md#legend-groups) |
 | 1.1.6 | the legend on the sheet in white blocks, as in OurPlanCore; with "Keep on sheet" on, ++ctrl+s++ puts it into the PDF, Acrobat shows it the same way | [Legend in the PDF](measure.md#legend-pdf) |
