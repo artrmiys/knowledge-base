@@ -2830,7 +2830,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#what-is-in-a-row" class="md-nav__link">
+  <a href="#legend-row" class="md-nav__link">
     <span class="md-ellipsis">
       
         What is in a row
@@ -8170,7 +8170,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#what-is-in-a-row" class="md-nav__link">
+  <a href="#legend-row" class="md-nav__link">
     <span class="md-ellipsis">
       
         What is in a row
@@ -9144,12 +9144,13 @@
   </p>
 <figcaption>What each action does to a row.</figcaption>
 </figure>
-<h3 id="what-is-in-a-row">What is in a row<a class="headerlink" href="#what-is-in-a-row" title="Link to this section">&para;</a></h3>
+<h3 id="legend-row">What is in a row<a class="headerlink" href="#legend-row" title="Link to this section">&para;</a></h3>
 <ul>
 <li>One row is one takeoff type, color and name. The scope is picked at the top: <strong>Current sheet</strong> or <strong>Entire PDF</strong>.</li>
 <li><strong>Type icon</strong>, as in OurPlanCore: a thick line with dots for distance and line, a rounded square for area, the same with joists for joists, a dot for Count.</li>
 <li><strong>Numbers</strong>, as in the OurPlanCore sheet legend: <code>ft</code> for lines, <code>sf</code> for areas and joists, <code>ea</code> for pieces and regular comments. Without a scale the row shows the number of segments or points. In Settings, "Numbers in the legend", you can turn on measurement units (ft-in and others).</li>
 <li>Each measurement is counted at its own scale if it has one, otherwise at the sheet scale. Measurements without a scale are not added to physical lengths and areas, they are listed separately.</li>
+<li>Panning and zooming inside a sheet do not recount the legend, so even with <strong>Entire PDF</strong> and hundreds of measurements the sheet moves without delay.</li>
 <li>The drawing's own content, OurPlanCore snapshot takeoffs and crops are not part of the legend.</li>
 </ul>
 <h3 id="what-you-can-do">What you can do<a class="headerlink" href="#what-you-can-do" title="Link to this section">&para;</a></h3>
@@ -9287,7 +9288,8 @@
 <h3 id="legend-pdf">Legend in the PDF<a class="headerlink" href="#legend-pdf" title="Link to this section">&para;</a></h3>
 <ul>
 <li>While "Keep on sheet" is on, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> puts the legend into the PDF on every sheet with measurements, looking the same. In Adobe Acrobat it is one object: it can be moved or deleted.</li>
-<li>The next <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> replaces it with a new one. If the legend was moved in Acrobat, OurPDF keeps it in the new place. Another corner picked in OurPDF wins.</li>
+<li>The next <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> writes the legend again <strong>only on the sheets where something changed</strong>: measurements, names, groups, order or corner. On the other sheets it stays in the file as it was, so saving a large PDF does not slow down and the file does not grow.</li>
+<li>If the legend was moved in Acrobat, OurPDF keeps it in the new place. Another corner picked in OurPDF wins.</li>
 <li>Checkbox off: the next <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> takes the legend out of the PDF.</li>
 <li>A long legend gets smaller to fit on the sheet whole. Size: Settings, "Measure and comments", "Legend in the PDF on save: size", 2 by default, as in OurPlanCore.</li>
 <li>"Save As" with editable markups writes the legend too. "Save As" burned in and password-protected PDFs do not write it yet.</li>

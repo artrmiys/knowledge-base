@@ -2830,7 +2830,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
+  <a href="#legend-row" class="md-nav__link">
     <span class="md-ellipsis">
       
         Что в строке
@@ -2841,7 +2841,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
+  <a href="#_9" class="md-nav__link">
     <span class="md-ellipsis">
       
         Что можно сделать
@@ -2967,7 +2967,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_11" class="md-nav__link">
+  <a href="#_10" class="md-nav__link">
     <span class="md-ellipsis">
       
         См. также
@@ -8170,7 +8170,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
+  <a href="#legend-row" class="md-nav__link">
     <span class="md-ellipsis">
       
         Что в строке
@@ -8181,7 +8181,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
+  <a href="#_9" class="md-nav__link">
     <span class="md-ellipsis">
       
         Что можно сделать
@@ -8307,7 +8307,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_11" class="md-nav__link">
+  <a href="#_10" class="md-nav__link">
     <span class="md-ellipsis">
       
         См. также
@@ -9144,15 +9144,16 @@
   </p>
 <figcaption>Что делает каждое действие со строкой.</figcaption>
 </figure>
-<h3 id="_9">Что в строке<a class="headerlink" href="#_9" title="Прямая ссылка на раздел">&para;</a></h3>
+<h3 id="legend-row">Что в строке<a class="headerlink" href="#legend-row" title="Прямая ссылка на раздел">&para;</a></h3>
 <ul>
 <li>Одна строка соответствует одному типу, цвету и имени тейкофа. Сверху выбирается область: <strong>Текущий лист</strong> или <strong>Весь PDF</strong>.</li>
 <li><strong>Значок типа</strong>, как в OurPlanCore: толстая линия с точками для расстояния и линии, скруглённый квадрат для площади, он же с балками для joists, точка для Count.</li>
 <li><strong>Числа</strong>, как в легенде листа OurPlanCore: <code>ft</code> для линий, <code>sf</code> для площадей и joists, <code>ea</code> для штук и обычных комментариев. Без масштаба строка пишет число отрезков или точек. В Настройках, "Числа в легенде", можно включить единицы замеров (ft-in и другие).</li>
 <li>Каждый замер считается в своём масштабе, если он задан, иначе в масштабе листа. Замеры без масштаба к физическим длинам и площадям не прибавляются, они указаны отдельно.</li>
+<li>Сдвиг и зум внутри листа легенду не пересчитывают, поэтому и в области "Весь PDF" с сотнями замеров лист двигается без задержки.</li>
 <li>Содержимое самого чертежа, такеоффы снимка OurPlanCore и кропы в легенду не входят.</li>
 </ul>
-<h3 id="_10">Что можно сделать<a class="headerlink" href="#_10" title="Прямая ссылка на раздел">&para;</a></h3>
+<h3 id="_9">Что можно сделать<a class="headerlink" href="#_9" title="Прямая ссылка на раздел">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -9287,7 +9288,8 @@
 <h3 id="legend-pdf">Легенда в PDF<a class="headerlink" href="#legend-pdf" title="Прямая ссылка на раздел">&para;</a></h3>
 <ul>
 <li>Пока стоит галочка "Оставить на листе", <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> кладёт легенду в PDF на каждый лист с замерами, в том же виде. В Adobe Acrobat это один объект: его можно передвинуть или удалить.</li>
-<li>Следующее <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> заменяет её новой. Если легенду передвинули в Acrobat, OurPDF оставит её на новом месте. Другой угол, выбранный в OurPDF, важнее.</li>
+<li>Следующее <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> пишет легенду заново <strong>только на тех листах, где что-то изменилось</strong>: замеры, имена, группы, порядок или угол. На остальных листах она остаётся в файле как была, поэтому сохранение большого PDF не замедляется и файл не растёт.</li>
+<li>Если легенду передвинули в Acrobat, OurPDF оставит её на новом месте. Другой угол, выбранный в OurPDF, важнее.</li>
 <li>Сняли галочку: при следующем <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> легенда уходит из PDF.</li>
 <li>Длинная легенда становится мельче, чтобы целиком поместиться на листе. Размер: Настройки, "Измерение и комментарии", "Легенда в PDF при сохранении: размер", по умолчанию 2, как в OurPlanCore.</li>
 <li>"Сохранить как" с редактируемыми пометками тоже пишет легенду. "Сохранить как" с вжиганием и PDF с паролем её пока не пишут.</li>
@@ -9492,7 +9494,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="_11">См. также<a class="headerlink" href="#_11" title="Прямая ссылка на раздел">&para;</a></h2>
+<h2 id="_10">См. также<a class="headerlink" href="#_10" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
 <li><a href="../window/">Окно программы</a></li>
 <li><a href="../excel-link/">Связь с Excel</a></li>
