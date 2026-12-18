@@ -1,71 +1,108 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMinYMin slice" role="img" aria-labelledby="title desc">
-  <title id="title">Wall panel</title>
-  <desc id="desc">Axonometric cutaway of a wall panel. Jack studs support the header. A partial sheet of sheathing is visible behind the studs.</desc>
+  <title id="title">Two wood walls in one building</title>
+  <desc id="desc">Above the podium the supplier provides a framed window opening and sheathing on one face. The wood wall below the slab is stick framed on site. Measure both walls in full.</desc>
   <defs>
-    <pattern id="wood" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="9" height="9" fill="#f0dbbb"/><path d="M0 0V9" stroke="#d5b487" stroke-width="1.6"/></pattern>
-    <pattern id="focus" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="7" height="7" fill="#d7edd7"/><path d="M0 0V7" stroke="#76b27b" stroke-width="2"/></pattern>
-    <pattern id="ply" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#ead3a5"/><path d="M2 5l4 -3M8 8l4 2M11 1l1 3M1 9l3 1" stroke="#a47c46" stroke-width="1.2"/></pattern>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e9d3b0"/><path d="M0 0V7" stroke="#ac8655" stroke-width="1.2"/></pattern>
+    <pattern id="osb" width="19" height="16" patternUnits="userSpaceOnUse">
+      <rect width="19" height="16" fill="#dfc08b"/>
+      <path d="M2 4l5 -2M7 13l4 -5M13 3l4 2M1 10l3 3M15 14l3 -4" stroke="#b18b54" stroke-width="1.4"/>
+      <path d="M1 7l5 -2M12 8l4 2M9 15l4 -2" stroke="#f8dfb2" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="concrete" width="29" height="18" patternUnits="userSpaceOnUse">
+      <rect width="29" height="18" fill="#d7dcdf"/>
+      <path d="M7 12l3 -5 3 6zM24 4l-4 2 -1 -4z" fill="none" stroke="#9ca6ad" stroke-width=".85"/>
+      <path d="M2 3h1M17 15h1M26 10h1" stroke="#919da7" stroke-width="1.7"/>
+    </pattern>
     <style>
-      text { font-family: Inter, "Segoe UI", Arial, sans-serif }
-      .title { font-size: 22px; font-weight: 700 }
-      .label { font-size: 20px; font-weight: 650 }
-      .strong, .dim { font-size: 18px; font-weight: 650 }
-      .note { font-size: 17px }
-      .num { font-size: 16px; font-weight: 700 }
-      .tag { font-size: 15px; font-weight: 650; letter-spacing: 1px }
-      .second { transform: translate(400px, 0) }
-      @media (max-aspect-ratio: 1/1) { .pair { transform: scale(.5) } .second { transform: translate(0, 200px) scale(.5) } }
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #23312c }
+      .number { font-size: 17px; font-weight: 700; fill: #fff }
+      .head { font-size: 22px; font-weight: 700 }
+      .body { font-size: 18px }
+      .podium { font-size: 17px; font-weight: 600 }
+      .takeoff { font-size: 17px; font-weight: 650 }
+      .legend { transform: translate(400px,0) }
+      @media (max-aspect-ratio:1/1) {
+        .section { transform: scale(.5) }
+        .legend { transform: translate(0,200px) scale(.5) }
+      }
     </style>
   </defs>
   <rect width="800" height="800" fill="#fff"/>
-  <g class="pair" stroke-linejoin="round">
-    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Wall panel cutaway</text>
-    <g transform="matrix(1 -0.085 0 1 24 105)">
-    <rect x="245" y="0" width="106" height="227" fill="url(#ply)" stroke="#865f38" stroke-width="1.5"/>
-    <circle cx="258" cy="6" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="258" cy="52" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="258" cy="98" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="258" cy="144" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="258" cy="190" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="258" cy="220" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="330" cy="6" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="330" cy="52" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="330" cy="98" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="330" cy="144" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="330" cy="190" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <circle cx="330" cy="220" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
-    <path d="M0 224l15 -9h336l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 224l15 -9v11l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="224" width="336" height="11" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M325 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="325" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M270 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M281 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="270" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M219 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M230 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="219" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M208 82l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M219 82l15 -9v142l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="208" y="82" width="11" height="142" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
-    <path d="M99 82l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M110 82l15 -9v142l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="99" y="82" width="11" height="142" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
-    <path d="M99 51l15 -9h120l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M219 51l15 -9v31l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="99" y="51" width="120" height="31" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
-    <path d="M128 22l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M139 22l15 -9v29l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="128" y="22" width="11" height="29" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
-    <path d="M180 22l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M191 22l15 -9v29l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="180" y="22" width="11" height="29" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
-    <path d="M88 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M99 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="88" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M44 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M55 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="44" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M0 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M11 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M0 11l15 -9h336l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 11l15 -9v11l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="11" width="336" height="11" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
-    <path d="M0 0l15 -9h336l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 0l15 -9v11l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="0" width="336" height="11" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+  <g class="section">
+    <!-- Concrete columns support the podium. -->
+    <g stroke="#78858e" stroke-width="1.15" fill="url(#concrete)">
+      <path d="M19 221H41V371H19zM359 221H381V371H359z"/>
+      <rect x="10" y="181" width="380" height="40"/>
+      <rect x="10" y="371" width="380" height="15"/>
     </g>
-    <circle cx="78" cy="111" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="78" y="116.6" class="num" text-anchor="middle" fill="#fff">1</text>
-    <circle cx="78" cy="329" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="78" y="334.6" class="num" text-anchor="middle" fill="#fff">1</text>
-    <circle cx="299" cy="239" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="299" y="244.6" class="num" text-anchor="middle" fill="#fff">2</text>
-    <circle cx="182" cy="157" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="182" y="162.6" class="num" text-anchor="middle" fill="#fff">3</text>
-    <circle cx="130" cy="263" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="130" y="268.6" class="num" text-anchor="middle" fill="#fff">3</text>
-    <circle cx="326" cy="144" r="13" fill="#9e5307" stroke="#fff" stroke-width="2"/><text x="326" y="149.6" class="num" text-anchor="middle" fill="#fff">4</text>
-    <text x="190" y="221" class="note" font-weight="600" text-anchor="middle" fill="#475861">Opening</text>
-    <text x="190" y="246" class="tag" text-anchor="middle" fill="#475861">RO</text>
-    <path d="M24 346V377M360 319V377" fill="none" stroke="#63727b" stroke-width="1.2"/>
-    <path d="M17 372H367 M24 364v16m-5 -3l10 -10 M360 364v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="192" y="362" class="dim" text-anchor="middle" fill="#475861">Full wall length</text>
+    <rect x="66" y="186" width="268" height="30" fill="#edf0f2" rx="2"/>
+    <text x="200" y="207" class="podium" text-anchor="middle">Concrete podium slab</text>
+    <g transform="translate(44 31)" stroke-linejoin="round">
+      <!-- Front elevation. The header bears on two jacks between full-height kings. -->
+      <g stroke="#8a6a3f" stroke-width="1.1" fill="#ecd9b9">
+        <rect x="0" y="0" width="312" height="5"/><rect x="0" y="5" width="312" height="5"/><rect x="0" y="145" width="312" height="5"/>
+        <rect x="0" y="10" width="5" height="135"/>
+        <rect x="26" y="10" width="5" height="135"/>
+        <rect x="52" y="10" width="5" height="135"/>
+        <rect x="78" y="10" width="5" height="135" fill="#cbb492"/>
+        <rect x="182" y="10" width="5" height="135" fill="#cbb492"/>
+        <rect x="208" y="10" width="5" height="135"/>
+        <rect x="234" y="10" width="5" height="135"/>
+        <rect x="260" y="10" width="5" height="135"/>
+        <rect x="286" y="10" width="5" height="135"/>
+        <rect x="307" y="10" width="5" height="135"/>
+        <rect x="83" y="37" width="5" height="108"/><rect x="177" y="37" width="5" height="108"/>
+        <rect x="104" y="10" width="5" height="11"/><rect x="104" y="107" width="5" height="38"/>
+        <rect x="130" y="10" width="5" height="11"/><rect x="130" y="107" width="5" height="38"/>
+        <rect x="156" y="10" width="5" height="11"/><rect x="156" y="107" width="5" height="38"/>
+        <rect x="83" y="21" width="99" height="16" fill="url(#hatch)"/>
+        <rect x="88" y="102" width="89" height="5"/>
+      </g>
+      <path d="M88.7 37.7h87.6v63.6H88.7z" fill="#e8f1fd"/>
+      <!-- Partial sheathing on the factory panel. -->
+      <path d="M236.5 0H312V150H236.5z" fill="url(#osb)" stroke="#8a6a3f" stroke-width="1.1"/>
+      <path d="M240 4h68 M240 146h68 M240 4v142 M308 4v142" fill="none" stroke="#715234" stroke-linecap="round" stroke-width="2.2" stroke-dasharray=".1 14"/>
+    </g>
+    <g transform="translate(44 221)" stroke-linejoin="round">
+      <!-- Front elevation. The header bears on two jacks between full-height kings. -->
+      <g stroke="#8a6a3f" stroke-width="1.1" fill="#ecd9b9">
+        <rect x="0" y="0" width="312" height="5"/><rect x="0" y="5" width="312" height="5"/><rect x="0" y="145" width="312" height="5"/>
+        <rect x="0" y="10" width="5" height="135"/>
+        <rect x="26" y="10" width="5" height="135"/>
+        <rect x="52" y="10" width="5" height="135"/>
+        <rect x="78" y="10" width="5" height="135" fill="#cbb492"/>
+        <rect x="182" y="10" width="5" height="135" fill="#cbb492"/>
+        <rect x="208" y="10" width="5" height="135"/>
+        <rect x="234" y="10" width="5" height="135"/>
+        <rect x="260" y="10" width="5" height="135"/>
+        <rect x="286" y="10" width="5" height="135"/>
+        <rect x="307" y="10" width="5" height="135"/>
+        <rect x="83" y="37" width="5" height="108"/><rect x="177" y="37" width="5" height="108"/>
+        <rect x="104" y="10" width="5" height="11"/><rect x="104" y="107" width="5" height="38"/>
+        <rect x="130" y="10" width="5" height="11"/><rect x="130" y="107" width="5" height="38"/>
+        <rect x="156" y="10" width="5" height="11"/><rect x="156" y="107" width="5" height="38"/>
+        <rect x="83" y="21" width="99" height="16" fill="url(#hatch)"/>
+        <rect x="88" y="102" width="89" height="5"/>
+      </g>
+      <path d="M88.7 37.7h87.6v63.6H88.7z" fill="#e8f1fd"/>
+
+    </g>
+    <g transform="translate(98 87)"><circle r="14.5" fill="#2e7d32" stroke="white" stroke-width="2"/><text x="0" y="6" class="number" text-anchor="middle">1</text></g>
+    <g transform="translate(98 277)"><circle r="14.5" fill="#975215" stroke="white" stroke-width="2"/><text x="0" y="6" class="number" text-anchor="middle">2</text></g>
   </g>
-  <g class="pair second" stroke-linejoin="round">
-    <path d="M0 20V380 M20 0H380" stroke="#dde5df"/>
-    <circle cx="34" cy="39" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="44.6" class="num" text-anchor="middle" fill="#fff">1</text><text x="57" y="45" class="label" text-anchor="start" fill="#24342e">Top / bottom plates</text><text x="57" y="69" class="note" text-anchor="start" fill="#475861">Top and bottom of the frame.</text>
-    <circle cx="34" cy="106" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="111.6" class="num" text-anchor="middle" fill="#fff">2</text><text x="57" y="112" class="label" text-anchor="start" fill="#24342e">Studs</text><text x="57" y="136" class="note" text-anchor="start" fill="#475861">Full-height studs between plates.</text>
-    <circle cx="34" cy="175" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="180.6" class="num" text-anchor="middle" fill="#fff">3</text><text x="57" y="181" class="label" text-anchor="start" fill="#24342e">Header + jack studs</text><text x="57" y="205" class="note" text-anchor="start" fill="#475861">Jack studs carry the header.</text><text x="57" y="227" class="note" text-anchor="start" fill="#475861">This opening is framed at the plant.</text>
-    <circle cx="34" cy="266" r="13" fill="#9e5307" stroke="#fff" stroke-width="2"/><text x="34" y="271.6" class="num" text-anchor="middle" fill="#fff">4</text><text x="57" y="272" class="label" text-anchor="start" fill="#24342e">Sheathing</text><text x="57" y="296" class="note" text-anchor="start" fill="#475861">Only part of the sheet is shown.</text><text x="57" y="318" class="note" text-anchor="start" fill="#475861">Check the face, layers and WRB.</text>
-    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Check the panel package</text>
+  <g class="legend">
+    <g transform="translate(26 48)"><circle r="14.5" fill="#2e7d32" stroke="white" stroke-width="2"/><text x="0" y="6" class="number" text-anchor="middle">1</text></g>
+    <text x="51" y="55" class="head">Above the slab</text>
+    <text x="51" y="86" class="body">The supplier includes the studs,</text>
+    <text x="51" y="110" class="body">plates, header and sheathing</text>
+    <text x="51" y="134" class="body">on one face of the panel.</text>
+    <text x="51" y="166" class="takeoff" style="fill:#2e7d32">Leave these out of the DFL</text>
+    <path d="M12 201H377" stroke="#c9d4cd" stroke-width="1.4"/>
+    <g transform="translate(26 241)"><circle r="14.5" fill="#975215" stroke="white" stroke-width="2"/><text x="0" y="6" class="number" text-anchor="middle">2</text></g>
+    <text x="51" y="248" class="head">Below the slab</text>
+    <text x="51" y="279" class="body">The crew builds this wall on site.</text>
+    <text x="51" y="303" class="body">Count studs, plates, the header</text>
+    <text x="51" y="327" class="body">and sheathing per the plans.</text>
+    <text x="51" y="359" class="takeoff" style="fill:#975215">Include the framing in the DFL</text>
   </g>
 </svg>

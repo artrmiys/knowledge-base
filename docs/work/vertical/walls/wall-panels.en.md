@@ -1,17 +1,20 @@
 # Wall Panels: what we count
 
 <figure markdown>
-  ![Wall panel with plates, studs, a header on jack studs and a partial sheet of sheathing](../../../assets/images/walls/wall-panel-package.svg){ .kb-detail-pair }
-  <figcaption markdown="span">Measure the full wall length. This panel includes the header and opening studs. Check the panel drawings for the sheathed face and whether the package includes WRB.</figcaption>
+  ![A prefabricated wall above the concrete podium and a site-built wood wall below it.](../../../assets/images/walls/wall-panel-package.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Measure both walls in full. The two windows require just one header in the DFL, the one below the slab. The panel supplier provides the upper header. Check the panel drawings to confirm what the supplier includes.</figcaption>
 </figure>
 
 ## What it is
 
-A wall panel is a factory-built wall section (studs, plates, opening framing, often
-one side of sheathing and WRB). On a panel job we do not duplicate the factory
-framing; we count the loose scope and the stick exceptions. The word `panels` in the scope does not
-mean "do not count the walls": the walls are still measured in full, so that
-sheathing, headers, holdowns and exceptions are figured from real lengths.
+On a `Frame. Wall panels` job, another contractor supplies factory-built
+wall sections. In the DFL, include loose items installed in the field and
+materials for walls the crew frames on site.
+
+**Why measure the full wall?** You may need the length to calculate
+sheathing on the second face. If the SW schedule calls for both faces
+and the panel comes sheathed on one, count one additional face.
+Count [holdowns](../sheathing/holdowns.md) separately at the locations shown on the plan.
 
 ## Where to find it on the plans
 
@@ -76,10 +79,12 @@ An addition and a remodel inside an existing frame can have a different scope; t
 `reconstruction` alone neither turns the panel rule on nor off.
 Details: [Reconstruction](../../../work-types/reconstruction.md).
 
-In the DFL, on panel floors the stick block stays under the local note
-`Note: Optional stick frame, if walls are not panels; verify`. The template
-note `Walls are panels by others` is deleted if there are no panels in the scope.
-The reviewer strikes an optional with no reason: every optional block has a note saying why.
+### When to include Optional Stick Frame Walls { #optional-stick }
+
+Keep the `Optional Stick Frame Walls` block only when the client or lead
+estimator requests a separate price for stick framing the panelized walls.
+Wood walls below the podium belong in the base estimate. If the job has
+no panels, remove the template note `Walls are panels by others`.
 
 ## Common mistakes
 
@@ -96,13 +101,13 @@ Walkthrough with examples: [all wall mistakes](../../../start/common-mistakes.md
 
 ```text
 Note: Walls are panels by others; walls below podium counted as stick framing.
-Note: Optional stick frame, if walls are not panels; verify.      (under the floor header)
+Note: Optional stick frame, if walls are not panels; verify.
 Note: New walls within existing frame counted as stick framing.
 ```
 
 <figure markdown>
   ![Excel example - Wall Panels: what we count (A:H)](../../../assets/images/excel-examples/wall-panels.png){ width="792" loading="lazy" }
-  <figcaption markdown="span">Three examples of local notes. Use the one that fits the job.</figcaption>
+  <figcaption markdown="span">Notes go on consecutive rows directly under the heading. Row 21 fits the building shown above. Row 22 is for a requested alternate and row 23 is for a remodel.</figcaption>
 </figure>
 
 ## See also

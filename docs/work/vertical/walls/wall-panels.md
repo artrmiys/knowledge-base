@@ -1,17 +1,20 @@
 # Wall Panels (панельные стены: что считаем)
 
 <figure markdown>
-  ![Стеновая панель с проёмом. Обвязки, стойки, header на jack studs и часть обшивки](../../../assets/images/walls/wall-panel-package.svg){ .kb-detail-pair }
-  <figcaption markdown="span">Замерь всю стену по длине. В этом примере header и стойки проёма уже в панели. По panel drawings проверь, с какой стороны установлена sheathing и входит ли WRB в поставку.</figcaption>
+  ![Верхнюю стену поставляют готовой панелью. Под бетонной плитой деревянную стену собирают на месте.](../../../assets/images/walls/wall-panel-package.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Замерь обе стены полностью. На схеме два окна, но в DFL попадает одна перемычка (header) под плитой. Верхнюю уже поставляет завод. Состав панели проверь по panel drawings.</figcaption>
 </figure>
 
 ## Что это
 
-Wall panel - заводской участок стены (studs, plates, каркас проёмов, часто
-одна сторона sheathing и WRB). На panel-job мы не дублируем заводской
-каркас, а считаем loose scope и stick-исключения. Слово `panels` в scope не
-означает "стены не считать": стены всё равно меряются полностью, чтобы
-обшивка, headers, holdowns и исключения считались от реальных длин.
+При `Frame. Wall panels` другой подрядчик собирает на заводе и поставляет
+готовые участки стен. В DFL включаем то, что бригада устанавливает отдельно
+на площадке, и стены, которые она собирает из досок (stick framing).
+
+**Зачем замерять всю стену?** Длина нужна, например, для расчёта дополнительной
+обшивки. Если SW schedule требует обшить стену с двух сторон, а завод уже
+обшил одну, посчитай только вторую. [Holdowns](../sheathing/holdowns.md)
+считай отдельно по точкам на плане.
 
 ## Где искать на чертежах
 
@@ -76,10 +79,12 @@ new subfloor over all existing flooring, включаем всю площадь 
 `reconstruction` само по себе не включает и не выключает панельное правило.
 Подробно: [Reconstruction](../../../work-types/reconstruction.md).
 
-В DFL на этажах с панелями stick-блок остаётся под локальной нотой
-`Note: Optional stick frame, if walls are not panels; verify`. Шаблонная
-нота `Walls are panels by others` удаляется, если панелей в scope нет.
-Optional без причины ревьюер снимает: у каждого optional-блока нота, почему.
+### Когда нужен Optional Stick Frame Walls { #optional-stick }
+
+Оставь блок `Optional Stick Frame Walls`, только если заказчик или руководитель
+попросил отдельно оценить сборку стен на месте вместо поставки панелей.
+Деревянные стены под плитой входят в основной расчёт. Если панелей в заказе
+нет, убери шаблонную ноту `Walls are panels by others`.
 
 ## Частые ошибки
 
@@ -96,13 +101,13 @@ Optional без причины ревьюер снимает: у каждого 
 
 ```text
 Note: Walls are panels by others; walls below podium counted as stick framing.
-Note: Optional stick frame, if walls are not panels; verify.      (под заголовком этажа)
+Note: Optional stick frame, if walls are not panels; verify.
 Note: New walls within existing frame counted as stick framing.
 ```
 
 <figure markdown>
   ![Пример в Excel - Wall Panels (панельные стены: что считаем) (A:H)](../../../assets/images/excel-examples/wall-panels.png){ width="792" loading="lazy" }
-  <figcaption markdown="span">Три примера локальных Note. Выбери формулировку, которая подходит к проекту.</figcaption>
+  <figcaption markdown="span">Заметки идут подряд сразу под заголовком. Для здания на схеме подходит строка 21. Строка 22 нужна при запросе альтернативного расчёта, строка 23 относится к реконструкции.</figcaption>
 </figure>
 
 ## См. также
