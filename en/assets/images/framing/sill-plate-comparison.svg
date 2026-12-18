@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMinYMin slice" role="img" aria-labelledby="title desc">
+  <title id="title">Sill plate and bottom plate</title>
+  <desc id="desc">Aligned sections. The red sill stays on the foundation. The green bottom plate moves up with the wall when floor framing is present.</desc>
+  <defs>
+    <pattern id="wood" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="9" height="9" fill="#f0dbbb"/><path d="M0 0V9" stroke="#d5b487" stroke-width="1.6"/></pattern>
+    <pattern id="focus" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="7" height="7" fill="#d7edd7"/><path d="M0 0V7" stroke="#76b27b" stroke-width="2"/></pattern>
+    <pattern id="ply" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#ead3a5"/><path d="M2 5l4 -3M8 8l4 2M11 1l1 3M1 9l3 1" stroke="#a47c46" stroke-width="1.2"/></pattern>
+    <pattern id="conc" width="24" height="21" patternUnits="userSpaceOnUse"><rect width="24" height="21" fill="#e0e5e7"/><path d="M3 6l4 -3 2 5zM17 13l4 3 -6 2z" fill="#b0bbc1"/><circle cx="16" cy="5" r="1" fill="#94a3ac"/><circle cx="6" cy="15" r="1" fill="#94a3ac"/></pattern>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif }
+      .title { font-size: 22px; font-weight: 700 }
+      .label { font-size: 20px; font-weight: 650 }
+      .strong, .dim { font-size: 18px; font-weight: 650 }
+      .note { font-size: 17px }
+      .num { font-size: 16px; font-weight: 700 }
+      .tag { font-size: 15px; font-weight: 650; letter-spacing: 1px }
+      .second { transform: translate(400px, 0) }
+      @media (max-aspect-ratio: 1/1) { .pair { transform: scale(.5) } .second { transform: translate(0, 200px) scale(.5) } }
+    </style>
+  </defs>
+  <rect width="800" height="800" fill="#fff"/>
+  <g class="pair" stroke-linejoin="round">
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Without floor framing</text>
+    <rect x="29" y="266" width="137" height="110" fill="url(#conc)" stroke="#63727b" stroke-width="1.5"/>
+    <path d="M26 376h53l6 -6 9 12 6 -6h69" fill="none" stroke="#63727b" stroke-width="1.4"/>
+    <rect x="39" y="260" width="108" height="6" fill="#c5d8da" stroke="#63727b" stroke-width="1.3"/>
+    <rect x="39" y="235" width="108" height="25" fill="#f6cdc4" stroke="#aa3832" stroke-width="2.2"/>
+    <rect x="39" y="210" width="108" height="25" fill="url(#focus)" stroke="#2e7d32" stroke-width="2.1"/>
+    <rect x="39" y="65" width="108" height="145" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <path d="M34 65h39l6 -6 9 12 6 -6h59" fill="none" stroke="#63727b" stroke-width="1.4"/>
+    <text x="210" y="106" class="label" text-anchor="start" fill="#24342e">Wall stud</text>
+    <path d="M128 100H200" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="128" cy="100" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <path d="M96 235V330h22" fill="none" stroke="#394952" stroke-width="10"/>
+    <path d="M96 235V330h22" fill="none" stroke="#a5b1b9" stroke-width="5"/>
+    <path d="M136 223H170L191 187H201" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="136" cy="223" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <text x="210" y="193" class="label" text-anchor="start" fill="#2e7d32">Bottom plate</text>
+    <path d="M135 247H201" fill="none" stroke="#aa3832" stroke-width="1.7"/><circle cx="135" cy="247" r="3.4" fill="#aa3832" stroke="white" stroke-width="1"/>
+    <text x="210" y="253" class="label" text-anchor="start" fill="#aa3832">P.T. sill plate</text>
+    <path d="M96 294H201" fill="none" stroke="#475861" stroke-width="1.7"/><circle cx="96" cy="294" r="3.4" fill="#475861" stroke="white" stroke-width="1"/>
+    <text x="210" y="300" class="label" text-anchor="start" fill="#24342e">Anchor bolt</text>
+    <path d="M145 351H201" fill="none" stroke="#475861" stroke-width="1.7"/><circle cx="145" cy="351" r="3.4" fill="#475861" stroke="white" stroke-width="1"/>
+    <text x="210" y="357" class="label" text-anchor="start" fill="#24342e">Foundation wall</text>
+  </g>
+  <g class="pair second" stroke-linejoin="round">
+    <path d="M0 20V380 M20 0H380" stroke="#dde5df"/>
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">With floor framing</text>
+    <rect x="29" y="266" width="137" height="110" fill="url(#conc)" stroke="#63727b" stroke-width="1.5"/>
+    <path d="M26 376h53l6 -6 9 12 6 -6h69" fill="none" stroke="#63727b" stroke-width="1.4"/>
+    <rect x="39" y="260" width="108" height="6" fill="#c5d8da" stroke="#63727b" stroke-width="1.3"/>
+    <rect x="39" y="235" width="108" height="25" fill="#f6cdc4" stroke="#aa3832" stroke-width="2.2"/>
+    <rect x="39" y="94" width="108" height="25" fill="url(#focus)" stroke="#2e7d32" stroke-width="2.1"/>
+    <rect x="39" y="65" width="108" height="29" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <path d="M34 65h39l6 -6 9 12 6 -6h59" fill="none" stroke="#63727b" stroke-width="1.4"/>
+    <rect x="39" y="119" width="127" height="14" fill="url(#ply)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="39" y="133" width="22" height="102" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="61" y="133" width="105" height="102" fill="#f8ead2" stroke="#865f38" stroke-width="1.5"/>
+    <path d="M166 115v49l6 6 -12 10 6 6v54" fill="none" stroke="#865f38" stroke-width="1.5"/>
+    <path d="M151 126H177L193 106H205" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="151" cy="126" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <text x="215" y="112" class="strong" text-anchor="start" fill="#24342e">Subfloor</text>
+    <path d="M50 152H205" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="50" cy="152" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <text x="215" y="158" class="strong" text-anchor="start" fill="#24342e">Rim board</text>
+    <path d="M151 194H205" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="151" cy="194" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <text x="215" y="200" class="strong" text-anchor="start" fill="#24342e">Joist</text>
+    <path d="M96 209V330h22" fill="none" stroke="#394952" stroke-width="10"/>
+    <path d="M96 209V330h22" fill="none" stroke="#a5b1b9" stroke-width="5"/>
+    <rect x="75" y="229" width="42" height="6" fill="#a5b1b9" stroke="#394952" stroke-width="1.5"/>
+    <rect x="84" y="216" width="24" height="13" fill="#70818c" stroke="#394952" stroke-width="1.5"/>
+    <path d="M136 107H170L191 71H201" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="136" cy="107" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <text x="210" y="77" class="label" text-anchor="start" fill="#2e7d32">Bottom plate</text>
+    <path d="M135 247H201" fill="none" stroke="#aa3832" stroke-width="1.7"/><circle cx="135" cy="247" r="3.4" fill="#aa3832" stroke="white" stroke-width="1"/>
+    <text x="210" y="253" class="label" text-anchor="start" fill="#aa3832">P.T. sill plate</text>
+    <path d="M96 294H201" fill="none" stroke="#475861" stroke-width="1.7"/><circle cx="96" cy="294" r="3.4" fill="#475861" stroke="white" stroke-width="1"/>
+    <text x="210" y="300" class="label" text-anchor="start" fill="#24342e">Anchor bolt</text>
+    <path d="M145 351H201" fill="none" stroke="#475861" stroke-width="1.7"/><circle cx="145" cy="351" r="3.4" fill="#475861" stroke="white" stroke-width="1"/>
+    <text x="210" y="357" class="label" text-anchor="start" fill="#24342e">Foundation wall</text>
+  </g>
+</svg>

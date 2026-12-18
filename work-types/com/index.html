@@ -7477,9 +7477,9 @@
 <p>Большие проекты: multifamily, отели, подиумные здания, mixed-use. Много
 этажей, коридоры, demising-стены, шахты, часто wall panels и FRT.</p>
 <figure>
-<p><img alt="Деталь: перекрытие у наружной стены с rim board и ladder truss" src="../../assets/images/confluence/confluence-054.png" />
+<p><img alt="Перекрытие у наружной стены. Ladder truss, rim board, раскос и вертикальная 2x4" class="kb-detail-pair" src="../../assets/images/framing/exterior-ladder-truss.svg" />
   </p>
-<figcaption>Типичный узел COM: ladder truss у наружной стены, rim board по периметру, 2x4 brace at 4' o.c. На panel-job стена в панели, а rim, blocking и brace - loose, их считаем.</figcaption>
+<figcaption>На panel-job проверь loose scope по периметру. В этом узле на каждый раскос 2x4 с шагом 4' o.c. показана ещё одна вертикальная 2x4. Rim board и blocking проверь отдельно.</figcaption>
 </figure>
 <h2 id="_1">Что это<a class="headerlink" href="#_1" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>COM отличается от жилого дома не размером, а составом: стены делятся на
@@ -7537,9 +7537,9 @@ loose - <a href="../../work/vertical/openings/headers/">Headers</a>.</p>
 <h2 id="studs-spacing-extra-studs-dbl-extra">Studs: spacing, extra studs, dbl extra<a class="headerlink" href="#studs-spacing-extra-studs-dbl-extra" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Каркас стены - не только field studs с шагом. Считаем три группы:</p>
 <figure>
-<p><img alt="Stud spacing, extra studs and double studs" src="../../assets/images/framing/stud-spacing-extra.svg" />
+<p><img alt="Рядовые стойки, усиление угла и проёма, сдвоенные стойки на несущем участке" class="kb-detail-pair" src="../../assets/images/framing/stud-spacing-extra.svg" />
   </p>
-<figcaption>Field studs 16" o.c., extra (corner, king/jack/cripple), dbl на bearing и demising.</figcaption>
+<figcaption>Шаг измеряй между осями рядовых стоек. У проёма зелёным отмечены king, jack и короткие cripples. Вторую стойку на участке BW добавляй по stud schedule этажа.</figcaption>
 </figure>
 <table>
 <thead>
@@ -7553,7 +7553,7 @@ loose - <a href="../../work/vertical/openings/headers/">Headers</a>.</p>
 <tr>
 <td>Field studs</td>
 <td>По полю стены</td>
-<td>По фактору шага (база16 = 1.1, база24 = 0.625) - <a href="../../reference/formulas/#stud-spacing-factors">Формулы</a></td>
+<td>По фактору шага (база 16 = 1.1, база 24 = 0.625) - <a href="../../reference/formulas/#stud-spacing-factors">Формулы</a></td>
 </tr>
 <tr>
 <td>Extra studs</td>
@@ -7586,9 +7586,9 @@ loose - <a href="../../work/vertical/openings/headers/">Headers</a>.</p>
   Blocking flat и diagonal 48" o.c. - формулы в <a href="../../reference/formulas/#blocking-formulas">Формулы</a>.</li>
 </ul>
 <figure>
-<p><img alt="Деталь staggered stud wall" src="../../assets/images/confluence/confluence-062.png" />
+<p><img alt="Staggered studs в плане. Два ряда 2x4 на общей обвязке 2x6" class="kb-detail-pair" src="../../assets/images/walls/staggered-studs-plan.svg" />
   </p>
-<figcaption>Staggered stud wall: два ряда 2x4 вразбежку на plates 2x6, утеплитель змейкой. Так устроены corridor и часть demising стен в COM.</figcaption>
+<figcaption>У каждой стороны свой шаг 16" o.c. Между стойками проходит утеплитель. В плане обведи стену один раз, в Studs Corridor учти оба ряда.</figcaption>
 </figure>
 <h2 id="corridor">Corridor и перекрытия<a class="headerlink" href="#corridor" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
@@ -7630,9 +7630,9 @@ FRT с <code>verify</code>. FRT и FRTW - одно требование (fire-re
 в DFL пиши то обозначение, которое стоит в проекте.
 Таблица - <a href="../../reference/boss-feedback-rules/#frt">Советы: FRT</a>.</p>
 <figure>
-<p><img alt="Деталь draft stop над стеной в перекрытии из ферм" src="../../assets/images/confluence/confluence-057.png" />
+<p><img alt="Draft stop в перекрытии и замер профиля чердака" class="kb-detail-pair" src="../../assets/images/framing/draft-stop-section.svg" />
   </p>
-<figcaption>На детали 1/2" OSB draft stop над стеной в межэтажном перекрытии из ферм (floor/ceiling assembly UL L546). Чердачный draft stop над demising стеной - отдельная строка в Gable Walls, площадь по профилю чердака с разреза. Самый частый пропуск в COM.</figcaption>
+<figcaption>В примере UL L546 над стеной в перекрытии стоит 1/2" OSB. Для чердака найди линии над demising walls на Draftstops Plan и замерь профиль по разрезу. Площадь запиши отдельно в <a href="../../work/vertical/sheathing/gable/">Gable Walls</a>.</figcaption>
 </figure>
 <h2 id="_3">На что смотреть в спеках<a class="headerlink" href="#_3" title="Прямая ссылка на раздел">&para;</a></h2>
 <p>Полный чек-лист перед сдачей - <a href="../../start/quality-checklist/">Проверка перед сдачей</a>.
@@ -7669,6 +7669,11 @@ FRT с <code>verify</code>. FRT и FRTW - одно требование (fire-re
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    shear walls/2nd/shear/SW1-1
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    gables/gable trusses/draft stop
 </span></code></pre></div>
+<figure>
+<p><img alt="Пример в Excel - COM Commercial (J:L)" loading="lazy" src="../../assets/images/excel-examples/com.png" width="374" />
+  </p>
+<figcaption>В примере есть только имена позиций. В Excel они идут в J. Количество и единица появятся после замера.</figcaption>
+</figure>
 <h2 id="_6">См. также<a class="headerlink" href="#_6" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
 <li><a href="../../work/vertical/walls/wall-panels/">Wall Panels</a>, <a href="../../work/vertical/walls/exterior/">Exterior Walls</a></li>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMinYMin slice" role="img" aria-labelledby="title desc">
+  <title id="title">Wall panel</title>
+  <desc id="desc">Панель в аксонометрии. Стойки проёма поддерживают header. Справа за стойками видна часть листа обшивки.</desc>
+  <defs>
+    <pattern id="wood" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="9" height="9" fill="#f0dbbb"/><path d="M0 0V9" stroke="#d5b487" stroke-width="1.6"/></pattern>
+    <pattern id="focus" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="7" height="7" fill="#d7edd7"/><path d="M0 0V7" stroke="#76b27b" stroke-width="2"/></pattern>
+    <pattern id="ply" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#ead3a5"/><path d="M2 5l4 -3M8 8l4 2M11 1l1 3M1 9l3 1" stroke="#a47c46" stroke-width="1.2"/></pattern>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif }
+      .title { font-size: 22px; font-weight: 700 }
+      .label { font-size: 20px; font-weight: 650 }
+      .strong, .dim { font-size: 18px; font-weight: 650 }
+      .note { font-size: 17px }
+      .num { font-size: 16px; font-weight: 700 }
+      .tag { font-size: 15px; font-weight: 650; letter-spacing: 1px }
+      .second { transform: translate(400px, 0) }
+      @media (max-aspect-ratio: 1/1) { .pair { transform: scale(.5) } .second { transform: translate(0, 200px) scale(.5) } }
+    </style>
+  </defs>
+  <rect width="800" height="800" fill="#fff"/>
+  <g class="pair" stroke-linejoin="round">
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Состав стеновой панели</text>
+    <g transform="matrix(1 -0.085 0 1 24 105)">
+    <rect x="245" y="0" width="106" height="227" fill="url(#ply)" stroke="#865f38" stroke-width="1.5"/>
+    <circle cx="258" cy="6" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="258" cy="52" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="258" cy="98" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="258" cy="144" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="258" cy="190" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="258" cy="220" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="330" cy="6" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="330" cy="52" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="330" cy="98" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="330" cy="144" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="330" cy="190" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <circle cx="330" cy="220" r="1.7" fill="#865f38" stroke="none" stroke-width="1.5"/>
+    <path d="M0 224l15 -9h336l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 224l15 -9v11l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="224" width="336" height="11" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M325 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="325" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M270 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M281 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="270" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M219 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M230 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="219" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M208 82l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M219 82l15 -9v142l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="208" y="82" width="11" height="142" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
+    <path d="M99 82l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M110 82l15 -9v142l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="99" y="82" width="11" height="142" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
+    <path d="M99 51l15 -9h120l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M219 51l15 -9v31l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="99" y="51" width="120" height="31" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
+    <path d="M128 22l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M139 22l15 -9v29l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="128" y="22" width="11" height="29" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
+    <path d="M180 22l15 -9h11l-15 9z" fill="#def2df" stroke="#2e7d32" stroke-width="1.2"/><path d="M191 22l15 -9v29l-15 9z" fill="#8ac090" stroke="#2e7d32" stroke-width="1.2"/><rect x="180" y="22" width="11" height="29" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.4"/>
+    <path d="M88 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M99 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="88" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M44 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M55 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="44" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M0 22l15 -9h11l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M11 22l15 -9v202l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="22" width="11" height="202" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M0 11l15 -9h336l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 11l15 -9v11l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="11" width="336" height="11" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    <path d="M0 0l15 -9h336l-15 9z" fill="#f9ead0" stroke="#865f38" stroke-width="1.2"/><path d="M336 0l15 -9v11l-15 9z" fill="#ceaa74" stroke="#865f38" stroke-width="1.2"/><rect x="0" y="0" width="336" height="11" fill="url(#wood)" stroke="#865f38" stroke-width="1.4"/>
+    </g>
+    <circle cx="78" cy="111" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="78" y="116.6" class="num" text-anchor="middle" fill="#fff">1</text>
+    <circle cx="78" cy="329" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="78" y="334.6" class="num" text-anchor="middle" fill="#fff">1</text>
+    <circle cx="299" cy="239" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="299" y="244.6" class="num" text-anchor="middle" fill="#fff">2</text>
+    <circle cx="182" cy="157" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="182" y="162.6" class="num" text-anchor="middle" fill="#fff">3</text>
+    <circle cx="130" cy="263" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="130" y="268.6" class="num" text-anchor="middle" fill="#fff">3</text>
+    <circle cx="326" cy="144" r="13" fill="#9e5307" stroke="#fff" stroke-width="2"/><text x="326" y="149.6" class="num" text-anchor="middle" fill="#fff">4</text>
+    <text x="190" y="221" class="note" font-weight="600" text-anchor="middle" fill="#475861">Проём</text>
+    <text x="190" y="246" class="tag" text-anchor="middle" fill="#475861">RO</text>
+    <path d="M24 346V377M360 319V377" fill="none" stroke="#63727b" stroke-width="1.2"/>
+    <path d="M17 372H367 M24 364v16m-5 -3l10 -10 M360 364v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="192" y="362" class="dim" text-anchor="middle" fill="#475861">Вся длина стены</text>
+  </g>
+  <g class="pair second" stroke-linejoin="round">
+    <path d="M0 20V380 M20 0H380" stroke="#dde5df"/>
+    <circle cx="34" cy="39" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="44.6" class="num" text-anchor="middle" fill="#fff">1</text><text x="57" y="45" class="label" text-anchor="start" fill="#24342e">Top / bottom plates</text><text x="57" y="69" class="note" text-anchor="start" fill="#475861">Верхняя и нижняя обвязки.</text>
+    <circle cx="34" cy="106" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="111.6" class="num" text-anchor="middle" fill="#fff">2</text><text x="57" y="112" class="label" text-anchor="start" fill="#24342e">Studs</text><text x="57" y="136" class="note" text-anchor="start" fill="#475861">Рядовые стойки между обвязками.</text>
+    <circle cx="34" cy="175" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="180.6" class="num" text-anchor="middle" fill="#fff">3</text><text x="57" y="181" class="label" text-anchor="start" fill="#24342e">Header + jack studs</text><text x="57" y="205" class="note" text-anchor="start" fill="#475861">Jack studs держат header. Каркас</text><text x="57" y="227" class="note" text-anchor="start" fill="#475861">проёма входит в эту панель.</text>
+    <circle cx="34" cy="266" r="13" fill="#9e5307" stroke="#fff" stroke-width="2"/><text x="34" y="271.6" class="num" text-anchor="middle" fill="#fff">4</text><text x="57" y="272" class="label" text-anchor="start" fill="#24342e">Sheathing</text><text x="57" y="296" class="note" text-anchor="start" fill="#475861">Здесь показана часть листа.</text><text x="57" y="318" class="note" text-anchor="start" fill="#475861">Проверь сторону, слои и WRB.</text>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Состав сверяй с panel package</text>
+  </g>
+</svg>

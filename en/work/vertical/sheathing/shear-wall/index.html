@@ -4880,6 +4880,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading the plan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-it-is" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4899,6 +4910,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Where to find it on the plans">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#corner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two runs at a corner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -4909,6 +4937,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="How to measure in OurPlanCore">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Faces to include in the DFL
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -7291,6 +7336,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading the plan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-it-is" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7310,6 +7366,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Where to find it on the plans">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#corner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two runs at a corner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -7320,6 +7393,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="How to measure in OurPlanCore">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Faces to include in the DFL
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -7386,66 +7476,131 @@
 
 
 <h1 id="shear-wall">Shear Wall<a class="headerlink" href="#shear-wall" title="Link to this section">&para;</a></h1>
+<p>Find the <strong>SW mark and the two limits of the run</strong> on the structural plan.
+Use the run length for sheathing. Mark each holdown location with a point.</p>
 <figure>
-<p><img alt="Interior shear wall sheathed with OSB on one side" src="../../../../../assets/images/photos/sheathing/sh-shear-wall-interior-osb.jpg" />
+<p><img alt="Two SW1-1 runs of 8 ft and 6 ft and two HD1 points on the takeoff copy" class="kb-detail-pair" src="../../../../assets/images/sheathing/shear-wall-plan.svg" />
   </p>
-<figcaption>Interior shear wall: OSB on one side only, per the schedule. The run length is a Line in the shear walls branch; the sheathing follows the SW schedule, not the Arch sheets. Photo: bbaunach, CC BY 2.0, <a href="https://www.flickr.com/photos/93734858@N00/5792759950">source</a>.</figcaption>
+<figcaption>Sample plan before and after takeoff. Green highlights the two SW1-1 runs. The HD1 triangles mark two connections. Check the legend for the symbols used on your job.</figcaption>
+</figure>
+<h2 id="plan">Reading the plan<a class="headerlink" href="#plan" title="Link to this section">&para;</a></h2>
+<ol>
+<li><strong>Follow the leader.</strong> In this example <code>SW1-1</code> sits in a hexagon. Follow its leader to the wall. Short cross ticks mark the limits. Other plans may use a dimension or the ends of a heavy line.</li>
+<li><strong>Check breaks.</strong> The runs stop at the door jambs. Trace 8' and 6' separately under one <code>SW1-1</code> item for <strong>14 LFT</strong>. The 3' opening is already excluded. If a single SW dimension spans an opening, check the detail for the limits and any perforated wall notes.</li>
+<li><strong>Locate hardware.</strong> Only the two outer ends show <code>HD1</code>. Place two Count points on the triangles. Use the connection detail and <a href="../holdowns/">Holdowns</a> to determine pieces per location.</li>
+</ol>
+<figure>
+<p><img alt="SW1-1, 14 LFT, 5 x 4x8" loading="lazy" src="../../../../../assets/images/excel-examples/sw-plan.png" width="792" />
+  </p>
+<figcaption>Assume one face of 15/32" Ply and H = 9 ft. The 14 LFT run takes five 4x8 sheets after waste and rounding.</figcaption>
 </figure>
 <h2 id="what-it-is">What it is<a class="headerlink" href="#what-it-is" title="Link to this section">&para;</a></h2>
-<p>A shear wall (SW) is a wall run that resists wind and seismic loads through
-structural sheathing, heavier nailing and holdowns at the ends. SW sheathing
-is counted strictly per the structural shear wall schedule: type, thickness, side,
-layers. A regular wall of the same length is already in <code>walls</code>: the SW is not added to it,
-it adds only what the regular wall does not have (a second side, a different
-material). Anchorage is a separate page: <a href="../holdowns/">Holdowns</a>.</p>
+<p>A shear wall resists wind and seismic loads. The framing is already in <code>walls</code>.
+Use <code>shear walls</code> for runs with specific sheathing, fastening and blocking
+requirements. If a run also carries a <a href="../../walls/bearing-walls/">BW</a> tag, keep
+the framing length in the total only once.</p>
 <h2 id="where-to-find-it-on-the-plans">Where to find it on the plans<a class="headerlink" href="#where-to-find-it-on-the-plans" title="Link to this section">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Sheet</th>
-<th>What to take</th>
+<th>Source</th>
+<th>What to check</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Shear wall schedule (S)</td>
-<td>Mark, sheathing and thickness, one or two sides, blocking, nailing, holdown, anchor spacing</td>
+<td>Shear Wall Plan or Framing Plan</td>
+<td>Building, scale of the specific view, SW and HD symbols, marks, dimensions and limits</td>
 </tr>
 <tr>
-<td>Framing plan (<code>s201 2nd</code>)</td>
-<td>SW marks and their limits; a floor framing plan shows the walls below - take the floor from the "walls below/above" notes</td>
+<td>Notes and schedule level</td>
+<td><code>Walls below</code> or <code>walls above</code>. On a second-floor framing plan marked <code>walls below</code>, <code>1ST-2ND</code> means first-story walls</td>
 </tr>
 <tr>
-<td>Holdown and SW details</td>
-<td>What is at the wall ends, what is between floors</td>
+<td>Shear Wall Schedule</td>
+<td>Exact mark, story, product, thickness, faces, layers, blocking, nailing and anchor spacing</td>
 </tr>
 <tr>
-<td>Wall sections (<code>sec</code>)</td>
-<td>Which level the wall is on, height</td>
+<td>Wall section, SW and HD details</td>
+<td>Wall height, joints, ends, bearing and connections through the floor</td>
+</tr>
+</tbody>
+</table>
+<p>In this <a href="../../../../../assets/images/confluence/confluence-153.png">SW schedule excerpt</a>,
+<code>SWG7B</code> and <code>SWG4B</code> both specify <code>5/8" GYPSUM BOARD</code> and <code>6d COOLER</code>.
+Fastener spacing differs, 7" and 4" respectively. For <code>SWG79</code> the <code>2-PLY</code>
+note gives the layer count. Check the detail separately for the face.
+A <code>P</code> designation for perforated does not specify the number of faces.</p>
+<h3 id="corner">Two runs at a corner<a class="headerlink" href="#corner" title="Link to this section">&para;</a></h3>
+<figure>
+<p><img alt="SW4-1 and SW4-2 meet at a corner. Each measures 8 ft, with one and two faces respectively" class="kb-detail-pair" src="../../../../assets/images/sheathing/shear-wall-corner.svg" />
+  </p>
+<figcaption>Two interior walls in a sample plan. The shared end shows one HD1. Each mark gets its own row even though both runs measure 8 LFT. The example schedule specifies the faces.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Mark</th>
+<th>Required faces in this example</th>
+<th>Line</th>
+<th>Area at H = 9'</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SW4-1</code></td>
+<td>One</td>
+<td>8 LFT</td>
+<td>8 x 9 = 72 SQ FT</td>
+</tr>
+<tr>
+<td><code>SW4-2</code></td>
+<td>Both</td>
+<td>8 LFT</td>
+<td>8 x 9 x 2 = 144 SQ FT</td>
 </tr>
 </tbody>
 </table>
 <figure>
-<p><img alt="Shear wall schedule excerpt" src="../../../../../assets/images/confluence/confluence-153.png" />
+<p><img alt="SW4-1 / SW4-2, 8 LFT, 3 / 5 x 4x8" loading="lazy" src="../../../../../assets/images/excel-examples/sw-corner.png" width="792" />
   </p>
-<figcaption>Shear wall schedule: mark, sheathing, blocking, fasteners, anchor spacing. The same mark in another building does not mean the same spec. Archive excerpt.</figcaption>
+<figcaption>Both runs use 15/32" Ply in this example. Only C applies the factor of two for SW4-2. With 10% waste the orders are three and five 4x8 sheets.</figcaption>
 </figure>
 <h2 id="how-to-measure-in-ourplancore">How to measure in OurPlanCore<a class="headerlink" href="#how-to-measure-in-ourplancore" title="Link to this section">&para;</a></h2>
 <ol>
-<li>Line tool along the actual SW segment between its limits, not along the
-   room outline. LFT unit.</li>
-<li>A floor framing plan shows the SW of the floor below: a copy of the sheet in <code>Struct/Shear</code> with
-   the S dot sends new takeoffs into <code>shear walls/&lt;floor below&gt;</code>.</li>
-<li>One takeoff per schedule row: do not merge <code>SW4-1</code> and <code>SW4-2</code> because
-   their lengths match. One takeoff can contain several runs.</li>
-<li>Read the side: the outside face of an ext SW is already counted in the <code>Wall Sheathing</code>
-   of the exterior walls, only the inside face is needed (an ext SW sheathed on one side
-   gives no row). An interior SW sheathed on both sides is one line along the wall length;
-   the doubling sits in the DFL row (<code>(2 sides)</code> and <code>*2</code> in the formula), do not double
-   the length a second time. <code>P</code> on the mark = perforated.</li>
-<li>On a panel job one sheathed side is already in the panel; count only the required
-   second side.</li>
+<li><a href="../../../../reference/ourplancore-split-by-sheets/#copy-dot">Duplicate the sheet</a> in <code>Struct/Shear</code>. If the sheet has several views, verify the scale of the SW view against a known dimension.</li>
+<li>Set the <strong>S</strong> dot for the wall story. For <code>1ST-2ND</code> above, verify the target is <code>shear walls/1st floor/shear</code>. If the foundation plan shows the same wall, count it once.</li>
+<li>Select <strong>Line</strong> (<code>L</code>) and enter the complete mark. Add another run of that mark on the same story with <strong>Record</strong> (<code>Space</code>). Start a new item if the mark or spec changes.</li>
+<li>Place a <strong>Count</strong> (<code>P</code>) point on each holdown symbol on this copy. Check <code>shear walls/1st floor/holdowns</code>. Confirm the number of connections at a shared end against the detail.</li>
 </ol>
+<h3 id="faces">Faces to include in the DFL<a class="headerlink" href="#faces" title="Link to this section">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Run</th>
+<th>What to include</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interior SW</td>
+<td>Required faces per schedule. For two faces the example below keeps one length in G and applies <code>*2</code> in C. If G already totals both faces, skip the second multiplier</td>
+</tr>
+<tr>
+<td>Exterior SW</td>
+<td>Compare the material and layer to <a href="../wall-sheathing/">Wall Sheathing</a>. If the outside face is covered, add only the required inside face or missing layer</td>
+</tr>
+<tr>
+<td><a href="../../walls/wall-panels/">Wall Panels</a></td>
+<td>Check each face against the panel package. Include only the sheathing supplied separately</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<p><img alt="Interior shear wall sheathed with OSB on one side" src="../../../../../assets/images/photos/sheathing/sh-shear-wall-interior-osb.jpg" />
+  </p>
+<figcaption>OSB is visible on one face. Check the SW schedule for the opposite face. Photo: bbaunach, CC BY 2.0, <a href="https://www.flickr.com/photos/93734858@N00/5792759950">source</a>.</figcaption>
+</figure>
 <h2 id="takeoff-name-and-dfl-row">Takeoff name and DFL row<a class="headerlink" href="#takeoff-name-and-dfl-row" title="Link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -7505,7 +7660,7 @@ material). Anchorage is a separate page: <a href="../holdowns/">Holdowns</a>.</p
 <li>E holds the side and the sheet: <code>int S5.01</code>, <code>int one side</code>.</li>
 </ul>
 <p>Name = mark plus confirmed differences (material, thickness, fasteners).
-The SW button on the XL strip puts the areas into the floor's wall block.</p>
+The SW button on the XL strip fills the Shear Walls and Holdowns rows in the floor's wall block.</p>
 <h2 id="common-mistakes">Common mistakes<a class="headerlink" href="#common-mistakes" title="Link to this section">&para;</a></h2>
 <ul>
 <li>Two sides doubled twice (in the length and with <code>*2</code> in the formula), or <code>P</code> read as two sides.</li>
@@ -7518,6 +7673,7 @@ The SW button on the XL strip puts the areas into the floor's wall block.</p>
 </ul>
 <p>All mistakes: <a href="../../../../start/common-mistakes/#holdowns">common-mistakes</a>.</p>
 <h2 id="example">Example<a class="headerlink" href="#example" title="Link to this section">&para;</a></h2>
+<p>Separate export example for three first-story marks.</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Takeoffs/Main/shear walls/1st floor/shear/
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  SW1-1                      Line   86 LFT
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  WSW-C 7-16 OSB DTT2Z       Line   42 LFT
@@ -7530,6 +7686,11 @@ The SW button on the XL strip puts the areas into the floor's wall block.</p>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>Shear Walls WSW-C     7/16&quot; OSB     14   4x8   int S5.01    42 x 9.09 / 32 x 1.1 = 13.1
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Shear Walls W4B       15/32&quot; Ply    37   4x8   int one side 118 x 9.09 / 32 x 1.1 = 36.9
 </span></code></pre></div>
+<figure>
+<p><img alt="Excel example - Shear Wall (A:H)" loading="lazy" src="../../../../../assets/images/excel-examples/shear-wall.png" width="792" />
+  </p>
+<figcaption>G holds run lengths and H holds the 9.09 ft height. C shows 27, 14 and 37 sheets.</figcaption>
+</figure>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Link to this section">&para;</a></h2>
 <ul>
 <li><a href="../holdowns/">Holdowns</a> - SW anchorage, the rule of 1 to concrete and 2 through the floor framing</li>

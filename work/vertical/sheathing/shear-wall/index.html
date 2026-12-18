@@ -4880,6 +4880,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как читать план
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4899,6 +4910,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Где искать на чертежах">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#corner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Две стены на углу
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -4909,6 +4937,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Как мерить в OurPlanCore">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сколько сторон добавить в DFL
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -7291,6 +7336,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как читать план
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -7310,6 +7366,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Где искать на чертежах">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#corner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Две стены на углу
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -7320,6 +7393,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Как мерить в OurPlanCore">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сколько сторон добавить в DFL
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -7386,66 +7476,130 @@
 
 
 <h1 id="shear-wall">Shear Wall (стена жёсткости)<a class="headerlink" href="#shear-wall" title="Прямая ссылка на раздел">&para;</a></h1>
+<p>На структурном плане найди <strong>марку SW и две границы участка</strong>. По длине
+этого участка считаем обшивку. Отдельные символы крепежа отмечаем точками.</p>
 <figure>
-<p><img alt="Внутренняя shear wall, обшитая OSB с одной стороны" src="../../../../assets/images/photos/sheathing/sh-shear-wall-interior-osb.jpg" />
+<p><img alt="Два участка SW1-1 по 8 и 6 футов и две точки HD1 на копии плана" class="kb-detail-pair" src="../../../../assets/images/sheathing/shear-wall-plan.svg" />
   </p>
-<figcaption>Внутренняя shear wall: OSB только с одной стороны, по таблице. Длина участка - Line в ветке shear walls; обшивка - по SW schedule, не по Arch. Фото: bbaunach, CC BY 2.0, <a href="https://www.flickr.com/photos/93734858@N00/5792759950">источник</a>.</figcaption>
+<figcaption>Учебный план до и после замера. Зелёным выделены два участка SW1-1. Треугольники HD1 отмечают два узла крепления. В своём проекте проверь символы по легенде.</figcaption>
+</figure>
+<h2 id="plan">Как читать план<a class="headerlink" href="#plan" title="Прямая ссылка на раздел">&para;</a></h2>
+<ol>
+<li><strong>Найди выноску.</strong> На рисунке <code>SW1-1</code> стоит в шестиугольнике. Проследи линию от марки до стены. Короткие поперечные штрихи ограничивают участок. В другом комплекте границы могут быть заданы размером или концами выделенной полосы.</li>
+<li><strong>Сверь разрывы.</strong> Здесь участки заканчиваются у косяков двери. Обведи 8' и 6' отдельно в одной позиции <code>SW1-1</code>. Получится <strong>14 LFT</strong>. Проём 3' уже исключён. Если одна размерная линия SW проходит через проём, проверь границы по детали и правила для <code>perforated</code>.</li>
+<li><strong>Отдели крепёж.</strong> В этом примере <code>HD1</code> есть только по краям. Поставь две точки Count на треугольниках. Количество изделий в каждом узле возьми из <a href="../holdowns/">Holdowns</a> и детали проекта.</li>
+</ol>
+<figure>
+<p><img alt="SW1-1, 14 LFT, 5 x 4x8" loading="lazy" src="../../../../assets/images/excel-examples/sw-plan.png" width="792" />
+  </p>
+<figcaption>Для примера возьмём 15/32" Ply с одной стороны и H = 9 футов. Из 14 LFT после запаса и округления получится 5 листов 4x8.</figcaption>
 </figure>
 <h2 id="_1">Что это<a class="headerlink" href="#_1" title="Прямая ссылка на раздел">&para;</a></h2>
-<p>Shear wall (SW) - участок стены, который держит ветер и сейсмику через
-структурную обшивку, усиленную гвоздёвку и holdowns на концах. Обшивка SW
-считается строго по structural shear wall schedule: тип, толщина, сторона,
-слои. Обычная стена той же длины уже есть в <code>walls</code>: SW не складывается с ней,
-а добавляет только то, чего в обычной стене нет (вторую сторону, другой
-материал). Анкеровка - отдельная страница <a href="../holdowns/">Holdowns</a>.</p>
+<p>Shear wall передаёт горизонтальные нагрузки от ветра и землетрясений.
+Каркас уже замерен в <code>walls</code>. В <code>shear walls</code> отмечаем участки с требованиями
+к обшивке, креплению и blocking. Если та же стена отмечена как
+<a href="../../walls/bearing-walls/">BW</a>, длину каркаса второй раз не добавляй.</p>
 <h2 id="_2">Где искать на чертежах<a class="headerlink" href="#_2" title="Прямая ссылка на раздел">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Лист</th>
-<th>Что взять</th>
+<th>Источник</th>
+<th>Что проверить</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Shear wall schedule (S)</td>
-<td>Марка, обшивка и толщина, одна или две стороны, blocking, nailing, holdown, шаг анкеров</td>
+<td>Shear Wall Plan или Framing Plan</td>
+<td>Корпус, масштаб именно этого вида, легенду SW и HD, марки, размеры и границы</td>
 </tr>
 <tr>
-<td>Framing plan (<code>s201 2nd</code>)</td>
-<td>Марки SW и их границы; план перекрытия показывает стены ниже - этаж из notes "walls below/above"</td>
+<td>Notes и этаж в schedule</td>
+<td><code>Walls below</code> или <code>walls above</code>. На плане перекрытия 2-го этажа с <code>walls below</code> строка <code>1ST-2ND</code> относится к стенам 1-го этажа</td>
 </tr>
 <tr>
-<td>Details holdown и SW</td>
-<td>Что у концов стены, что между этажами</td>
+<td>Shear Wall Schedule</td>
+<td>Точную марку, этаж, материал, толщину, стороны, слои, blocking, nailing и шаг анкеров</td>
 </tr>
 <tr>
-<td>Wall sections (<code>sec</code>)</td>
-<td>На каком уровне стена, высота</td>
+<td>Wall section, SW и HD details</td>
+<td>Высоту стены, стыки, концы, опирание и крепление через перекрытие</td>
+</tr>
+</tbody>
+</table>
+<p>В <a href="../../../../assets/images/confluence/confluence-153.png">фрагменте таблицы SW</a> у <code>SWG7B</code> и <code>SWG4B</code>
+одинаковые <code>5/8" GYPSUM BOARD</code> и <code>6d COOLER</code>. Шаг крепежа разный, 7" и 4".
+У <code>SWG79</code> пометка <code>2-PLY</code> указывает число слоёв. Сторону обшивки проверь
+отдельно по детали. Обозначение <code>P</code> для perforated само по себе число сторон не задаёт.</p>
+<h3 id="corner">Две стены на углу<a class="headerlink" href="#corner" title="Прямая ссылка на раздел">&para;</a></h3>
+<figure>
+<p><img alt="Угол SW4-1 и SW4-2. В плане по 8 футов, в таблице одна и две стороны" class="kb-detail-pair" src="../../../../assets/images/sheathing/shear-wall-corner.svg" />
+  </p>
+<figcaption>Учебный пример двух внутренних стен. На общем конце показан один HD1. У каждой марки своя строка, хотя обе длины равны 8 LFT. Число сторон в этом примере задано таблицей.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Стороны по условию</th>
+<th>Line</th>
+<th>Площадь при H = 9'</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SW4-1</code></td>
+<td>Одна</td>
+<td>8 LFT</td>
+<td>8 x 9 = 72 SQ FT</td>
+</tr>
+<tr>
+<td><code>SW4-2</code></td>
+<td>Обе</td>
+<td>8 LFT</td>
+<td>8 x 9 x 2 = 144 SQ FT</td>
 </tr>
 </tbody>
 </table>
 <figure>
-<p><img alt="Фрагмент shear wall schedule" src="../../../../assets/images/confluence/confluence-153.png" />
+<p><img alt="SW4-1 / SW4-2, 8 LFT, 3 / 5 x 4x8" loading="lazy" src="../../../../assets/images/excel-examples/sw-corner.png" width="792" />
   </p>
-<figcaption>Shear wall schedule: марка, обшивка, blocking, крепёж, шаг анкеров. Одна марка в другом доме не означает ту же спецификацию. Архивный фрагмент.</figcaption>
+<figcaption>В примере обе стены обшиты 15/32" Ply. Для SW4-2 множитель 2 применён только в C. С запасом 10% получаем 3 и 5 листов 4x8.</figcaption>
 </figure>
 <h2 id="ourplancore">Как мерить в OurPlanCore<a class="headerlink" href="#ourplancore" title="Прямая ссылка на раздел">&para;</a></h2>
 <ol>
-<li>Инструмент Line по фактическому сегменту SW между его границами, не по
-   контуру комнаты. Единица LFT.</li>
-<li>План перекрытия показывает SW этажа ниже: копия листа в <code>Struct/Shear</code> с
-   точкой S направляет новые замеры в <code>shear walls/&lt;этаж ниже&gt;</code>.</li>
-<li>Одна позиция на строку schedule: <code>SW4-1</code> и <code>SW4-2</code> не объединяй по
-   одинаковой длине. Внутри позиции может быть несколько участков.</li>
-<li>Прочитай сторону: наружная сторона ext SW уже посчитана в <code>Wall Sheathing</code>
-   наружных стен, нужна только внутренняя (ext SW с обшивкой с одной стороны
-   строки не даёт). Внутренняя SW с двух сторон - одна линия по длине стены;
-   удвоение стоит в строке DFL (<code>(2 sides)</code> и <code>*2</code> в формуле), длину второй
-   раз не удваивай. <code>P</code> у марки = perforated.</li>
-<li>На panel-job одна обшитая сторона уже в панели; считаем только требуемую
-   вторую.</li>
+<li>Сделай <a href="../../../../reference/ourplancore-split-by-sheets/#copy-dot">копию листа</a> в <code>Struct/Shear</code>. Если на листе несколько планов, сверь масштаб нужного вида по подписанному размеру.</li>
+<li>Поставь точку <strong>S</strong> в столбце этажа стены. Для <code>1ST-2ND</code> из примера проверь назначение <code>shear walls/1st floor/shear</code>. Если та же стена видна на foundation plan, учти её один раз.</li>
+<li>Выбери <strong>Line</strong> (<code>L</code>), введи полную марку. Второй отрезок той же марки на этом этаже добавь через <strong>Record</strong> (<code>Space</code>). При смене марки или спецификации создай другую позицию.</li>
+<li>На этой же копии поставь <strong>Count</strong> (<code>P</code>) на каждом символе holdown. Проверь ветку <code>shear walls/1st floor/holdowns</code>. У общего конца сверяй число узлов по детали.</li>
 </ol>
+<h3 id="faces">Сколько сторон добавить в DFL<a class="headerlink" href="#faces" title="Прямая ссылка на раздел">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Участок</th>
+<th>Что добавить</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Внутренняя SW</td>
+<td>Требуемые стороны по schedule. Для двух сторон в примере ниже в G остаётся одна длина, в C стоит <code>*2</code>. Если в G уже сумма двух сторон, повторно не умножай</td>
+</tr>
+<tr>
+<td>Наружная SW</td>
+<td>Сверь материал и слой с <a href="../wall-sheathing/">Wall Sheathing</a>. Если наружная сторона уже учтена, добавь только требуемую внутреннюю или недостающий слой</td>
+</tr>
+<tr>
+<td><a href="../../walls/wall-panels/">Wall Panels</a></td>
+<td>Сверь состав поставки по каждой стороне. Добавь только обшивку за пределами panel package</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<p><img alt="Внутренняя shear wall, обшитая OSB с одной стороны" src="../../../../assets/images/photos/sheathing/sh-shear-wall-interior-osb.jpg" />
+  </p>
+<figcaption>На фото видна OSB с одной стороны стены. Требования к обратной стороне проверь по SW schedule. Фото: bbaunach, CC BY 2.0, <a href="https://www.flickr.com/photos/93734858@N00/5792759950">источник</a>.</figcaption>
+</figure>
 <h2 id="dfl">Как назвать в дереве и строка DFL<a class="headerlink" href="#dfl" title="Прямая ссылка на раздел">&para;</a></h2>
 <table>
 <thead>
@@ -7505,7 +7659,7 @@
 <li>В E - сторона и лист: <code>int S5.01</code>, <code>int one side</code>.</li>
 </ul>
 <p>Имя = марка плюс подтверждённые отличия (материал, толщина, крепёж).
-Полоса XL, кнопка SW, кладёт площади в блок стен этажа.</p>
+Полоса XL, кнопка SW, заполняет строки Shear Walls и Holdowns в блоке стен этажа.</p>
 <h2 id="_3">Частые ошибки<a class="headerlink" href="#_3" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
 <li>Две стороны удвоены дважды (и в длине, и <code>*2</code> в формуле), или <code>P</code> прочитано как две стороны.</li>
@@ -7518,6 +7672,7 @@
 </ul>
 <p>Все ошибки: <a href="../../../../start/common-mistakes/#holdowns">common-mistakes</a>.</p>
 <h2 id="_4">Пример<a class="headerlink" href="#_4" title="Прямая ссылка на раздел">&para;</a></h2>
+<p>Отдельный пример выгрузки для трёх марок на первом этаже.</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Takeoffs/Main/shear walls/1st floor/shear/
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  SW1-1                      Line   86 LFT
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  WSW-C 7-16 OSB DTT2Z       Line   42 LFT
@@ -7530,6 +7685,11 @@
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>Shear Walls WSW-C     7/16&quot; OSB     14   4x8   int S5.01    42 x 9.09 / 32 x 1.1 = 13.1
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Shear Walls W4B       15/32&quot; Ply    37   4x8   int one side 118 x 9.09 / 32 x 1.1 = 36.9
 </span></code></pre></div>
+<figure>
+<p><img alt="Пример в Excel - Shear Wall (стена жёсткости) (A:H)" loading="lazy" src="../../../../assets/images/excel-examples/shear-wall.png" width="792" />
+  </p>
+<figcaption>В G стоят длины участков, в H высота 9.09 фута. В C получилось 27, 14 и 37 листов.</figcaption>
+</figure>
 <h2 id="_5">См. также<a class="headerlink" href="#_5" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
 <li><a href="../holdowns/">Holdowns</a> - анкеровка SW, правило 1 к бетону и 2 через перекрытие</li>

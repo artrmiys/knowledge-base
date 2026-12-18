@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMinYMin slice" role="img" aria-labelledby="title desc">
+  <title id="title">SW1-1 / HD1</title>
+  <desc id="desc">Два участка одной марки по 8 и 6 футов. Дверной проём шириной 3 фута находится между ними. Два треугольника HD1 показаны только по краям.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif }
+      .title { font-size: 22px; font-weight: 700 }
+      .label { font-size: 20px; font-weight: 650 }
+      .strong, .dim { font-size: 18px; font-weight: 650 }
+      .note { font-size: 17px }
+      .num { font-size: 16px; font-weight: 700 }
+      .tag { font-size: 15px; font-weight: 650; letter-spacing: 1px }
+      .second { transform: translate(400px, 0) }
+      @media (max-aspect-ratio: 1/1) { .pair { transform: scale(.5) } .second { transform: translate(0, 200px) scale(.5) } }
+    </style>
+  </defs>
+  <rect width="800" height="800" fill="#fff"/>
+  <g class="pair" stroke-linejoin="round">
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Фрагмент S-плана</text>
+    <path d="M32 138V323H368V138M32 235H100M304 257H368M307 257V323M65 235V323" fill="none" stroke="#d4dbde" stroke-width="11"/>
+    <path d="M32 138V323H368V138M32 235H110M268 257H368M278 257V323" fill="none" stroke="#f5f6f7" stroke-width="8"/>
+    <rect x="26" y="164" width="166" height="20" fill="#e3e7e8" stroke="#82909a" stroke-width="1.5"/>
+    <rect x="240" y="164" width="134" height="20" fill="#e3e7e8" stroke="#82909a" stroke-width="1.5"/>
+    <path d="M192 165V184H240V165M192 184V232A48 48 0 0 0 240 184" fill="none" stroke="#63727b" stroke-width="1.5"/>
+    <path d="M192 184v48" fill="none" stroke="#24342e" stroke-width="3"/>
+    <path d="M64 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M192 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M240 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M336 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M57 80H199 M64 72v16m-5 -3l10 -10 M192 72v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="128" y="70" class="dim" text-anchor="middle" fill="#475861">8'-0"</text>
+    <path d="M185 80H247 M192 72v16m-5 -3l10 -10 M240 72v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="216" y="70" class="dim" text-anchor="middle" fill="#475861">3'</text>
+    <path d="M233 80H343 M240 72v16m-5 -3l10 -10 M336 72v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="288" y="70" class="dim" text-anchor="middle" fill="#475861">6'-0"</text>
+    <path d="M128 135V164" fill="none" stroke="#24342e" stroke-width="1.5"/><path d="M82 121l10 -15h72l10 15 -10 15h-72Z" fill="white" stroke="#24342e" stroke-width="1.7"/><text x="128" y="127" class="strong" text-anchor="middle" fill="#24342e">SW1-1</text>
+    <path d="M288 135V164" fill="none" stroke="#24342e" stroke-width="1.5"/><path d="M242 121l10 -15h72l10 15 -10 15h-72Z" fill="white" stroke="#24342e" stroke-width="1.7"/><text x="288" y="127" class="strong" text-anchor="middle" fill="#24342e">SW1-1</text>
+    <path d="M64 174H192M240 174H336" fill="none" stroke="#24342e" stroke-width="4"/>
+    <path d="M64 160v28" fill="none" stroke="#24342e" stroke-width="2"/>
+    <path d="M192 160v28" fill="none" stroke="#24342e" stroke-width="2"/>
+    <path d="M240 160v28" fill="none" stroke="#24342e" stroke-width="2"/>
+    <path d="M336 160v28" fill="none" stroke="#24342e" stroke-width="2"/>
+    <path d="M64 166l-10 17h20z" fill="white" stroke="#24342e" stroke-width="2"/>
+    <path d="M336 166l-10 17h20z" fill="white" stroke="#24342e" stroke-width="2"/>
+    <path d="M64 185V203" fill="none" stroke="#24342e" stroke-width="1.7"/><circle cx="64" cy="185" r="3.4" fill="#24342e" stroke="white" stroke-width="1"/>
+    <path d="M336 185V203" fill="none" stroke="#24342e" stroke-width="1.7"/><circle cx="336" cy="185" r="3.4" fill="#24342e" stroke="white" stroke-width="1"/>
+    <text x="64" y="222" class="strong" text-anchor="middle" fill="#24342e">HD1</text>
+    <text x="336" y="222" class="strong" text-anchor="middle" fill="#24342e">HD1</text>
+    <text x="180" y="273" class="strong" text-anchor="middle" fill="#24342e">Дверной проём</text>
+    <text x="184" y="302" class="note" text-anchor="middle" fill="#475861">Между участками SW</text>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Две границы у каждого участка</text>
+  </g>
+  <g class="pair second" stroke-linejoin="round">
+    <path d="M0 20V380 M20 0H380" stroke="#dde5df"/>
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Замер на копии</text>
+    <path d="M32 138V323H368V138M32 235H100M304 257H368M307 257V323M65 235V323" fill="none" stroke="#d4dbde" stroke-width="11"/>
+    <path d="M32 138V323H368V138M32 235H110M268 257H368M278 257V323" fill="none" stroke="#f5f6f7" stroke-width="8"/>
+    <rect x="26" y="164" width="166" height="20" fill="#e3e7e8" stroke="#82909a" stroke-width="1.5"/>
+    <rect x="240" y="164" width="134" height="20" fill="#e3e7e8" stroke="#82909a" stroke-width="1.5"/>
+    <path d="M192 165V184H240V165M192 184V232A48 48 0 0 0 240 184" fill="none" stroke="#63727b" stroke-width="1.5"/>
+    <path d="M192 184v48" fill="none" stroke="#24342e" stroke-width="3"/>
+    <path d="M64 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M192 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M240 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M336 83V161" fill="none" stroke="#95a1a6" stroke-width="1.2"/>
+    <path d="M57 80H199 M64 72v16m-5 -3l10 -10 M192 72v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="128" y="70" class="dim" text-anchor="middle" fill="#475861">8'-0"</text>
+    <path d="M185 80H247 M192 72v16m-5 -3l10 -10 M240 72v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="216" y="70" class="dim" text-anchor="middle" fill="#475861">3'</text>
+    <path d="M233 80H343 M240 72v16m-5 -3l10 -10 M336 72v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="288" y="70" class="dim" text-anchor="middle" fill="#475861">6'-0"</text>
+    <path d="M128 135V164" fill="none" stroke="#24342e" stroke-width="1.5"/><path d="M82 121l10 -15h72l10 15 -10 15h-72Z" fill="white" stroke="#24342e" stroke-width="1.7"/><text x="128" y="127" class="strong" text-anchor="middle" fill="#24342e">SW1-1</text>
+    <path d="M288 135V164" fill="none" stroke="#24342e" stroke-width="1.5"/><path d="M242 121l10 -15h72l10 15 -10 15h-72Z" fill="white" stroke="#24342e" stroke-width="1.7"/><text x="288" y="127" class="strong" text-anchor="middle" fill="#24342e">SW1-1</text>
+    <path d="M64 174H192M240 174H336" fill="none" stroke="#2e7d32" stroke-width="8"/>
+    <path d="M64 160v28" fill="none" stroke="#2e7d32" stroke-width="4"/>
+    <path d="M192 160v28" fill="none" stroke="#2e7d32" stroke-width="4"/>
+    <path d="M240 160v28" fill="none" stroke="#2e7d32" stroke-width="4"/>
+    <path d="M336 160v28" fill="none" stroke="#2e7d32" stroke-width="4"/>
+    <path d="M64 166l-10 17h20z" fill="#ffd4ca" stroke="#aa3832" stroke-width="2"/>
+    <path d="M336 166l-10 17h20z" fill="#ffd4ca" stroke="#aa3832" stroke-width="2"/>
+    <path d="M64 185V203" fill="none" stroke="#aa3832" stroke-width="1.7"/><circle cx="64" cy="185" r="3.4" fill="#aa3832" stroke="white" stroke-width="1"/>
+    <path d="M336 185V203" fill="none" stroke="#aa3832" stroke-width="1.7"/><circle cx="336" cy="185" r="3.4" fill="#aa3832" stroke="white" stroke-width="1"/>
+    <text x="64" y="222" class="strong" text-anchor="middle" fill="#aa3832">HD1</text>
+    <text x="336" y="222" class="strong" text-anchor="middle" fill="#aa3832">HD1</text>
+    <text x="186" y="273" class="label" text-anchor="middle" fill="#2e7d32">Line    8 + 6 = 14 LFT</text>
+    <text x="182" y="303" class="strong" text-anchor="middle" fill="#aa3832">Count    HD1 x 2</text>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Одна марка, два отрезка</text>
+  </g>
+</svg>

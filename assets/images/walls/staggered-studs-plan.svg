@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMinYMin slice" role="img" aria-labelledby="title desc">
+  <title id="title">Staggered studs</title>
+  <desc id="desc">Два ряда 2x4 на общей обвязке 2x6. Шаг 16 дюймов измерен между осями стоек одного ряда.</desc>
+  <defs>
+    <pattern id="focus" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="7" height="7" fill="#d7edd7"/><path d="M0 0V7" stroke="#76b27b" stroke-width="2"/></pattern>
+    <pattern id="extra" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fbe2ac"/><path d="M0 3H6" stroke="#d89b48" stroke-width="1"/></pattern>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif }
+      .title { font-size: 22px; font-weight: 700 }
+      .label { font-size: 20px; font-weight: 650 }
+      .strong, .dim { font-size: 18px; font-weight: 650 }
+      .note { font-size: 17px }
+      .num { font-size: 16px; font-weight: 700 }
+      .tag { font-size: 15px; font-weight: 650; letter-spacing: 1px }
+      .second { transform: translate(400px, 0) }
+      @media (max-aspect-ratio: 1/1) { .pair { transform: scale(.5) } .second { transform: translate(0, 200px) scale(.5) } }
+    </style>
+  </defs>
+  <rect width="800" height="800" fill="#fff"/>
+  <g class="pair" stroke-linejoin="round">
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Вид сверху</text>
+    <text x="24" y="79" class="tag" text-anchor="start" fill="#2e7d32">РЯД A</text>
+    <path d="M53 120H207 M60 112v16m-5 -3l10 -10 M200 112v16m-5 -3l10 -10" fill="none" stroke="#2e7d32" stroke-width="1.45"/><text x="130" y="110" class="dim" text-anchor="middle" fill="#2e7d32">16" o.c.</text>
+    <path d="M60 126V150M200 126V150" fill="none" stroke="#2e7d32" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <rect x="23" y="152" width="354" height="88" fill="#fcf6eb" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="23" y="143" width="354" height="9" fill="#eceff0" stroke="#63727b" stroke-width="1.5"/>
+    <rect x="23" y="240" width="354" height="9" fill="#eceff0" stroke="#63727b" stroke-width="1.5"/>
+    <path d="M24 197C40 235 73 238 96 196S144 153 166 196S214 239 236 196S284 153 306 196S354 239 376 196" fill="none" stroke="#dcb664" stroke-width="12"/>
+    <rect x="52" y="152" width="16" height="56" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.7"/><path d="M52 152l16 56m0 -56l-16 56" fill="none" stroke="#2e7d32" stroke-width="1.3"/>
+    <rect x="192" y="152" width="16" height="56" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.7"/><path d="M192 152l16 56m0 -56l-16 56" fill="none" stroke="#2e7d32" stroke-width="1.3"/>
+    <rect x="332" y="152" width="16" height="56" fill="url(#focus)" stroke="#2e7d32" stroke-width="1.7"/><path d="M332 152l16 56m0 -56l-16 56" fill="none" stroke="#2e7d32" stroke-width="1.3"/>
+    <rect x="122" y="184" width="16" height="56" fill="url(#extra)" stroke="#9e5307" stroke-width="1.7"/><path d="M122 184l16 56m0 -56l-16 56" fill="none" stroke="#9e5307" stroke-width="1.3"/>
+    <rect x="262" y="184" width="16" height="56" fill="url(#extra)" stroke="#9e5307" stroke-width="1.7"/><path d="M262 184l16 56m0 -56l-16 56" fill="none" stroke="#9e5307" stroke-width="1.3"/>
+    <path d="M130 246V285M270 246V285" fill="none" stroke="#9e5307" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <path d="M123 293H277 M130 285v16m-5 -3l10 -10 M270 285v16m-5 -3l10 -10" fill="none" stroke="#9e5307" stroke-width="1.45"/><text x="200" y="283" class="dim" text-anchor="middle" fill="#9e5307">16" o.c.</text>
+    <text x="24" y="316" class="tag" text-anchor="start" fill="#9e5307">РЯД B</text>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Общие plates 2x6</text>
+  </g>
+  <g class="pair second" stroke-linejoin="round">
+    <path d="M0 20V380 M20 0H380" stroke="#dde5df"/>
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Один каркас, два ряда</text>
+    <circle cx="34" cy="85" r="13" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="34" y="90.6" class="num" text-anchor="middle" fill="#fff">A</text><text x="57" y="91" class="label" text-anchor="start" fill="#24342e">2x4 studs</text><text x="57" y="115" class="note" text-anchor="start" fill="#475861">Стойки вдоль одной кромки.</text>
+    <circle cx="34" cy="151" r="13" fill="#9e5307" stroke="#fff" stroke-width="2"/><text x="34" y="156.6" class="num" text-anchor="middle" fill="#fff">B</text><text x="57" y="157" class="label" text-anchor="start" fill="#24342e">2x4 studs</text><text x="57" y="181" class="note" text-anchor="start" fill="#475861">Стойки у другой кромки стоят</text><text x="57" y="203" class="note" text-anchor="start" fill="#475861">между стойками ряда A.</text>
+    <path d="M24 224H376" fill="none" stroke="#dce5df" stroke-width="1.5"/>
+    <text x="24" y="260" class="label" text-anchor="start" fill="#24342e">Одна Line по оси стены</text>
+    <rect x="24" y="279" width="352" height="39" fill="#f3f5f4" stroke="#9caea3" stroke-width="1.3"/>
+    <rect x="62" y="279" width="9" height="23" fill="#d7edd7" stroke="#2e7d32" stroke-width="1"/>
+    <rect x="199" y="279" width="9" height="23" fill="#d7edd7" stroke="#2e7d32" stroke-width="1"/>
+    <rect x="336" y="279" width="9" height="23" fill="#d7edd7" stroke="#2e7d32" stroke-width="1"/>
+    <rect x="129" y="295" width="9" height="23" fill="#fbe2ac" stroke="#9e5307" stroke-width="1"/>
+    <rect x="266" y="295" width="9" height="23" fill="#fbe2ac" stroke="#9e5307" stroke-width="1"/>
+    <path d="M28 299H372" fill="none" stroke="#2e7d32" stroke-width="3" stroke-dasharray="10 5"/>
+    <circle cx="28" cy="299" r="5" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
+    <circle cx="372" cy="299" r="5" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Studs Corridor = LFT x 1.1 x 2</text>
+  </g>
+</svg>
