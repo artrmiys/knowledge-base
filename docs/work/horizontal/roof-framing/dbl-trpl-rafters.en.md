@@ -65,6 +65,11 @@ One rule for every built-up member (beams, posts, headers, rafters): C = places 
 | `Trpl Rafters (3)` | `1 3/4 x 11 7/8 LVL` | 3 | 28 | `R2` |
 | `Hangers` | `LSSR210-2` | 2 | pcs | `rafters to ridge beam 7/S501` |
 
+<figure markdown>
+  ![Excel example - Dbl / Trpl Rafters (A:H)](../../../assets/images/excel-examples/dbl-trpl-rafters.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">B lists member sizes. C includes all plies in the doubled and tripled rafters.</figcaption>
+</figure>
+
 `Dbl Rafters`: 2 places at the skylight x 2 = 4. `Trpl Rafters (3)`: 1 place x 3 = 3. Hangers: the two `Dbl Rafters` packs hang on the ridge beam at the top end, one hanger per pack.
 
 <figure markdown>

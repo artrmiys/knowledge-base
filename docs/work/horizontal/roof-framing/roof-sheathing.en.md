@@ -96,6 +96,11 @@ Truss Bracing       2x4                           79  16
 Simpson Ties at Eves 24" o.c.  H2.5A             120  pcs    S203
 ```
 
+<figure markdown>
+  ![Excel example - Roof Sheathing (A:H)](../../../assets/images/excel-examples/roof-sheathing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Check the sheathing and clip size first. The lumber and ties follow.</figcaption>
+</figure>
+
 Check: Sub Fascia 310 LFT / 16 = 19.4, so 20 boards. Blocking at Eves 236 LFT / 16 x 1.1 = 16.2, so 17. Truss Bracing: area under the trusses 5000 SQ FT / 4 / 16 = 78.1, so 79. Ties: 236 x 12 / 24 = 118, up to 10 = 120.
 
 <figure markdown>

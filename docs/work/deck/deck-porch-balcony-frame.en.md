@@ -141,6 +141,11 @@ Hangers           LUS210 Zmax      120   pcs     =2*10*G                   8/S31
 Decking           2x6 DuxxBak      640   SQ FT   =CEILING(12*8*G*1.1,10)   5/A550   633.6, round up to 10
 ```
 
+<figure markdown>
+  ![Excel example - Deck / Porch / Balcony Frame (A:H)](../../assets/images/excel-examples/deck-porch-balcony-frame.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The header shows six balconies in G. C covers all six.</figcaption>
+</figure>
+
 ## See also
 
 - [DFL blocks](../../reference/dfl-blocks.md), [Rails & Decking](../exterior-trims/rails-decking.md), [Balcony build-up](../exterior-trims/balcony-buildup.md)

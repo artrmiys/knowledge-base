@@ -102,6 +102,11 @@ Parapet Walls:
 Flashing                       Drip Edge         210   LFT   186 x 1.1 = 204.6   5/A501
 ```
 
+<figure markdown>
+  ![Excel example - Flashing (roof, walls, deck) (A:H)](../../assets/images/excel-examples/flashing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The parapet flashing belongs under Parapet Walls.</figcaption>
+</figure>
+
 ## See also
 
 - [Window Flashing](../vertical/openings/window-flashing.md), [Exterior Wall Materials](../vertical/sheathing/exterior-materials.md)

@@ -75,6 +75,11 @@ Takeoffs/
     sqfts/rf 4, sqfts/flat grge
 ```
 
+<figure markdown>
+  ![Пример в Excel - Residential (жилой дом) (J:L)](../assets/images/excel-examples/residential.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">В примере есть только имена позиций. В Excel они идут в J. Количество и единица появятся после замера.</figcaption>
+</figure>
+
 ## См. также
 
 - [COM Commercial](com.md), [Reconstruction](reconstruction.md), [EWP / Capital](ewp-capital.md)

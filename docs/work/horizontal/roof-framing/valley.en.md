@@ -68,6 +68,11 @@ Path: `framing/roof framing/beams/valley <size> <length>`. In the DFL the valley
 | `Valley plates` | `2x12` | 2 | 16 | `S201, pitch 8:12` |
 | `Rafters 16" o.c.` | `2x10` | 18 | 12 | `jack rafters at valley` |
 
+<figure markdown>
+  ![Excel example - Valley (A:H)](../../../assets/images/excel-examples/valley.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">D gives the board lengths for valley plates and jack rafters.</figcaption>
+</figure>
+
 ## See also
 
 - [Hip](hip.md), [Ridge](ridge.md), [Overframes](overframes.md), [Dormer](dormer.md)

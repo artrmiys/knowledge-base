@@ -108,6 +108,11 @@ Decking          2x6 DuxxBak       300  SQ FT  =CEILING(7.33*6*6*1.1,10)   5/A55
 Decking: 7.33 x 6 = 44 SQ FT на балкон, x 6 = 264, x 1.1 = 290.4, вверх до 10 = 300
 ```
 
+<figure markdown>
+  ![Пример в Excel - Rails & Decking (перила и настил: канон по типам) (A:H)](../../assets/images/excel-examples/rails-decking.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Длины секций указаны в B. Число секций на все балконы стоит в C.</figcaption>
+</figure>
+
 ## См. также
 
 - [Railing](../deck/railing.md), [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Balcony build-up](balcony-buildup.md)

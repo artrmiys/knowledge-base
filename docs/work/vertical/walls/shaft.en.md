@@ -129,6 +129,11 @@ CH Channels Vertical    2 1/2" CH-channels    32   12                 672 x 0.5 
 J Channels Horizontal   2 1/2" J-channels     12   12                 64 x 2 x 1.1 / 12 = 11.7
 ```
 
+<figure markdown>
+  ![Excel example - Shaft Walls (A:H)](../../../assets/images/excel-examples/shaft.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">G holds area for panels and vertical channels and length for horizontal channels.</figcaption>
+</figure>
+
 ## See also
 
 - [Formulas: Shaft Walls](../../../reference/formulas.md#shaft-walls), [Demising Walls](demising.md)

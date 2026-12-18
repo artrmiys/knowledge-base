@@ -138,6 +138,11 @@ Wall Sheathing                  7/16" Zip      20   4x8     556 x 1.1 / 32 = 19.
 Tape                            Zip Tape      250   LFT     556 x 0.4 x 1.1 = 244.6
 ```
 
+<figure markdown>
+  ![Пример в Excel - Gable Walls (фронтоны) (A:H)](../../../assets/images/excel-examples/walls-gable.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Фронтоны на фермах и каркас гаража показаны отдельно.</figcaption>
+</figure>
+
 ## См. также
 
 - [Gable Sheathing](../sheathing/gable.md), [Truss Heel](../sheathing/truss-heel.md), [Box Sheathing](../sheathing/box-sheathing.md)

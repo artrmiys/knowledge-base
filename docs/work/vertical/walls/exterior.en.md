@@ -157,6 +157,11 @@ walls/
     ext 2x6 8.45      Line, 410.9 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Exterior Walls (J:L)](../../../assets/images/excel-examples/exterior.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Bearing Walls](bearing-walls.md), [Sill Plates](sill-plates.md), [Corners](corners.md)

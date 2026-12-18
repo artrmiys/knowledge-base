@@ -511,6 +511,11 @@ Tape                       =$O$6             =CEILING(G41*0.4*1.1,10)  LFT      
 Holdowns (2) btm top       HDU5-SDS2.5       =G44*2                    pcs    SW-2       6
 ```
 
+<figure markdown>
+  ![Excel example - How the DFL workbook works (A:H)](../assets/images/excel-examples/dfl-overview.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Example spec cells hold 7/16" Zip in O3, A-702 in P3 and Zip Tape in O6.</figcaption>
+</figure>
+
 ## See also
 
 - [Notes in the DFL](standard-notes.md), [Row labels and format](takeoff-items.md), [Balcony, porch and holdown blocks](dfl-blocks.md)

@@ -112,6 +112,11 @@ framing/
 | `Beam (3)` | `1 3/4 x 11 7/8 LVL` | 9 | 14 | `S102` |
 | `Hangers` | `HHUS5.50/12` | 6 | pcs | `9/S501` |
 
+<figure markdown>
+  ![Пример в Excel - Beam (балка) (A:H)](../../../assets/images/excel-examples/beam.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для Beam (2) Flush длины 8 и 10 футов записаны отдельными строками.</figcaption>
+</figure>
+
 C = точки x plies: 6 x 2 = 12, 2 x 2 = 4, 3 x 3 = 9. Hangers в примере - для трёх балок `(3) 1 3/4 x 11 7/8 LVL` (пакет 5 1/4 x 11 7/8), оба конца висят: 3 x 2 = 6. Модель по ширине пакета из таблицы [Hangers](../../../reference/hangers.md#tables); `HU412` подошёл бы только пакету `(2)` шириной 3 1/2".
 
 ## См. также

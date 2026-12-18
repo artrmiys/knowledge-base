@@ -107,6 +107,11 @@ walls/1st floor walls/
   int 3 5/8" 20ga mtl 10.0    Line, 140.2 LFT   Notes: by others, sheathing ours
 ```
 
+<figure markdown>
+  ![Excel example - Metal Tracks / CFMF (J:L)](../../../assets/images/excel-examples/metal-tracks.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Exterior Walls](exterior.md), [Shaft Walls](shaft.md), [Basement Walls](basement.md)

@@ -82,6 +82,11 @@ eves rakes/eves/  rakes/      eve 24 main, rake 12 main
 trussheel/                    trussheel 0.66
 ```
 
+<figure markdown>
+  ![Пример в Excel - Раскладка по листам и роутинг (J:L)](../assets/images/excel-examples/ourplancore-split-by-sheets.png){ width="383" loading="lazy" }
+  <figcaption markdown="span">В примере есть только имена позиций. В Excel они идут в J. Количество и единица появятся после замера.</figcaption>
+</figure>
+
 Несколько корпусов: та же картина внутри папки корпуса (`Main/...`, `Grge/...`); корпус для новых позиций задаёт зелёная точка ([корень корпуса](ourplancore-takeoffs.md#root)).
 
 ## Как сделать копию листа под shear walls { #copy-dot }

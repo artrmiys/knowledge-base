@@ -85,6 +85,11 @@ Takeoffs/Main/sqfts/
 ```
 
 <figure markdown>
+  ![Excel example - Floor SQFT (J:L)](../../assets/images/excel-examples/1st2nd.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
+<figure markdown>
   ![Floor area and subfloor sheets](../../assets/images/sqfts/floor.svg)
   <figcaption markdown="span">Floor SQFT gives sheets: SQFT / 32 x 1.1, rounded up to a whole sheet. Floors separate.</figcaption>
 </figure>

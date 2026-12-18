@@ -68,6 +68,11 @@ Subfloor FRT        3/4" T&G FRT         54   4x8    4' perimeter per S001
 Underlayment        1/2" Ply            128   4x8    A6-01 floor type F2
 ```
 
+<figure markdown>
+  ![Excel example - Floor Sheathing (A:H)](../../../assets/images/excel-examples/floor.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Adhesive follows the main subfloor row. The 128 sheets require 43 tubes.</figcaption>
+</figure>
+
 `Panel Adheasive` sits right under `Subfloor` and is figured from its sheets:
 `128 / 3 = 42.7`, the book gets 43 tubes.
 

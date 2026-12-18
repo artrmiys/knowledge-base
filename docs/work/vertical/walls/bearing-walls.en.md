@@ -91,6 +91,11 @@ BW/
     BW typical - per stud schedule   Line, 168.0 LFT   Notes: S104, S003 walls below
 ```
 
+<figure markdown>
+  ![Excel example - Bearing Walls, BW (J:L)](../../../assets/images/excel-examples/bearing-walls.png){ width="415" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Exterior Walls](exterior.md): regular walls and the naming canon

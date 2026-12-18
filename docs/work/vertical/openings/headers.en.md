@@ -115,6 +115,11 @@ Ext. Headers over 72" (3)     2x10     6   8    2 x 3
 Int. Headers (2)              2x8      9   8    9 x 2 / 2
 ```
 
+<figure markdown>
+  ![Excel example - Headers (A:H)](../../../assets/images/excel-examples/headers.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">C already accounts for the plies in each header.</figcaption>
+</figure>
+
 ## See also
 
 - [Windows and Doors](windows-doors.md), [Exterior Walls](../walls/exterior.md), [Wall Panels](../walls/wall-panels.md)

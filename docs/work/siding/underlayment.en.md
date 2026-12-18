@@ -122,6 +122,11 @@ Zip: 8420 / 32 = 263.1, x 1.1 = 289.4, rounded up to a whole sheet = 290 sheets
 Tape: 8420 x 0.4 = 3368, + 640 LFT of opening perimeter = 4008, x 1.1 = 4408.8, rounded up to 10 = 4410
 ```
 
+<figure markdown>
+  ![Excel example - Underlayment (A:H)](../../assets/images/excel-examples/underlayment.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Two alternative wall assemblies are shown. The Zip case includes tape.</figcaption>
+</figure>
+
 ## See also
 
 - [Siding](overview.md), [Siding types](types.md), [Measuring](measure.md), [EIFS / Stucco / Veneer](eifs-stucco-veneer.md)

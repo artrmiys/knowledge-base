@@ -94,6 +94,11 @@ Rail sections    8' Rail section    6  unit   =1*G        front 7'-4"
 Rail sections    6' Rail section   12  unit   =2*G        sides 6'
 ```
 
+<figure markdown>
+  ![Excel example - Railing (A:H)](../../assets/images/excel-examples/railing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Six balconies take six front rail sections and twelve side sections.</figcaption>
+</figure>
+
 ## See also
 
 - [Rails & Decking](../exterior-trims/rails-decking.md) (canonical page for railing types and decking)

@@ -64,6 +64,11 @@ Screws ledger - строка `Screws (n) at Ledger`:
 | `Ledger` | `2x10` | `=ОКРВВЕРХ(G/D;1)` | 16 | `4/S401` | 44 |
 | `Screws (3) at Ledger` | `SDWS22600DB Screws` | `=ЕСЛИ(G*12/16*3<50;ОКРВВЕРХ(G*12/16*3;2);ОКРВВЕРХ(G*12/16*3;10))` | pcs | `4/S401` | 44 |
 
+<figure markdown>
+  ![Пример в Excel - Screws (структурные саморезы) (A:H)](../../../../assets/images/excel-examples/screws.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В C три доски Ledger и 100 шурупов. Обе строки относятся к 4/S401.</figcaption>
+</figure>
+
 Ledger: 44 / 16 = 2.75, значит 3 доски по 16'. Screws: 3 на стойку через 16", 44 x 12 / 16 = 33 точки, x 3 = 99; это не меньше 50, значит вверх до 10 = 100 pcs.
 
 ## См. также

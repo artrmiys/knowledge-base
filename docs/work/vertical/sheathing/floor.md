@@ -68,6 +68,11 @@ Subfloor FRT        3/4" T&G FRT         54   4x8    4' perimeter per S001
 Underlayment        1/2" Ply            128   4x8    A6-01 floor type F2
 ```
 
+<figure markdown>
+  ![Пример в Excel - Floor Sheathing (настил и слои перекрытия) (A:H)](../../../assets/images/excel-examples/floor.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Клей стоит сразу за основным настилом. Для 128 листов получилось 43 тубы.</figcaption>
+</figure>
+
 `Panel Adheasive` стоит сразу под `Subfloor` и считается от его листов:
 `128 / 3 = 42.7`, в книге 43 тубы.
 

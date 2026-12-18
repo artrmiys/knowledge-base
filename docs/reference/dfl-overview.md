@@ -511,6 +511,11 @@ Tape                       =$O$6             =CEILING(G41*0.4*1.1,10)  LFT      
 Holdowns (2) btm top       HDU5-SDS2.5       =G44*2                    pcs    SW-2       6
 ```
 
+<figure markdown>
+  ![Пример в Excel - DFL: как устроена книга (A:H)](../assets/images/excel-examples/dfl-overview.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для примера в O3 стоит 7/16" Zip, в P3 указан A-702, в O6 стоит Zip Tape.</figcaption>
+</figure>
+
 ## См. также
 
 - [Ноты в DFL](standard-notes.md), [Подписи строк и формат](takeoff-items.md), [Блоки балконов, porch и holdowns](dfl-blocks.md)

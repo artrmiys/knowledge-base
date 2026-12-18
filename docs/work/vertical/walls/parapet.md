@@ -88,6 +88,11 @@ parapets/
     prpt 6.4 5.3 0.5 perp    Line, 60.2 LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Parapet Walls (парапеты) (J:L)](../../../assets/images/excel-examples/parapet.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Exterior Walls](exterior.md), [Truss Heel](../sheathing/truss-heel.md), [Box Sheathing](../sheathing/box-sheathing.md)

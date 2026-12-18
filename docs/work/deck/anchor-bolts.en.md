@@ -108,6 +108,11 @@ SW Anchor Bolts 16" o.c.   5/8" Ø Titen HD 4" emb.   20  pcs   SW1             
 Washers                    3x3 Square                68  pcs   =SUM(C of anchors)    48 + 20
 ```
 
+<figure markdown>
+  ![Excel example - Anchor Bolts (A:H)](../../assets/images/excel-examples/anchor-bolts.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Excel adds 48 and 20 anchors for a total of 68 washers.</figcaption>
+</figure>
+
 Titen HD: no `Nuts` row.
 
 ## See also

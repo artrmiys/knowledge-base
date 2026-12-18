@@ -69,6 +69,11 @@ If the detail gives another piece length or several pieces at one point, take th
 | --- | --- | --- | --- | --- | --- | --- |
 | `Blocking 48" o.c.` | `2x4` | `=CEILING(G*12/H*2/D,1)` | 16 | `note 7 per S001` | 240 | 48 |
 
+<figure markdown>
+  ![Excel example - Blocking o.c. (A:H)](../../../../assets/images/excel-examples/blockingoc.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">G holds the 240 LFT run and H holds the 48 inch spacing.</figcaption>
+</figure>
+
 A line of 240 LFT along the partition at 48" o.c.: 240 x 12 / 48 = 60 points; 60 x 2' = 120 LFT of board; 120 / 16 = 7.5, so 8 boards of 16'.
 
 ## See also

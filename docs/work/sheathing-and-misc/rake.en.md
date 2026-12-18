@@ -88,6 +88,11 @@ Frame for Rakes 24" o.c.   2x6            9   16      G = 96 x 12/24 + 96 = 144;
 Sub Fascia                 2x6            6   16      G = 96; 96 / 16 = 6
 ```
 
+<figure markdown>
+  ![Excel example - Rake (A:H)](../../assets/images/excel-examples/rake.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The first section shows finish area and length. The next shows framing board counts.</figcaption>
+</figure>
+
 ## See also
 
 - [Eve / Eave](eve.md), [Returns](returns.md), [Gable Sheathing](../vertical/sheathing/gable.md)

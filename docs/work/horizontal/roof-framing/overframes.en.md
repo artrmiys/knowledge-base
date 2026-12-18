@@ -67,6 +67,11 @@ Piggyback is one assembly with two write-ups of the same thing: in [Tips](../../
 | `Sleepers` | `2x6` | 12 | 16 | `4/S301` |
 | `Rafters 24" o.c.` | `2x8` | 22 | 12 | `S201` |
 
+<figure markdown>
+  ![Excel example - Overframes (A:H)](../../../assets/images/excel-examples/overframes.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Overframe sheathing goes under Roof System Misc and framing under Roof Frame list.</figcaption>
+</figure>
+
 Sheathing: 410 SQ FT in plan at a 4:12 pitch, 410 x 1.054 / 32 x 1.1 = 14.9, so 15 sheets.
 
 <figure markdown>

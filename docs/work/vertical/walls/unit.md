@@ -88,6 +88,11 @@ walls/1st floor walls/
   B1         Count, 6 ea      (повторы типа B1 на 1-м этаже)
 ```
 
+<figure markdown>
+  ![Пример в Excel - Unit Walls (стены типовых квартир) (J:L)](../../../assets/images/excel-examples/unit.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Corridor Walls](corridor.md), [Demising Walls](demising.md)

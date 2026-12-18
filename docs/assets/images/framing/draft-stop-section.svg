@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMinYMin slice" role="img" aria-labelledby="title desc">
+  <title id="title">Draft stop</title>
+  <desc id="desc">Слева вертикальная полоса OSB над стеной в перекрытии. Справа замер площади по профилю чердака.</desc>
+  <defs>
+    <pattern id="wood" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="9" height="9" fill="#f0dbbb"/><path d="M0 0V9" stroke="#d5b487" stroke-width="1.6"/></pattern>
+    <pattern id="focus" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="7" height="7" fill="#d7edd7"/><path d="M0 0V7" stroke="#76b27b" stroke-width="2"/></pattern>
+    <pattern id="ply" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#ead3a5"/><path d="M2 5l4 -3M8 8l4 2M11 1l1 3M1 9l3 1" stroke="#a47c46" stroke-width="1.2"/></pattern>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif }
+      .title { font-size: 22px; font-weight: 700 }
+      .label { font-size: 20px; font-weight: 650 }
+      .strong, .dim { font-size: 18px; font-weight: 650 }
+      .note { font-size: 17px }
+      .num { font-size: 16px; font-weight: 700 }
+      .tag { font-size: 15px; font-weight: 650; letter-spacing: 1px }
+      .second { transform: translate(400px, 0) }
+      @media (max-aspect-ratio: 1/1) { .pair { transform: scale(.5) } .second { transform: translate(0, 200px) scale(.5) } }
+    </style>
+  </defs>
+  <rect width="800" height="800" fill="#fff"/>
+  <g class="pair" stroke-linejoin="round">
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">Между этажами</text>
+    <text x="24" y="76" class="label" text-anchor="start" fill="#2e7d32">1/2" OSB draft stop</text>
+    <rect x="170" y="92" width="26" height="29" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="204" y="92" width="26" height="29" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="162" y="121" width="76" height="12" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="24" y="133" width="352" height="12" fill="url(#ply)" stroke="#865f38" stroke-width="1.5"/>
+    <path d="M33 259L100 151L167 259" fill="none" stroke="#865f38" stroke-width="14"/><path d="M33 259L100 151L167 259" fill="none" stroke="#f0dbbb" stroke-width="11"/>
+    <path d="M233 259L300 151L367 259" fill="none" stroke="#865f38" stroke-width="14"/><path d="M233 259L300 151L367 259" fill="none" stroke="#f0dbbb" stroke-width="11"/>
+    <rect x="24" y="145" width="352" height="13" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="24" y="259" width="352" height="13" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="24" y="272" width="352" height="6" fill="#e6ebea" stroke="#63727b" stroke-width="1.5"/>
+    <rect x="162" y="278" width="76" height="12" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="162" y="290" width="76" height="12" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="170" y="302" width="26" height="28" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="204" y="302" width="26" height="28" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="192" y="145" width="16" height="127" fill="url(#focus)" stroke="#2e7d32" stroke-width="2.6"/>
+    <path d="M200 204H244L283 70H211" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="200" cy="204" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <text x="24" y="320" class="strong" text-anchor="start" fill="#24342e">Стена</text>
+    <path d="M180 314H98" fill="none" stroke="#2e7d32" stroke-width="1.7"/><circle cx="180" cy="314" r="3.4" fill="#2e7d32" stroke="white" stroke-width="1"/>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Высота по разрезу перекрытия</text>
+  </g>
+  <g class="pair second" stroke-linejoin="round">
+    <path d="M0 20V380 M20 0H380" stroke="#dde5df"/>
+    <text x="24" y="38" class="title" text-anchor="start" fill="#24342e">На чердаке</text>
+    <text x="24" y="76" class="label" text-anchor="start" fill="#2e7d32">Отдельная Area в Gable Walls</text>
+    <path d="M26 272L200 118L374 272Z" fill="url(#focus)" stroke="#2e7d32" stroke-width="2.2"/>
+    <path d="M18 260L200 100L382 260" fill="none" stroke="#865f38" stroke-width="11"/>
+    <path d="M18 260L200 100L382 260" fill="none" stroke="#f0dbbb" stroke-width="8"/>
+    <rect x="26" y="272" width="348" height="13" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="26" y="285" width="32" height="24" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <rect x="342" y="285" width="32" height="24" fill="url(#wood)" stroke="#865f38" stroke-width="1.5"/>
+    <path d="M200 118V272" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <rect x="152" y="207" width="96" height="42" fill="#fff" stroke="#2e7d32" stroke-width="1.2" rx="6"/>
+    <text x="200" y="234" class="label" text-anchor="middle" fill="#2e7d32">SQ FT</text>
+    <path d="M19 320H381 M26 312v16m-5 -3l10 -10 M374 312v16m-5 -3l10 -10" fill="none" stroke="#475861" stroke-width="1.45"/><text x="200" y="310" class="dim" text-anchor="middle" fill="#475861">Пролёт</text>
+    <rect x="20" y="340" width="360" height="44" fill="#eff7f0" stroke="#cfe4d1" stroke-width="1" rx="7"/><text x="200" y="368" class="strong" text-anchor="middle" fill="#22642c">Профиль по разрезу кровли</text>
+  </g>
+</svg>

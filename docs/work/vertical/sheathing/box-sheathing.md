@@ -77,6 +77,11 @@ Tape                Zip Tape         230   LFT
 Holdowns (2) btm top  HDU5           20   pcs    SW-3
 ```
 
+<figure markdown>
+  ![Пример в Excel - Box Sheathing (полоса на уровне перекрытия) (A:H)](../../../assets/images/excel-examples/box-sheathing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Box Sheathing и его Tape стоят рядом. Лента стены идёт своей строкой.</figcaption>
+</figure>
+
 ## См. также
 
 - [Wall Sheathing](wall-sheathing.md), [Truss Heel](truss-heel.md), [Floor Sheathing](floor.md)

@@ -76,6 +76,11 @@ Roof Sheathing   19/32" Ply or OSB   206  4x8   S203
 Clips            PSCL 19/32         1240  pcs   206 x 6 (16" o.c.)
 ```
 
+<figure markdown>
+  ![Пример в Excel - H-clips (клипсы между листами кровли) (A:H)](../../../assets/images/excel-examples/h-clips.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В этом примере для 206 листов нужно 1 240 клипс с учётом округления.</figcaption>
+</figure>
+
 ## См. также
 
 - [Roof Sheathing](roof-sheathing.md), [Roof SQFT](../../sqfts/roof.md)

@@ -73,6 +73,11 @@ framing/
 | `Ridge (2)` | `1 3/4 x 11 7/8 LVL` | 2 | 20 | `RB1` |
 | `Posts` | `4x4` | 2 | 10 | `6/S501` |
 
+<figure markdown>
+  ![Пример в Excel - Ridge (конёк) (A:H)](../../../assets/images/excel-examples/ridge.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">У Ridge и Ridge (2) разные сечения в B и разные длины в D.</figcaption>
+</figure>
+
 `Ridge (2)`: 1 точка x 2 plies = 2 доски LVL по 20'.
 
 ## См. также

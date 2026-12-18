@@ -71,6 +71,11 @@ Both faces: 2 x 5328 / 12 = 888 LFT, the same as (2 x 8 + 2.5) x 2 x 24
 Waste: 888 x 1.1 = 976.8, rounded up to 10 = 980 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Casing (A:H)](../../assets/images/excel-examples/casing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The 24 doors in this example take 980 LFT of casing.</figcaption>
+</figure>
+
 ## See also
 
 - [Door and Window Trim](door-window-trim.md), [Base](base.md), [Room Schedule](room-schedule.md), [Interior Trims](overview.md)

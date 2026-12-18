@@ -157,6 +157,11 @@ walls/
     ext 2x6 8.45      Line, 410.9 LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Exterior Walls (наружные стены) (J:L)](../../../assets/images/excel-examples/exterior.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Bearing Walls](bearing-walls.md), [Sill Plates](sill-plates.md), [Corners](corners.md)

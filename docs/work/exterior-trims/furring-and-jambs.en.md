@@ -73,6 +73,11 @@ Furring: 1560 x 12 / 16 = 1170, x 1.1 = 1287, rounded up to 10 = 1290
 Window jamb: (2 x 5.5 + 3.3) x 42 windows = 600.6, x 1.1 = 660.7, rounded up to 10 = 670
 ```
 
+<figure markdown>
+  ![Excel example - Furring & Window Jambs (A:H)](../../assets/images/excel-examples/furring-and-jambs.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The furring and jamb quantities in this example are both in LFT.</figcaption>
+</figure>
+
 ## See also
 
 - [Overview](overview.md), [Casing, Corner & Band](casing-corner-band.md), [Trim macros](macros.md)

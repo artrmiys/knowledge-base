@@ -68,6 +68,11 @@ Ceiling Joists 16" o.c.   2x6 P.T.        10   8       assumed   12 x 12/16 = 9,
 Soffit Gypsum (2)         5/8" Ext Gyp   212   SQ FT             96 x 2 x 1.1 = 211.2, вверх до 2
 ```
 
+<figure markdown>
+  ![Пример в Excel - Porch SQFT (площадь крытого крыльца) (A:H)](../../assets/images/excel-examples/porch.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Жёлтая Note под заголовком поясняет, почему каркас принят по допущению.</figcaption>
+</figure>
+
 ## См. также
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Porch / Deck / Balcony trims](../exterior-trims/porch-deck-balcony.md)

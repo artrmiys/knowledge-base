@@ -99,6 +99,11 @@ Heads: 112.2 x 1.1 = 123.4, rounded up to 10 = 130
 Corners: 224 x 2 x 1.1 = 492.8, rounded up to even = 494
 ```
 
+<figure markdown>
+  ![Excel example - Casing, Corner & Band (A:H)](../../assets/images/excel-examples/casing-corner-band.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Corner Boards total 494 LFT. Shutters are counted in pairs.</figcaption>
+</figure>
+
 ## See also
 
 - [Overview](overview.md), [Exclusions and J-Channel](exclusions.md), [Furring & Window Jambs](furring-and-jambs.md), [Soffit & Fascia](soffit-fascia.md)

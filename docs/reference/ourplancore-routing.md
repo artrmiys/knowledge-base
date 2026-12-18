@@ -181,6 +181,11 @@ Takeoff лёг не туда: сначала точка листа и зелён
 ??? note "Отключить маршрутизацию для одного проекта"
     `Settings > Sheet Takeoff Routing`: снять `Enable sheet routing`, нажать `Save as this job`. Глобальные правила не изменятся; `Clear job override` вернёт их.
 
+<figure markdown>
+  ![Пример в Excel - Маршрутизация takeoff в Settings](../assets/images/excel-examples/ourplancore-routing.png){ width="485" loading="lazy" }
+  <figcaption markdown="span">Отдельная таблица Excel для сверки примера. В DFL эти строки не выгружаются.</figcaption>
+</figure>
+
 ## См. также
 
 - [Имена takeoffs](takeoff-naming.md) - канон имён позиций и точек листов

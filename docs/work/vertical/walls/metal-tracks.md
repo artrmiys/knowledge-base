@@ -107,6 +107,11 @@ walls/1st floor walls/
   int 3 5/8" 20ga mtl 10.0    Line, 140.2 LFT   Notes: by others, sheathing ours
 ```
 
+<figure markdown>
+  ![Пример в Excel - Metal Tracks / CFMF (металлический каркас стен) (J:L)](../../../assets/images/excel-examples/metal-tracks.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Exterior Walls](exterior.md), [Shaft Walls](shaft.md), [Basement Walls](basement.md)

@@ -122,6 +122,11 @@ Zip: 8420 / 32 = 263.1, x 1.1 = 289.4, вверх до целого = 290 лис
 Tape: 8420 x 0.4 = 3368, + 640 LFT периметра проёмов = 4008, x 1.1 = 4408.8, вверх до 10 = 4410
 ```
 
+<figure markdown>
+  ![Пример в Excel - Underlayment (что за siding: WRB, furring, accessories) (A:H)](../../assets/images/excel-examples/underlayment.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Показаны два варианта стены. Для варианта с Zip посчитана лента.</figcaption>
+</figure>
+
 ## См. также
 
 - [Siding](overview.md), [Типы siding](types.md), [Измерение](measure.md), [EIFS / Stucco / Veneer](eifs-stucco-veneer.md)

@@ -77,6 +77,11 @@ Tape                Zip Tape         230   LFT
 Holdowns (2) btm top  HDU5           20   pcs    SW-3
 ```
 
+<figure markdown>
+  ![Excel example - Box Sheathing (A:H)](../../../assets/images/excel-examples/box-sheathing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The box sheathing and its tape stay together. Wall tape has a separate row.</figcaption>
+</figure>
+
 ## See also
 
 - [Wall Sheathing](wall-sheathing.md), [Truss Heel](truss-heel.md), [Floor Sheathing](floor.md)

@@ -89,6 +89,11 @@ Wall bracing считается на любом заказе, включая pan
 | `Bracing Demising` | `2x4` | `=G/8*1.1` | 16 | | 648 |
 | `Blocking for Drywall` | `2x4` | `=ОКРВВЕРХ(G/D;1)` | 16 | `6/S400` | 310 |
 
+<figure markdown>
+  ![Пример в Excel - Wall Bracing и Blocking for Drywall (bracing стен и опора гипса) (A:H)](../../../../assets/images/excel-examples/bracingdrywall.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Excel показывает Bracing с одним знаком после запятой. Для Blocking for Drywall в C стоит число досок.</figcaption>
+</figure>
+
 Проверка: 412 / 8 x 1.1 = 56.7 доски; 161 / 8 x 1.1 = 22.1; 648 / 8 x 1.1 = 89.1; 310 / 16 = 19.4, значит 20 досок.
 
 ## См. также

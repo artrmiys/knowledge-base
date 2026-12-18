@@ -115,6 +115,11 @@ Ext. Headers over 72" (3)     2x10     6   8    2 x 3
 Int. Headers (2)              2x8      9   8    9 x 2 / 2
 ```
 
+<figure markdown>
+  ![Пример в Excel - Headers (перемычки над проёмами) (A:H)](../../../assets/images/excel-examples/headers.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В C уже учтено число досок в каждой перемычке.</figcaption>
+</figure>
+
 ## См. также
 
 - [Windows and Doors](windows-doors.md), [Exterior Walls](../walls/exterior.md), [Wall Panels](../walls/wall-panels.md)

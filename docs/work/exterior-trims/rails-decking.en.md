@@ -108,6 +108,11 @@ Decking          2x6 DuxxBak       300  SQ FT  =CEILING(7.33*6*6*1.1,10)   5/A55
 Decking: 7.33 x 6 = 44 SQ FT per balcony, x 6 = 264, x 1.1 = 290.4, rounded up to 10 = 300
 ```
 
+<figure markdown>
+  ![Excel example - Rails & Decking (A:H)](../../assets/images/excel-examples/rails-decking.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">B lists rail section lengths. C totals the sections for all balconies.</figcaption>
+</figure>
+
 ## See also
 
 - [Railing](../deck/railing.md), [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Balcony build-up](balcony-buildup.md)

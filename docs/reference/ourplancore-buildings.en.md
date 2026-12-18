@@ -108,6 +108,11 @@ Takeoffs/
 
 Workbooks: `Bldng A.xlsm`, `Bldng B.xlsm`, `Bldng C.xlsm`; PDFs: `<job> Bldg A.pdf`, `... B.pdf`, `... C.pdf`.
 
+<figure markdown>
+  ![Excel example - Multiple buildings](../assets/images/excel-examples/ourplancore-buildings.png){ width="454" loading="lazy" }
+  <figcaption markdown="span">A separate Excel checklist for this example. These rows are outside the DFL export.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Forgot to switch the green dot: half a day of measurements went into `A` instead of `B`. Move them by folders (`Ctrl+X`, `Paste Into Folder`); measurements and colors are kept. Check the `Current:` tooltip on the dots before starting a new building.

@@ -108,6 +108,11 @@ Frame for Soffits 24" o.c.   2x4                  40   16      G = 318 x 24/24 +
 ```
 
 <figure markdown>
+  ![Excel example - Eve / Eave (A:H)](../../assets/images/excel-examples/eve.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Finish and framing at the eave use different headings.</figcaption>
+</figure>
+
+<figure markdown>
   ![Eave parts in the takeoff](../../assets/images/roof/eave-parts-takeoff.svg)
   <figcaption markdown="span">One eave line gives several rows: soffit by area, fascia and sub fascia by length, overhang framing per detail.</figcaption>
 </figure>

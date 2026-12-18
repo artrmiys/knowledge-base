@@ -4,8 +4,8 @@ Large projects: multifamily, hotels, podium buildings, mixed-use. Many
 floors, corridors, demising walls, shafts, often wall panels and FRT.
 
 <figure markdown>
-  ![Detail: floor framing at the exterior wall with rim board and ladder truss](../assets/images/confluence/confluence-054.png)
-  <figcaption markdown="span">A typical COM detail: ladder truss at the exterior wall, rim board around the perimeter, 2x4 brace at 4' o.c. On a panel job the wall is in the panel, while rim, blocking and brace are loose and we count them.</figcaption>
+  ![Exterior wall section with ladder truss, rim board, diagonal brace and vertical 2x4](../assets/images/framing/exterior-ladder-truss.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Check the loose perimeter scope on panel jobs. This detail shows a vertical 2x4 at each diagonal 2x4 brace spaced at 4' o.c. Check the rim board and blocking separately.</figcaption>
 </figure>
 
 ## What it is
@@ -55,8 +55,8 @@ loose headers are counted separately - [Headers](../work/vertical/openings/heade
 Wall framing is not just field studs at spacing. We count three groups:
 
 <figure markdown>
-  ![Stud spacing, extra studs and double studs](../assets/images/framing/stud-spacing-extra.svg)
-  <figcaption markdown="span">Field studs 16" o.c., extra (corner, king/jack/cripple), dbl on bearing and demising.</figcaption>
+  ![Field studs, corner and opening studs, and doubled studs on a bearing run](../assets/images/framing/stud-spacing-extra.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Measure spacing between field stud centers. Green marks the king, jack and cripple studs at the opening. Check the floor stud schedule for the extra ply on the BW run.</figcaption>
 </figure>
 
 | Group | Where | How to count |
@@ -85,8 +85,8 @@ and go to Excel as Extra after the regular studs.
   Blocking flat and diagonal 48" o.c.: formulas in [Formulas](../reference/formulas.md#blocking-formulas).
 
 <figure markdown>
-  ![Staggered stud wall detail](../assets/images/confluence/confluence-062.png)
-  <figcaption markdown="span">Staggered stud wall: two rows of 2x4 staggered on 2x6 plates, insulation woven between them. This is how corridor walls and some demising walls are built in COM.</figcaption>
+  ![Plan view of two staggered rows of 2x4 studs on common 2x6 plates](../assets/images/walls/staggered-studs-plan.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Each row has its own 16" spacing. Insulation weaves between the studs. Trace the wall once and include both rows in Studs Corridor.</figcaption>
 </figure>
 
 ## Corridor and floor framing
@@ -116,8 +116,8 @@ in the DFL use the designation the project uses.
 Table: [Tips: FRT](../reference/boss-feedback-rules.md#frt).
 
 <figure markdown>
-  ![Draft stop detail over a wall in a truss floor](../assets/images/confluence/confluence-057.png)
-  <figcaption markdown="span">The detail shows a 1/2" OSB draft stop over a wall in a truss floor (floor/ceiling assembly UL L546). An attic draft stop over a demising wall is a separate row in Gable Walls, area from the attic profile in the section. The most common miss in COM.</figcaption>
+  ![Floor cavity draft stop and attic draft stop profile](../assets/images/framing/draft-stop-section.svg){ .kb-detail-pair }
+  <figcaption markdown="span">This UL L546 example shows 1/2" OSB above the wall in the floor cavity. For the attic, locate the runs above demising walls on the Draftstops Plan and measure the profile from the section. Enter the area separately in [Gable Walls](../work/vertical/sheathing/gable.md).</figcaption>
 </figure>
 
 ## What to look for in the specs
@@ -158,6 +158,11 @@ Takeoffs/
     shear walls/2nd/shear/SW1-1
     gables/gable trusses/draft stop
 ```
+
+<figure markdown>
+  ![Excel example - COM Commercial (J:L)](../assets/images/excel-examples/com.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Only item names are given here. They go in J. Quantities and units follow once measured.</figcaption>
+</figure>
 
 ## See also
 

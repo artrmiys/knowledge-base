@@ -86,6 +86,11 @@ framing/
 | `Joists 16" o.c.` | `11 7/8 TJI 230` | 36 | 20 | |
 | `Hangers` | `ITS2.37/11.88` | 42 | pcs | `9/S501` |
 
+<figure markdown>
+  ![Excel example - Joist (A:H)](../../../assets/images/excel-examples/joist.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Joists of the same size are grouped by board length. Hangers are counted in pieces.</figcaption>
+</figure>
+
 Hangers in the example: 36 joists of 20' hang on a flush beam at one end and bear on a wall at the other - 36 pcs; 3 short joists of 12' hang at both ends - 6 pcs. Total 42.
 
 ## I-joist profiles (manufacturer reference)

@@ -65,6 +65,11 @@ siding/
   1x4 furring          Line, 410.0 LFT   Notes: rainscreen per A4.25
 ```
 
+<figure markdown>
+  ![Excel example - Furring (J:L)](../../../assets/images/excel-examples/furring.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Furring & Window Jambs](../../exterior-trims/furring-and-jambs.md): the canon

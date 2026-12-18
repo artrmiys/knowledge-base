@@ -102,6 +102,11 @@ Parapet Walls:
 Flashing                       Drip Edge         210   LFT   186 x 1.1 = 204.6   5/A501
 ```
 
+<figure markdown>
+  ![Пример в Excel - Flashing (кровля, стены, deck) (A:H)](../../assets/images/excel-examples/flashing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Flashing у парапета вынесен в Parapet Walls.</figcaption>
+</figure>
+
 ## См. также
 
 - [Window Flashing](../vertical/openings/window-flashing.md), [Exterior Wall Materials](../vertical/sheathing/exterior-materials.md)

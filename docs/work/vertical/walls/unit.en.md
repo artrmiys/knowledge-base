@@ -88,6 +88,11 @@ walls/1st floor walls/
   B1         Count, 6 ea      (repeats of type B1 on the 1st floor)
 ```
 
+<figure markdown>
+  ![Excel example - Unit Walls (J:L)](../../../assets/images/excel-examples/unit.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Corridor Walls](corridor.md), [Demising Walls](demising.md)

@@ -73,6 +73,11 @@ Furring: 1560 x 12 / 16 = 1170, x 1.1 = 1287, вверх до 10 = 1290
 Window jamb: (2 x 5.5 + 3.3) x 42 окна = 600.6, x 1.1 = 660.7, вверх до 10 = 670
 ```
 
+<figure markdown>
+  ![Пример в Excel - Furring & Window Jambs (рейка под siding и доска в проёмах) (A:H)](../../assets/images/excel-examples/furring-and-jambs.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для Furring и Jambs здесь используется одна единица измерения, LFT.</figcaption>
+</figure>
+
 ## См. также
 
 - [Overview](overview.md), [Casing, Corner & Band](casing-corner-band.md), [Trim macros](macros.md)

@@ -64,6 +64,11 @@ Decking        2x6 DuxxBak     780   SQ FT   12.9 x 7.83 x 7 x 1.1 = 777.8, roun
 Posts at Rails 4x4 P.T.         14   4       2 x 7 = 14
 ```
 
+<figure markdown>
+  ![Excel example - Balcony SQFT (A:H)](../../assets/images/excel-examples/balcony.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The seven balconies take 780 SQ FT of decking and 14 posts.</figcaption>
+</figure>
+
 ## See also
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Balcony build-up](../exterior-trims/balcony-buildup.md)

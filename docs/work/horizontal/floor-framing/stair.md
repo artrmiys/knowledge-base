@@ -84,6 +84,11 @@ framing/
 | `Platform Beam (2)` | `2x12` | `=2*G` | 10 | `Str FB5` |
 | `Hangers` | `LSC` | `=8*G` | pcs | `2/S603` |
 
+<figure markdown>
+  ![Пример в Excel - Stair (лестничный каркас) (A:H)](../../../assets/images/excel-examples/stair.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В G у Note стоят две лестницы. Количества в C уже включают обе.</figcaption>
+</figure>
+
 Каждая лестница - два марша по 10 risers. Stringers: 4 на марш x 2 марша = 8 на лестницу, столько же LSC (один на верхний конец каждого stringer). Treads: 20 risers минус 2 марша = 18, по 3 на доску 12' = 6 досок. Risers: 20 / 3 = 6.7, значит 7 досок. Всё умножается на G = 2 лестницы.
 
 ## См. также

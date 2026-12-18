@@ -96,6 +96,11 @@ Truss Bracing       2x4                           79  16
 Simpson Ties at Eves 24" o.c.  H2.5A             120  pcs    S203
 ```
 
+<figure markdown>
+  ![Пример в Excel - Roof Sheathing (обшивка кровли) (A:H)](../../../assets/images/excel-examples/roof-sheathing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Сначала проверь материал настила и размер клипс. Ниже идут доски и крепёж.</figcaption>
+</figure>
+
 Проверка: Sub Fascia 310 LFT / 16 = 19.4, значит 20 досок. Blocking at Eves 236 LFT / 16 x 1.1 = 16.2, значит 17. Truss Bracing: площадь под фермами 5000 SQ FT / 4 / 16 = 78.1, значит 79. Ties: 236 x 12 / 24 = 118, вверх до 10 = 120.
 
 <figure markdown>

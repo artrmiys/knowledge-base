@@ -58,6 +58,11 @@ Takeoffs/Grge/sqfts/
   rf 4          Area  1420 SF
 ```
 
+<figure markdown>
+  ![Пример в Excel - Roof Types (тип кровли и её слои) (J:L)](../../assets/images/excel-examples/rooftype.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Roof SQFT](../sqfts/roof.md), [Roof Sheathing](../horizontal/roof-framing/roof-sheathing.md), [H-clips](../horizontal/roof-framing/h-clips.md)

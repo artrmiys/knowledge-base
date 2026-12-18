@@ -68,6 +68,11 @@ Valley - наклонное внутреннее ребро, где два ск�
 | `Valley plates` | `2x12` | 2 | 16 | `S201, pitch 8:12` |
 | `Rafters 16" o.c.` | `2x10` | 18 | 12 | `jack rafters at valley` |
 
+<figure markdown>
+  ![Пример в Excel - Valley (ендова) (A:H)](../../../assets/images/excel-examples/valley.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Длины досок для Valley plates и jack rafters указаны в D.</figcaption>
+</figure>
+
 ## См. также
 
 - [Hip](hip.md), [Ridge](ridge.md), [Overframes](overframes.md), [Dormer](dormer.md)

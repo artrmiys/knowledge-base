@@ -59,6 +59,11 @@ Sleepers 16" o.c.   2x4 P.T.    1340   LFT   8/A500          1620 x 12/16 x 1.1 
 Plywood             3/4" T&G      56   4x8   over sleepers   1620 / 32 x 1.1 = 55.7
 ```
 
+<figure markdown>
+  ![Excel example - Basement SQFT (A:H)](../../assets/images/excel-examples/sqfts-basement.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The same 1,620 SQ FT gives sleeper length in LFT and a sheet count for plywood.</figcaption>
+</figure>
+
 ## See also
 
 - [Floor SQFT](1st2nd.md), [Basement Walls](../vertical/walls/basement.md)

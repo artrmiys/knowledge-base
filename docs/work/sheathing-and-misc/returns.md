@@ -88,6 +88,11 @@ Soffits at Eves            12" Vinyl vented   208   SQ FT   (180 + 8) x 12/12 x 
 Fascia at Eves             1x8                208   LFT     (180 + 8) x 1.1 = 206.8
 ```
 
+<figure markdown>
+  ![Пример в Excel - Returns (возврат карниза в углу) (A:H)](../../assets/images/excel-examples/returns.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Каркас returns и отделка свеса относятся к разным разделам.</figcaption>
+</figure>
+
 ## См. также
 
 - [Eve / Eave](eve.md), [Rake](rake.md)

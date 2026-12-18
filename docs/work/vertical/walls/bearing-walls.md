@@ -91,6 +91,11 @@ BW/
     BW typical - per stud schedule   Line, 168.0 LFT   Notes: S104, S003 walls below
 ```
 
+<figure markdown>
+  ![Пример в Excel - Bearing Walls, BW (несущие стены) (J:L)](../../../assets/images/excel-examples/bearing-walls.png){ width="415" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Exterior Walls](exterior.md): обычные стены и канон имени

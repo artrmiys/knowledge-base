@@ -93,6 +93,11 @@ gables/
     draft stop          Area, 3 triangles   Notes: A1-00, A4.1
 ```
 
+<figure markdown>
+  ![Excel example - Demising Walls (J:L)](../../../assets/images/excel-examples/demising.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">K shows the wall lengths. Draft Stop needs the area of the three triangles in SF.</figcaption>
+</figure>
+
 ## See also
 
 - [Corridor Walls](corridor.md), [Bearing Walls](bearing-walls.md), [Gable](gable.md)

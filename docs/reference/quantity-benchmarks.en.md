@@ -59,6 +59,11 @@ For buildings of the same type, quantities per 1000 SF of floor stay constant: a
 | Balcony decking 900 SF for a 60 SF block | unit multiplier from another block |
 | Hangers 154 for 106 joists | by purchase boards, not by assemblies |
 
+<figure markdown>
+  ![Excel example - Quantity benchmarks](../assets/images/excel-examples/quantity-benchmarks.png){ width="439" loading="lazy" }
+  <figcaption markdown="span">A separate Excel checklist for this example. These rows are outside the DFL export.</figcaption>
+</figure>
+
 ## See also
 
 - [Formulas and factors](formulas.md), [Hardware catalog](hardware-catalog.md), [Common mistakes](../start/common-mistakes.md), [QA checklist](../start/quality-checklist.md)

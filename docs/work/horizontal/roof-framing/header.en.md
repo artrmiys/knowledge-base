@@ -61,6 +61,11 @@ In the DFL a roof header is a `Beam (n)` row in the Roof Frame list, by the same
 | `Hangers` | `LUS210-2` | 4 | pcs | `9/S501` |
 | `Hangers` | `LSSR210` | 6 | pcs | `rafters to header` |
 
+<figure markdown>
+  ![Excel example - Roof Header (A:H)](../../../assets/images/excel-examples/header.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">B lists two hanger models. Each gets its own order row.</figcaption>
+</figure>
+
 One skylight: 2 headers (top and bottom of the opening) x 2 plies = 4 boards; reinforced rafters on both sides of the opening, 2 places x 2 = 4. `LUS210-2`: 2 headers x 2 ends = 4. `LSSR210`: 6 cut rafters, one hanger per end at a header.
 
 <figure markdown>

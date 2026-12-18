@@ -82,6 +82,11 @@ Line (L) по ряду blocking на листе framing с точкой F; дл�
 | `Blocking for Drywall` | `2x4` | `=ОКРВВЕРХ(G/D;1)` | 16 | `6/8/9/S400` | 310 |
 | `Bracing for Trusses` | `2x6` | `=ОКРВВЕРХ(G/D;1)` | 16 | `assumed` | 252 |
 
+<figure markdown>
+  ![Пример в Excel - Blocking (блокинг) (A:H)](../../../../assets/images/excel-examples/blocking.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Во всех трёх строках длина доски 16 футов. Количество в C округлено вверх.</figcaption>
+</figure>
+
 96 / 16 = 6 досок; 310 / 16 = 19.4, значит 20; 252 / 16 = 15.75, значит 16.
 
 ## См. также

@@ -108,6 +108,11 @@ Takeoffs/
 
 Книги: `Bldng A.xlsm`, `Bldng B.xlsm`, `Bldng C.xlsm`; PDF: `<проект> Bldg A.pdf`, `... B.pdf`, `... C.pdf`.
 
+<figure markdown>
+  ![Пример в Excel - Несколько зданий](../assets/images/excel-examples/ourplancore-buildings.png){ width="454" loading="lazy" }
+  <figcaption markdown="span">Отдельная таблица Excel для сверки примера. В DFL эти строки не выгружаются.</figcaption>
+</figure>
+
 ## Частые ошибки
 
 - Забыли переключить зелёную точку: полдня замеров ушло в `A` вместо `B`. Перенести папками (`Ctrl+X`, `Paste Into Folder`), замеры и цвета сохраняются; проверять подсказку `Current:` на точках перед новым корпусом.

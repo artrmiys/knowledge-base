@@ -89,6 +89,11 @@ Floor walls 11' tall: D = 16.
 | `Bracing Demising` | `2x4` | `=G/8*1.1` | 16 | | 648 |
 | `Blocking for Drywall` | `2x4` | `=CEILING(G/D,1)` | 16 | `6/S400` | 310 |
 
+<figure markdown>
+  ![Excel example - Wall Bracing and Blocking for Drywall (A:H)](../../../../assets/images/excel-examples/bracingdrywall.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Excel shows bracing to one decimal place. C for Blocking for Drywall holds a board count.</figcaption>
+</figure>
+
 Check: 412 / 8 x 1.1 = 56.7 boards; 161 / 8 x 1.1 = 22.1; 648 / 8 x 1.1 = 89.1; 310 / 16 = 19.4, so 20 boards.
 
 ## See also

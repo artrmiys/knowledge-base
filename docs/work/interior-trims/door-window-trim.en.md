@@ -107,6 +107,11 @@ SUM = 222 x 18 + 444 x 3 + 222 x 2 + 240 x 2 = 6252"
 2 x 6252 / 12 = 1042 LFT, x 1.1 = 1146.2, rounded up to 10 = 1150 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Door and Window Trim (A:H)](../../assets/images/excel-examples/door-window-trim.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Each opening type has a row. The last row totals the casing.</figcaption>
+</figure>
+
 <details class="kb-figures kb-figures--rows">
   <summary>Show 8 archived cards with illustrations</summary>
   <figure class="kb-figure-row">

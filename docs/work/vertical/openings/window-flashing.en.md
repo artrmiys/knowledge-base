@@ -82,6 +82,11 @@ Sill Flashing at CMU Walls     Sill Flashing     14   LFT   =CEILING(2.9*4*1.1,2
 Window Jamb at CMU/Concrete    2x4 P.T.          per detail  LFT   G = (2*4.0+2.9)*4 = 43.6
 ```
 
+<figure markdown>
+  ![Excel example - Window Flashing & Sill (A:H)](../../../assets/images/excel-examples/window-flashing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Window Jamb quantity stays blank pending the detail. G holds the 43.6 LFT length.</figcaption>
+</figure>
+
 Check of the first row: windows `13 x 12 = 156`, doors `16.3 x 2 = 32.6`, together
 `188.6 x 1.1 = 207.5`, to 10 = 210. Doors do not go into `Sill Flashing`:
 `3.0 x 12 x 1.1 = 39.6`, to 2 = 40.

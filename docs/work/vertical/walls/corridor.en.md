@@ -87,6 +87,11 @@ walls/
     dem 2x6 9.09         Line, 648.2 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Corridor Walls (J:L)](../../../assets/images/excel-examples/corridor.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Demising Walls](demising.md), [Unit Walls](unit.md), [Shaft Walls](shaft.md)

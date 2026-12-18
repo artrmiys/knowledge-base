@@ -126,6 +126,11 @@ Rail sections              8' Rail section    =1*G                           uni
 Rail sections              6' Rail section    =2*G                           unit   sides 6'
 ```
 
+<figure markdown>
+  ![Excel example - Balcony, porch and holdown blocks in the DFL (A:H)](../assets/images/excel-examples/dfl-blocks.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">G20 holds four balconies. Each needs two posts and seven hangers.</figcaption>
+</figure>
+
 What this gives for 4 balconies:
 
 - `Posts`: 2 x 4 = 8 posts, D holds the post length 10'. `Beam (2)`: one two-ply beam per balcony, 1 x 2 x 4 = 8 boards of 8'.

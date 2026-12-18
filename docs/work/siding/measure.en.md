@@ -93,6 +93,11 @@ Vertical: G = 3180; 3180 x 1.1 = 3498, rounded up to 10 = 3500
 Shingles: G = 420; 420 x 1.1 = 462, rounded up to 10 = 470
 ```
 
+<figure markdown>
+  ![Excel example - Measuring siding (A:H)](../../assets/images/excel-examples/measure.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Both siding types use SQ FT. E gives the exposure and source sheet.</figcaption>
+</figure>
+
 ## See also
 
 - [Siding](overview.md), [Siding types](types.md), [Underlayment](underlayment.md), [EIFS / Stucco / Veneer](eifs-stucco-veneer.md)

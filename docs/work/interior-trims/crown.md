@@ -65,6 +65,11 @@ Crowns   TBD Crowns     0    LFT   Note: Crown material not specified; verify
 G = 286; 286 x 1.1 = 314.6, вверх до 10 = 320 LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Crown (потолочный карниз) (A:H)](../../assets/images/excel-examples/crown.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Сверху расчёт для 286 LFT. Ниже пример записи с TBD.</figcaption>
+</figure>
+
 <details class="kb-figures kb-figures--rows">
   <summary>Показать 3 архивные карточки с иллюстрациями</summary>
   <figure class="kb-figure-row">

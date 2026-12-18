@@ -108,6 +108,11 @@ SW Anchor Bolts 16" o.c.   5/8" Ø Titen HD 4" emb.   20  pcs   SW1             
 Washers                    3x3 Square                68  pcs   =SUM(C анкеров)       48 + 20
 ```
 
+<figure markdown>
+  ![Пример в Excel - Anchor Bolts (анкеры sill plate и крепёж ledger) (A:H)](../../assets/images/excel-examples/anchor-bolts.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Excel сложил 48 и 20 анкеров. В строке Washers получилось 68 шт.</figcaption>
+</figure>
+
 Titen HD: строки `Nuts` нет.
 
 ## См. также

@@ -65,6 +65,11 @@ Hangers нужны только когда rafters опираются на не�
 | `Trpl Rafters (3)` | `1 3/4 x 11 7/8 LVL` | 3 | 28 | `R2` |
 | `Hangers` | `LSSR210-2` | 2 | pcs | `rafters to ridge beam 7/S501` |
 
+<figure markdown>
+  ![Пример в Excel - Dbl / Trpl Rafters (усиленные стропила) (A:H)](../../../assets/images/excel-examples/dbl-trpl-rafters.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В B указано сечение. В C учтены все доски в стропилах из двух и трёх досок.</figcaption>
+</figure>
+
 `Dbl Rafters`: 2 места у skylight x 2 = 4. `Trpl Rafters (3)`: 1 место x 3 = 3. Hangers: два пакета `Dbl Rafters` висят верхним концом на ridge beam, по одному hanger на пакет.
 
 <figure markdown>

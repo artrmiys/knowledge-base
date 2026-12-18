@@ -77,6 +77,11 @@ Framing book:
 | `Rim Board` | `11-7/8" LSL Rim` | `=CEILING(G/D,1)` | 16 | `5/S400` | 412 | |
 | `Rim Board (2)` | `11-7/8" LSL Rim` | `=CEILING(G*H/D,1)` | 16 | `9/S400 demising` | 96 | 2 |
 
+<figure markdown>
+  ![Excel example - Rim Board (A:H)](../../../../assets/images/excel-examples/rim.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Frame. D holds the 16 ft board length. C shows 26 and 12 boards.</figcaption>
+</figure>
+
 412 / 16 = 25.75, so 26 boards; 96 x 2 / 16 = 12 boards.
 
 The same rim on an EWP-only job:
@@ -84,6 +89,11 @@ The same rim on an EWP-only job:
 | A | B | C | D | E | G |
 | --- | --- | --- | --- | --- | --- |
 | `Rim Board` | `11-7/8" LSL Rim` | `=CEILING(G*1.05,1)` | LFT | `5/S400` | 412 |
+
+<figure markdown>
+  ![Excel example - Rim Board (A:H)](../../../../assets/images/excel-examples/rim-2.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">EWP only. With 412 LFT and a factor of 1.05, C shows 433 LFT.</figcaption>
+</figure>
 
 412 x 1.05 = 432.6, so 433 LFT.
 

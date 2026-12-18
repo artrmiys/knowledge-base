@@ -1,8 +1,8 @@
 # Wall Panels: what we count
 
 <figure markdown>
-  ![Wood wall panel makeup: plates, studs and opening framing](../../../assets/images/walls/wall-panel-sbca.png){ width="760" style="background:#fff;padding:12px;border-radius:8px" }
-  <figcaption markdown="span">Wall panel makeup: plates, studs, opening framing, sometimes sheathing and WRB. SBCA illustration. What exactly is in the supply is decided by the job, not by the picture.</figcaption>
+  ![Wall panel with plates, studs, a header on jack studs and a partial sheet of sheathing](../../../assets/images/walls/wall-panel-package.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Measure the full wall length. This panel includes the header and opening studs. Check the panel drawings for the sheathed face and whether the package includes WRB.</figcaption>
 </figure>
 
 ## What it is
@@ -99,6 +99,11 @@ Note: Walls are panels by others; walls below podium counted as stick framing.
 Note: Optional stick frame, if walls are not panels; verify.      (under the floor header)
 Note: New walls within existing frame counted as stick framing.
 ```
+
+<figure markdown>
+  ![Excel example - Wall Panels: what we count (A:H)](../../../assets/images/excel-examples/wall-panels.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Three examples of local notes. Use the one that fits the job.</figcaption>
+</figure>
 
 ## See also
 

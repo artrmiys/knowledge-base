@@ -75,6 +75,11 @@ Takeoffs/
     sqfts/rf 4, sqfts/flat grge
 ```
 
+<figure markdown>
+  ![Excel example - Residential (J:L)](../assets/images/excel-examples/residential.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Only item names are given here. They go in J. Quantities and units follow once measured.</figcaption>
+</figure>
+
 ## See also
 
 - [COM Commercial](com.md), [Reconstruction](reconstruction.md), [EWP / Capital](ewp-capital.md)

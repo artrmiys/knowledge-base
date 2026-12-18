@@ -72,6 +72,11 @@ Hip - наклонное наружное ребро, где два ската �
 | `Hip plates` | `2x12` | 4 | 18 | `S201, pitch 6:12` |
 | `Rafters 16" o.c.` | `2x10` | 28 | 16 | `jack rafters at hips` |
 
+<figure markdown>
+  ![Пример в Excel - Hip (наружное ребро крыши) (A:H)](../../../assets/images/excel-examples/hip.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Hip plates и укороченные стропила идут отдельными строками.</figcaption>
+</figure>
+
 ## См. также
 
 - [Valley](valley.md), [Ridge](ridge.md), [Dbl / Trpl Rafters](dbl-trpl-rafters.md)

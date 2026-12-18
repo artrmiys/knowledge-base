@@ -58,6 +58,11 @@ Line (L) по стене, где деталь показывает ribbon, на 
 | `Ribbon Board` | `2x4` | `=ОКРВВЕРХ(G/D;1)` | 16 | `11/S400` | 186 |
 | `Blocking (2)` | `2x6` | `=ОКРВВЕРХ(G*2/D;1)` | 16 | `top chord bearing per 13/S400` | 120 |
 
+<figure markdown>
+  ![Пример в Excel - Ribbon Board (врезная опорная доска) (A:H)](../../../../assets/images/excel-examples/ribbon.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">У Ribbon Board в C 12 досок. Для двух рядов Blocking нужно 15.</figcaption>
+</figure>
+
 186 / 16 = 11.6, значит 12 досок; 120 x 2 / 16 = 15 досок.
 
 ## См. также

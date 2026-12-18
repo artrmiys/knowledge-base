@@ -135,6 +135,11 @@ Rake soffit: a 12" overhang closed by one 1x12 board = LFT: 96 x 1.1 = 105.6, up
 Fascia and frieze: 318 x 1.1 = 349.8, up to even = 350
 ```
 
+<figure markdown>
+  ![Excel example - Soffit & Fascia (A:H)](../../assets/images/excel-examples/soffit-fascia.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">In this example D shows SQ FT for eave soffits and LFT for rake soffits.</figcaption>
+</figure>
+
 ## See also
 
 - [Overview](overview.md), [Casing, Corner & Band](casing-corner-band.md), [Porch / Deck / Balcony](porch-deck-balcony.md)

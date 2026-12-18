@@ -60,6 +60,11 @@ There are usually no takeoffs in `framing`: the rows take the area from the SQFT
 | `Subfloor FRT 4'` | `3/4" T&G FRT` | 24 | 4x8 | `S001 note 12` | 174 |
 | `Panel Adheasive` | `29OZ` | 20 | tubes | | |
 
+<figure markdown>
+  ![Excel example - Subfloor Sheathing (A:H)](../../../assets/images/excel-examples/subfloor.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The main floor and FRT strip are separate. Adhesive is based on 60 sheets.</figcaption>
+</figure>
+
 Check: 1740 SQ FT / 32 x 1.1 = 59.8, so 60 sheets. Perimeter 174 LFT x 4' / 32 x 1.1 = 23.9, so 24 FRT sheets. Adhesive: 60 / 3 = 20 tubes, from the `Subfloor` row.
 
 <figure markdown>

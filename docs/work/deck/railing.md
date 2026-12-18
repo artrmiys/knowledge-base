@@ -94,6 +94,11 @@ Rail sections    8' Rail section    6  unit   =1*G        front 7'-4"
 Rail sections    6' Rail section   12  unit   =2*G        sides 6'
 ```
 
+<figure markdown>
+  ![Пример в Excel - Railing (перила: посты и строки блока) (A:H)](../../assets/images/excel-examples/railing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">На шесть балконов идут 6 передних секций и 12 боковых.</figcaption>
+</figure>
+
 ## См. также
 
 - [Rails & Decking](../exterior-trims/rails-decking.md) (канон по типам перил и decking)

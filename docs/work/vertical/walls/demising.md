@@ -93,6 +93,11 @@ gables/
     draft stop          Area, 3 треугольника   Notes: A1-00, A4.1
 ```
 
+<figure markdown>
+  ![Пример в Excel - Demising Walls (межквартирные стены) (J:L)](../../../assets/images/excel-examples/demising.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">В K внесены длины стен. Для Draft Stop нужна площадь трёх треугольников в SF.</figcaption>
+</figure>
+
 ## См. также
 
 - [Corridor Walls](corridor.md), [Bearing Walls](bearing-walls.md), [Gable](gable.md)

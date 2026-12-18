@@ -67,6 +67,11 @@ Piggyback - один узел, две записи одного и того же
 | `Sleepers` | `2x6` | 12 | 16 | `4/S301` |
 | `Rafters 24" o.c.` | `2x8` | 22 | 12 | `S201` |
 
+<figure markdown>
+  ![Пример в Excel - Overframes (надстроенная крыша) (A:H)](../../../assets/images/excel-examples/overframes.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Обшивка overframe относится к Roof System Misc, его каркас к Roof Frame list.</figcaption>
+</figure>
+
 Sheathing: 410 SQ FT в плане при уклоне 4:12, 410 x 1.054 / 32 x 1.1 = 14.9, значит 15 листов.
 
 <figure markdown>

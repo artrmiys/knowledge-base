@@ -99,6 +99,11 @@ Heads: 112.2 x 1.1 = 123.4, вверх до 10 = 130
 Corners: 224 x 2 x 1.1 = 492.8, вверх до чётного = 494
 ```
 
+<figure markdown>
+  ![Пример в Excel - Casing, Corner & Band (наружные наличники, угловые доски, пояса) (A:H)](../../assets/images/excel-examples/casing-corner-band.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Углы дают 494 LFT Corner Boards. Ставни идут в парах.</figcaption>
+</figure>
+
 ## См. также
 
 - [Overview](overview.md), [Exclusions и J-Channel](exclusions.md), [Furring & Window Jambs](furring-and-jambs.md), [Soffit & Fascia](soffit-fascia.md)

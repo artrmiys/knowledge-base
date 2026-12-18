@@ -181,6 +181,11 @@ Beam (2)                         2x10              6   8     3 points x 2 plies
 Hangers                          LUS210           12   pcs
 ```
 
+<figure markdown>
+  ![Excel example - Reconstruction (A:H)](../assets/images/excel-examples/reconstruction.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">New windows in the existing wall have a separate row. Beams and hangers go under Framing List.</figcaption>
+</figure>
+
 ## See also
 
 - [Wall Panels](../work/vertical/walls/wall-panels.md), [Exterior Walls](../work/vertical/walls/exterior.md)

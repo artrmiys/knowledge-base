@@ -101,6 +101,11 @@ Takeoffs/
   framing/2nd floor framing/posts/C4 9.0
 ```
 
+<figure markdown>
+  ![Пример в Excel - EWP / Capital (J:L)](../assets/images/excel-examples/ewp-capital.png){ width="377" loading="lazy" }
+  <figcaption markdown="span">В примере есть только имена позиций. В Excel они идут в J. Количество и единица появятся после замера.</figcaption>
+</figure>
+
 ## См. также
 
 - [Joist](../work/horizontal/floor-framing/joist.md), [Beam](../work/horizontal/floor-framing/beam.md), [Rim Board](../work/horizontal/floor-framing/details/rim.md), [Hangers](../reference/hangers.md)

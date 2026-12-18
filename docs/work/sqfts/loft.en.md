@@ -66,6 +66,11 @@ Joists 16" o.c.    2x10       16   18    S203   20 x 12/16 = 15, plus 1; 17' spa
 Subfloor           3/4" T&G   12   4x8          340 / 32 x 1.1 = 11.7
 ```
 
+<figure markdown>
+  ![Excel example - Loft SQFT (A:H)](../../assets/images/excel-examples/loft.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">For the loft, D shows the joist board length and subfloor sheet size.</figcaption>
+</figure>
+
 ## See also
 
 - [Floor SQFT](1st2nd.md), [Joist](../horizontal/floor-framing/joist.md), [Stair](../horizontal/floor-framing/stair.md)

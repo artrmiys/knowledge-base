@@ -77,6 +77,11 @@ walls/base floor walls/
   furr 2x4 9.24       Line, 36.8 LFT    Notes: 8/A500, P.T. at concrete
 ```
 
+<figure markdown>
+  ![Excel example - Basement Walls (J:L)](../../../assets/images/excel-examples/walls-basement.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Sill Plates](sill-plates.md), [Exterior Walls](exterior.md), [Corridor Walls](corridor.md)

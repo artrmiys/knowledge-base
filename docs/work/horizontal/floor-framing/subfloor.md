@@ -60,6 +60,11 @@ Subfloor - листовой настил по joists: `3/4" T&G OSB` или `Adv
 | `Subfloor FRT 4'` | `3/4" T&G FRT` | 24 | 4x8 | `S001 note 12` | 174 |
 | `Panel Adheasive` | `29OZ` | 20 | tubes | | |
 
+<figure markdown>
+  ![Пример в Excel - Subfloor Sheathing (настил перекрытия) (A:H)](../../../assets/images/excel-examples/subfloor.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Основной настил и полоса FRT показаны отдельно. Расход клея рассчитан от 60 листов.</figcaption>
+</figure>
+
 Проверка: 1740 SQ FT / 32 x 1.1 = 59.8, значит 60 листов. Периметр 174 LFT x 4' / 32 x 1.1 = 23.9, значит 24 листа FRT. Клей: 60 / 3 = 20 туб, по строке `Subfloor`.
 
 <figure markdown>

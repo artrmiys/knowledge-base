@@ -69,6 +69,11 @@ Line (L) вдоль линии, по которой стоят куски blocki
 | --- | --- | --- | --- | --- | --- | --- |
 | `Blocking 48" o.c.` | `2x4` | `=ОКРВВЕРХ(G*12/H*2/D;1)` | 16 | `note 7 per S001` | 240 | 48 |
 
+<figure markdown>
+  ![Пример в Excel - Blocking o.c. (блокинг с шагом) (A:H)](../../../../assets/images/excel-examples/blockingoc.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В G длина стены 240 LFT, в H шаг 48 дюймов.</figcaption>
+</figure>
+
 Линия по перегородке 240 LFT, шаг 48": 240 x 12 / 48 = 60 точек; 60 x 2' = 120 LFT доски; 120 / 16 = 7.5, значит 8 досок по 16'.
 
 ## См. также

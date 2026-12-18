@@ -58,6 +58,11 @@ Export: the DT button; the name `ribbon` or `rb` gives the `rb` flag in M; the `
 | `Ribbon Board` | `2x4` | `=CEILING(G/D,1)` | 16 | `11/S400` | 186 |
 | `Blocking (2)` | `2x6` | `=CEILING(G*2/D,1)` | 16 | `top chord bearing per 13/S400` | 120 |
 
+<figure markdown>
+  ![Excel example - Ribbon Board (A:H)](../../../../assets/images/excel-examples/ribbon.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Ribbon Board takes 12 boards. Two rows of blocking take 15.</figcaption>
+</figure>
+
 186 / 16 = 11.6, so 12 boards; 120 x 2 / 16 = 15 boards.
 
 ## See also

@@ -91,6 +91,11 @@ Draft Stop          1/2" WR Gyp      350   SQ FT   318 x 1.1 = 349.8
 ```
 
 <figure markdown>
+  ![Пример в Excel - Gable Sheathing (обшивка фронтона) (A:H)](../../../assets/images/excel-examples/sheathing-gable.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для Wall Sheathing в D стоит 4x8, для Draft Stop стоит SQ FT.</figcaption>
+</figure>
+
+<figure markdown>
   ![Схема треугольника фронтона](../../../assets/images/sheathing/gable-sheathing.svg)
   <figcaption markdown="span">Площадь фронтона считается от верха верхней доски стены; пятка фермы на eave-сторонах - отдельная полоса trussheel.</figcaption>
 </figure>

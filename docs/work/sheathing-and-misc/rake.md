@@ -88,6 +88,11 @@ Frame for Rakes 24" o.c.   2x6            9   16      G = 96 x 12/24 + 96 = 144;
 Sub Fascia                 2x6            6   16      G = 96; 96 / 16 = 6
 ```
 
+<figure markdown>
+  ![Пример в Excel - Rake (наклонная кромка фронтона) (A:H)](../../assets/images/excel-examples/rake.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Вверху площадь и длина отделки. Ниже количество досок каркаса.</figcaption>
+</figure>
+
 ## См. также
 
 - [Eve / Eave](eve.md), [Returns](returns.md), [Gable Sheathing](../vertical/sheathing/gable.md)

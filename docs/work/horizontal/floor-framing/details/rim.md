@@ -77,6 +77,11 @@ Framing-книга:
 | `Rim Board` | `11-7/8" LSL Rim` | `=ОКРВВЕРХ(G/D;1)` | 16 | `5/S400` | 412 | |
 | `Rim Board (2)` | `11-7/8" LSL Rim` | `=ОКРВВЕРХ(G*H/D;1)` | 16 | `9/S400 demising` | 96 | 2 |
 
+<figure markdown>
+  ![Пример в Excel - Rim Board (торцевая доска перекрытия) (A:H)](../../../../assets/images/excel-examples/rim.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Frame. В D указана длина доски 16 футов. В C стоят 26 и 12 досок.</figcaption>
+</figure>
+
 412 / 16 = 25.75, значит 26 досок; 96 x 2 / 16 = 12 досок.
 
 Тот же rim на EWP-only заказе:
@@ -84,6 +89,11 @@ Framing-книга:
 | A | B | C | D | E | G |
 | --- | --- | --- | --- | --- | --- |
 | `Rim Board` | `11-7/8" LSL Rim` | `=ОКРВВЕРХ(G*1.05;1)` | LFT | `5/S400` | 412 |
+
+<figure markdown>
+  ![Пример в Excel - Rim Board (торцевая доска перекрытия) (A:H)](../../../../assets/images/excel-examples/rim-2.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">EWP-only. При 412 LFT и коэффициенте 1.05 в C получается 433 LFT.</figcaption>
+</figure>
 
 412 x 1.05 = 432.6, значит 433 LFT.
 

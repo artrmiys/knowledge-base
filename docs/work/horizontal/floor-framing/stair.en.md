@@ -84,6 +84,11 @@ framing/
 | `Platform Beam (2)` | `2x12` | `=2*G` | 10 | `Str FB5` |
 | `Hangers` | `LSC` | `=8*G` | pcs | `2/S603` |
 
+<figure markdown>
+  ![Excel example - Stair (A:H)](../../../assets/images/excel-examples/stair.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">G on the note row holds two stairs. C already includes both.</figcaption>
+</figure>
+
 Each stair has two flights of 10 risers. Stringers: 4 per flight x 2 flights = 8 per stair, and the same number of LSC (one on the top end of every stringer). Treads: 20 risers minus 2 flights = 18, 3 per 12' board = 6 boards. Risers: 20 / 3 = 6.7, so 7 boards. Everything is multiplied by G = 2 stairs.
 
 ## See also

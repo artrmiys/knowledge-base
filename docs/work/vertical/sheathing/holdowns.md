@@ -107,6 +107,11 @@ Holdowns (2)            DTT2Z     12    pcs   HD1     (6 точек x 2 изде
 Holdowns (2) btm top    HDU5      20    pcs   SW-3    (10 точек x 2 уровня)
 ```
 
+<figure markdown>
+  ![Пример в Excel - Holdowns (анкеровка shear walls) (A:H)](../../../assets/images/excel-examples/holdowns.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для DTT2Z в G стоят 6 точек. Два изделия в каждом узле дают 12 штук в C.</figcaption>
+</figure>
+
 ## См. также
 
 - [Shear Wall](shear-wall.md), [Anchor Bolts](../../deck/anchor-bolts.md)

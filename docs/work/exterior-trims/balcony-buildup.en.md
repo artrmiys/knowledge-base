@@ -117,6 +117,11 @@ Soffit: 96 x 1.1 = 105.6, rounded up to 10 = 110, x 6 = 660
 Fascia: front 12 x 1.1 = 13.2, rounded up to 2 = 14, x 6 = 84
 ```
 
+<figure markdown>
+  ![Excel example - Balcony build-up (A:H)](../../assets/images/excel-examples/balcony-buildup.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Post Wrap, Soffits and Fascia are grouped under Balcony Trims. Decking has its own heading.</figcaption>
+</figure>
+
 ## See also
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Rails & Decking](rails-decking.md), [Balcony Trims](../deck/balcony-trims.md)

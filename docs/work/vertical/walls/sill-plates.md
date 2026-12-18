@@ -2,20 +2,20 @@
 
 <figure markdown>
   ![Разрез узла sill plate на фундаменте](../../../assets/images/framing/sill-plate-assembly.svg)
-  <figcaption markdown="span">Стек на бетоне снизу вверх: foundation, sill sealer, termite shield, P.T. sill plate с anchor bolt и washer, btm plate стены, stud. Каждому слою - своя строка DFL.</figcaption>
+  <figcaption markdown="span">Узел с перекрытием. На фундаменте под P.T. sill plate показаны sill sealer и termite shield. Выше лежат rim board, joists и subfloor. На настиле стоит bottom plate стены.</figcaption>
 </figure>
 
 ## Что это
 
-Sill plate - самая нижняя деревянная доска, лежит на бетоне фундамента или
-цоколя, поэтому всегда P.T. **Sill plate не равно btm plate**: btm plate
-стены стоит на перекрытии выше, sill plate - под перекрытием на бетоне.
-Обе проходят отдельными строками. Бывает одинарной, двойной и тройной,
-типично `2x6 P.T.`, но размер только по детали.
+**Sill plate** лежит на бетонном фундаменте или цоколе. Для неё берём P.T.
+**Bottom plate** связывает нижние концы стоек стены. При наличии перекрытия
+она стоит на subfloor. Если деталь показывает обе доски, запиши их
+отдельными строками. Размер и число досок sill бери по разрезу.
+Частый вариант - одна `2x6 P.T.`, встречаются также двойные и тройные sill.
 
 <figure markdown>
-  ![Подписанный узел: bottom plate, sill plate, anchor bolt, foundation wall](../../../assets/images/confluence/confluence-155.png)
-  <figcaption markdown="span">Узел без перекрытия (стена прямо на фундаменте, как у garage): bottom plate стены сверху, sill plate (красным) на бетоне, anchor bolt сквозь неё, foundation wall. С перекрытием между ними rim и joists, см. текст выше.</figcaption>
+  ![Sill plate и bottom plate в двух разрезах по одной отметке фундамента](../../../assets/images/framing/sill-plate-comparison.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Красная P.T. sill plate в обоих узлах лежит на фундаменте. Зелёная bottom plate под стойкой в первом примере лежит прямо на sill, как у гаража. Во втором их разделяют rim board, joists и subfloor.</figcaption>
 </figure>
 
 ## Где искать на чертежах
@@ -118,6 +118,11 @@ Termite shield              Copper                     350   LFT         optiona
 Anchor Bolts 48" o.c.       5/8" Ø Titen HD 4" emb.     88   pcs         318 x 12 / 48 x 1.1 = 87.5
 Washer 48" o.c.             3x3 Square                  88   pcs
 ```
+
+<figure markdown>
+  ![Пример в Excel - Sill Plates (доска на фундаменте) (A:H)](../../../assets/images/excel-examples/sill-plates.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для 318 LFT при шаге 48" в Excel получилось по 88 анкеров и шайб.</figcaption>
+</figure>
 
 ## См. также
 

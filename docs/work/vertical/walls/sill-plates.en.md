@@ -2,20 +2,20 @@
 
 <figure markdown>
   ![Sill plate assembly on the foundation in section](../../../assets/images/framing/sill-plate-assembly.svg)
-  <figcaption markdown="span">The stack on concrete from bottom to top: foundation, sill sealer, termite shield, P.T. sill plate with anchor bolt and washer, wall btm plate, stud. Each layer gets its own DFL row.</figcaption>
+  <figcaption markdown="span">Section with floor framing. Sill sealer and a termite shield sit under the P.T. sill plate. The rim board and joists support the subfloor, which carries the wall bottom plate.</figcaption>
 </figure>
 
 ## What it is
 
-The sill plate is the lowest wood member. It sits on the foundation or stem wall
-concrete, so it is always P.T. **A sill plate is not a btm plate**: the wall btm plate
-sits on the floor framing above, the sill plate sits under the floor framing on concrete.
-Each goes on its own row. It can be single, double or triple,
-typically `2x6 P.T.`, but take the size only from the detail.
+The **sill plate** bears on the concrete foundation or stem wall. Use P.T.
+The **bottom plate** ties the wall studs together at their base. When there is
+floor framing, it sits on the subfloor. If the detail shows both plates, enter
+them on separate rows. Read the sill size and ply count from the section.
+A single `2x6 P.T.` is common. Double and triple sills also occur.
 
 <figure markdown>
-  ![Labeled detail: bottom plate, sill plate, anchor bolt, foundation wall](../../../assets/images/confluence/confluence-155.png)
-  <figcaption markdown="span">A connection without a floor (the wall straight on the foundation, as at a garage): wall bottom plate on top, sill plate (red) on concrete, anchor bolt through it, foundation wall. With a floor, the rim and joists sit between them, see the text above.</figcaption>
+  ![Sill plate and bottom plate compared at the same foundation elevation](../../../assets/images/framing/sill-plate-comparison.svg){ .kb-detail-pair }
+  <figcaption markdown="span">The red P.T. sill stays on the foundation in both sections. The green bottom plate sits directly on the sill in the first example, as at a garage. In the second, the rim board, joists and subfloor separate the two plates.</figcaption>
 </figure>
 
 ## Where to find it on the plans
@@ -118,6 +118,11 @@ Termite shield              Copper                     350   LFT         optiona
 Anchor Bolts 48" o.c.       5/8" Ø Titen HD 4" emb.     88   pcs         318 x 12 / 48 x 1.1 = 87.5
 Washer 48" o.c.             3x3 Square                  88   pcs
 ```
+
+<figure markdown>
+  ![Excel example - Sill Plates (A:H)](../../../assets/images/excel-examples/sill-plates.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">At 48" spacing the 318 LFT run gives 88 anchors and 88 washers.</figcaption>
+</figure>
 
 ## See also
 

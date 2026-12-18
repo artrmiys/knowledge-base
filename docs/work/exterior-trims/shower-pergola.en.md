@@ -65,6 +65,11 @@ Slats   1x6 + 1x4 IPE alternating     180 SQ FT  gap 1/4"        A502
 Cap     5/4 IPE Cap                   24  LFT                    A502
 ```
 
+<figure markdown>
+  ![Excel example - Outdoor Shower & Pergola (A:H)](../../assets/images/excel-examples/shower-pergola.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Posts belong to the pergola frame. Slat area and cap length are shown under trims.</figcaption>
+</figure>
+
 ## See also
 
 - [Porch / Deck / Balcony](porch-deck-balcony.md), [Rails & Decking](rails-decking.md), [Soffit & Fascia](soffit-fascia.md)

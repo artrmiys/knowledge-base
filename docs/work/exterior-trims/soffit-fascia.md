@@ -135,6 +135,11 @@ Rake soffit: свес 12" закрыт одной доской 1x12 = LFT: 96 x 
 Fascia и frieze: 318 x 1.1 = 349.8, чётное вверх = 350
 ```
 
+<figure markdown>
+  ![Пример в Excel - Soffit & Fascia (подшивка свесов, торцевые доски, columns) (A:H)](../../assets/images/excel-examples/soffit-fascia.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В D у Soffits at Eves стоит SQ FT, у Soffits at Rakes в этом примере LFT.</figcaption>
+</figure>
+
 ## См. также
 
 - [Overview](overview.md), [Casing, Corner & Band](casing-corner-band.md), [Porch / Deck / Balcony](porch-deck-balcony.md)

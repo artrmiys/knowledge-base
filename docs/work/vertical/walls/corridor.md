@@ -87,6 +87,11 @@ walls/
     dem 2x6 9.09         Line, 648.2 LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Corridor Walls (коридорные стены) (J:L)](../../../assets/images/excel-examples/corridor.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Demising Walls](demising.md), [Unit Walls](unit.md), [Shaft Walls](shaft.md)

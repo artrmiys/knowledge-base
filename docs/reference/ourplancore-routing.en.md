@@ -181,6 +181,11 @@ A takeoff landed in the wrong place: check the sheet dot and the green dot first
 ??? note "Turn routing off for one job"
     `Settings > Sheet Takeoff Routing`: untick `Enable sheet routing`, click `Save as this job`. The global rules do not change; `Clear job override` brings them back.
 
+<figure markdown>
+  ![Excel example - Takeoff Routing in Settings](../assets/images/excel-examples/ourplancore-routing.png){ width="485" loading="lazy" }
+  <figcaption markdown="span">A separate Excel checklist for this example. These rows are outside the DFL export.</figcaption>
+</figure>
+
 ## See also
 
 - [Takeoff names](takeoff-naming.md) - the naming canon for takeoffs and sheet dots

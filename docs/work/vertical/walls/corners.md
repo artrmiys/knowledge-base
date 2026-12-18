@@ -60,6 +60,11 @@ walls/2nd floor walls/
   corners      Count, 14 ea
 ```
 
+<figure markdown>
+  ![Пример в Excel - Corners (углы стен) (J:L)](../../../assets/images/excel-examples/corners.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Exterior Walls](exterior.md), [Sill Plates](sill-plates.md)

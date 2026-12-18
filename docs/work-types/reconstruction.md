@@ -183,6 +183,11 @@ Beam (2)                         2x10              6   8     3 точки x 2 pl
 Hangers                          LUS210           12   pcs
 ```
 
+<figure markdown>
+  ![Пример в Excel - Reconstruction (реконструкция) (A:H)](../assets/images/excel-examples/reconstruction.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Окна в существующей стене выделены отдельной строкой. Балки и подвесы относятся к Framing List.</figcaption>
+</figure>
+
 ## См. также
 
 - [Wall Panels](../work/vertical/walls/wall-panels.md), [Exterior Walls](../work/vertical/walls/exterior.md)

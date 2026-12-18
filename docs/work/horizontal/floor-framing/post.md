@@ -90,6 +90,11 @@ framing/
 | `Post Bases` | `ABU66 Zmax` | 4 | pcs | `5/S501` |
 | `Post Caps` | `CCQ66` | 4 | pcs | `6/S501` |
 
+<figure markdown>
+  ![Пример в Excel - Post (стойка, колонна) (A:H)](../../../assets/images/excel-examples/post.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">У четырёх стоек по одной базе и одному оголовку.</figcaption>
+</figure>
+
 ## См. также
 
 - [Beam](beam.md), [Ridge](../roof-framing/ridge.md), [Roof Header](../roof-framing/header.md)

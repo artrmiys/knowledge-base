@@ -73,6 +73,11 @@ framing/
 | `Ridge (2)` | `1 3/4 x 11 7/8 LVL` | 2 | 20 | `RB1` |
 | `Posts` | `4x4` | 2 | 10 | `6/S501` |
 
+<figure markdown>
+  ![Excel example - Ridge (A:H)](../../../assets/images/excel-examples/ridge.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Ridge and Ridge (2) differ in both member size and board length.</figcaption>
+</figure>
+
 `Ridge (2)`: 1 point x 2 plies = 2 LVL boards of 20'.
 
 ## See also

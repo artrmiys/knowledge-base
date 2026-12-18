@@ -59,6 +59,11 @@
 | Балконный decking 900 SF при блоке на 60 | множитель units из чужого блока |
 | Hangers 154 при 106 joists | по закупочным доскам, а не по сборкам |
 
+<figure markdown>
+  ![Пример в Excel - Ориентиры количеств](../assets/images/excel-examples/quantity-benchmarks.png){ width="439" loading="lazy" }
+  <figcaption markdown="span">Отдельная таблица Excel для сверки примера. В DFL эти строки не выгружаются.</figcaption>
+</figure>
+
 ## См. также
 
 - [Формулы и факторы](formulas.md), [Hardware catalog](hardware-catalog.md), [Частые ошибки](../start/common-mistakes.md), [QA checklist](../start/quality-checklist.md)

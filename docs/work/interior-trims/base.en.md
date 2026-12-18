@@ -75,6 +75,11 @@ Baseboard   TBD Base      0    LFT   Note: Base not specified in room schedule
 G = 412; 412 x 1.1 = 453.2, rounded up to 10 = 460 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Base (A:H)](../../assets/images/excel-examples/base.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The first row uses 412 LFT. The second case shows an unspecified material.</figcaption>
+</figure>
+
 <details class="kb-figures kb-figures--rows">
   <summary>Show 5 archived cards with illustrations</summary>
   <figure class="kb-figure-row">

@@ -86,6 +86,11 @@ framing/
 | `Joists 16" o.c.` | `11 7/8 TJI 230` | 36 | 20 | |
 | `Hangers` | `ITS2.37/11.88` | 42 | pcs | `9/S501` |
 
+<figure markdown>
+  ![Пример в Excel - Joist (балки перекрытия) (A:H)](../../../assets/images/excel-examples/joist.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Joists одного сечения разделены по длине доски. Hangers идут в штуках.</figcaption>
+</figure>
+
 Hangers в примере: 36 joists по 20' висят одним концом на flush-балке, другой конец лежит на стене - 36 штук; 3 коротких joists по 12' висят обоими концами - 6 штук. Итого 42.
 
 ## Профили I-joist (справка по производителям)

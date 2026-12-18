@@ -105,6 +105,11 @@ Tape: 6250 x 0.4 = 2500, + 640 LFT периметра проёмов = 3140, x 1
 Corner Boards: 2 угла x 28' = 56, две доски на угол: 56 x 2 x 1.1 = 123.2, чётное вверх = 124
 ```
 
+<figure markdown>
+  ![Пример в Excel - EIFS / Stucco / Veneer (облицовка by others) (A:H)](../../assets/images/excel-examples/eifs-stucco-veneer.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Облицовка by others. Обшивка, лента и угловые доски остались в расчёте.</figcaption>
+</figure>
+
 ## См. также
 
 - [Siding](overview.md), [Underlayment](underlayment.md), [Измерение](measure.md)

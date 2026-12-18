@@ -62,6 +62,11 @@ In the formula `G` is the length of the connection line in LFT (steel beam, ledg
 | `Washers 24" o.c. (2)` | `3/8" Washers` | `=CEILING(G*12/H*2,2)` | pcs | | | 2 |
 | `Nuts 24" o.c. (2)` | `Nuts for 3/8" Ø` | `=CEILING(G*12/H*2,2)` | pcs | | | |
 
+<figure markdown>
+  ![Excel example - Bolts (A:H)](../../../../assets/images/excel-examples/bolts.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Two bolts per location give 86 bolts, 86 washers and 86 nuts.</figcaption>
+</figure>
+
 A nailer on an 86 LFT steel beam, 2 bolts per point at 24" o.c.: 86 x 12 / 24 = 43 points, x 2 = 86 bolts; the same number of washers and nuts. In the book G and the spacing sit only in the bolt row, and the `Washers` and `Nuts` formulas take them from there; H of the `Washers` row holds 2 (bolts per point), and that number prints in the `(2)` of the labels.
 
 ## See also

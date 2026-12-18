@@ -61,6 +61,11 @@ Decking         5/4x6 P.T.      270   SQ FT   240 x 1.1 = 264, вверх до 1
 Posts at Rails  4x4 P.T.          9   4       44 / 6 = 7.3, вверх 8, плюс 1
 ```
 
+<figure markdown>
+  ![Пример в Excel - Deck SQFT (площадь открытой деки) (A:H)](../../assets/images/excel-examples/deck.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Под заголовком Decking and Railing показаны настил и стойки ограждения.</figcaption>
+</figure>
+
 ## См. также
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Railing](../deck/railing.md), [Anchor Bolts](../deck/anchor-bolts.md)

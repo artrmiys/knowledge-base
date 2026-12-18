@@ -105,11 +105,21 @@ framing/1st floor framing/details/canopy ledger   Line, 24 LFT
 | `Beam (3)` | `2x10 P.T.` | 9 | 12 | `FB30 per S601` |
 | `Joists 24" o.c.` | `2x6 P.T.` | 7 | 8 | `11/A506` |
 
+<figure markdown>
+  ![Пример в Excel - Canopy (навес, козырёк) (A:H)](../../../assets/images/excel-examples/canopy.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Каркас canopy. В D стоит длина доски.</figcaption>
+</figure>
+
 Группа `Canopy Trims` после блока:
 
 | A | B | C | D | E |
 | --- | --- | --- | --- | --- |
 | `Soffit Gypsum (2)` | `5/8" Glassmat Gyp` | 212 | SQ FT | `11/A506` |
+
+<figure markdown>
+  ![Пример в Excel - Canopy (навес, козырёк) (A:H)](../../../assets/images/excel-examples/canopy-2.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Canopy Trims. В C общая площадь двух слоёв.</figcaption>
+</figure>
 
 `Beam (3)`: 3 точки x 3 plies = 9 досок. `Soffit Gypsum (2)`: 96 SQ FT x 2 слоя x 1.1 = 211.2, вверх до чётного = 212, один canopy.
 

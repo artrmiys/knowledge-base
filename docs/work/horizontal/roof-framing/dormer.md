@@ -86,6 +86,11 @@ eves rakes/rakes/rake 12 dormer               Line
 | `Dbl Rafters` | `2x12` | 8 | 18 | `S201` |
 | `Valley plates` | `2x12` | 4 | 12 | `dormer` |
 
+<figure markdown>
+  ![Пример в Excel - Dormer (слуховое окно, надстройка на скате) (A:H)](../../../assets/images/excel-examples/dormer.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В C показан итог на оба dormers.</figcaption>
+</figure>
+
 `Beam (2)` (roof header): 2 точки x 2 = 4. `Dbl Rafters`: 4 места (по два на dormer) x 2 = 8. `Valley plates`: 4 точки, по одной доске.
 
 ## См. также

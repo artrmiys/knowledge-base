@@ -65,6 +65,11 @@ Crowns   TBD Crowns     0    LFT   Note: Crown material not specified; verify
 G = 286; 286 x 1.1 = 314.6, rounded up to 10 = 320 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Crown (A:H)](../../assets/images/excel-examples/crown.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The first row uses 286 LFT. The second case shows the TBD wording.</figcaption>
+</figure>
+
 <details class="kb-figures kb-figures--rows">
   <summary>Show 3 archived cards with illustrations</summary>
   <figure class="kb-figure-row">

@@ -71,6 +71,11 @@ Blocking                     2x12               2   16      over wall   24 LFT; 
 Soffits at Floor Overhangs   Vinyl             60   SQ FT               48 x 1.1 = 52.8, round up to 10
 ```
 
+<figure markdown>
+  ![Excel example - Cantilevered SQFT (A:H)](../../assets/images/excel-examples/cantilevered.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The rim and blocking go under framing. The soffit is measured by area.</figcaption>
+</figure>
+
 ## See also
 
 - [Rim Board](../horizontal/floor-framing/details/rim.md), [Blocking](../horizontal/floor-framing/details/blocking.md), [Joist](../horizontal/floor-framing/joist.md)

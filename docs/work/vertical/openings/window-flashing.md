@@ -82,6 +82,11 @@ Sill Flashing at CMU Walls     Sill Flashing     14   LFT   =ОКРВВЕРХ(2.
 Window Jamb at CMU/Concrete    2x4 P.T.          по детали  LFT   G = (2*4.0+2.9)*4 = 43.6
 ```
 
+<figure markdown>
+  ![Пример в Excel - Window Flashing & Sill (гидроизоляция проёмов) (A:H)](../../../assets/images/excel-examples/window-flashing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Количество Window Jamb остаётся пустым до проверки детали. В G длина 43.6 LFT.</figcaption>
+</figure>
+
 Проверка первой строки: окна `13 x 12 = 156`, двери `16.3 x 2 = 32.6`, вместе
 `188.6 x 1.1 = 207.5`, до 10 = 210. Двери в `Sill Flashing` не входят:
 `3.0 x 12 x 1.1 = 39.6`, до 2 = 40.

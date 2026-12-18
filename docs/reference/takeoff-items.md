@@ -110,6 +110,11 @@ Bracing for Trusses         2x6                    =CEILING(G147/D147,1)    16  
 Hangers                     LUS210                 =2*86                    pcs    7/S401
 ```
 
+<figure markdown>
+  ![Пример в Excel - Подписи строк DFL (Labels) и формат (A:H)](../assets/images/excel-examples/takeoff-items.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В C стоят 43 доски на 86 коротких joists. Для них нужно 172 подвеса.</figcaption>
+</figure>
+
 Как читать пример:
 
 - `Beam (3) Flush`: две балки по три слоя, C = 2 x 3 = 6 досок по 14'. `(3)` в подписи - число слоёв в одном месте, C считает все доски.

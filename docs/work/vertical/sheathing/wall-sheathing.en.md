@@ -121,6 +121,11 @@ Box Sheathing       7/16" Zip         21   4x8
 Tape                Zip Tape         270   LFT
 ```
 
+<figure markdown>
+  ![Excel example - Wall Sheathing (A:H)](../../../assets/images/excel-examples/wall-sheathing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Wall and box each have a tape row based on their own area in G.</figcaption>
+</figure>
+
 Check: sheets `6220 / 32 x 1.1 = 213.8`, the book gets 214. Wall Tape
 `(6220 x 0.4 + 310) x 1.1 = 3077.8`, to 10 = 3080. Box `600 / 32 x 1.1 = 20.6`,
 the book gets 21; its Tape `600 x 0.4 x 1.1 = 264`, to 10 = 270. There are no `Vapor Barrier`

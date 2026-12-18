@@ -68,6 +68,11 @@ Ceiling Joists 16" o.c.   2x6 P.T.        10   8       assumed   12 x 12/16 = 9,
 Soffit Gypsum (2)         5/8" Ext Gyp   212   SQ FT             96 x 2 x 1.1 = 211.2, round up to 2
 ```
 
+<figure markdown>
+  ![Excel example - Porch SQFT (A:H)](../../assets/images/excel-examples/porch.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The yellow note under the porch heading explains the framing assumption.</figcaption>
+</figure>
+
 ## See also
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Porch / Deck / Balcony trims](../exterior-trims/porch-deck-balcony.md)

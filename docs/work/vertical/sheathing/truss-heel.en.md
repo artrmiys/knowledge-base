@@ -94,6 +94,11 @@ Truss Heel Sheathing   7/16" Zip     11   4x8    295 / 32 x 1.1 = 10.1
 Tape                   Zip Tape     130   LFT    295 x 0.4 x 1.1 = 129.8
 ```
 
+<figure markdown>
+  ![Excel example - Truss Heel (A:H)](../../../assets/images/excel-examples/truss-heel.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Both rows use 295 SQ FT in G. C gives 11 sheets and 130 LFT of tape.</figcaption>
+</figure>
+
 ## See also
 
 - [Gable Sheathing](gable.md), [Box Sheathing](box-sheathing.md), [Eve / Eave](../../sheathing-and-misc/eve.md)

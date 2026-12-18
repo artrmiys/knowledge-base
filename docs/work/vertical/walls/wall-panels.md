@@ -1,8 +1,8 @@
 # Wall Panels (панельные стены: что считаем)
 
 <figure markdown>
-  ![Состав деревянной wall panel: plates, studs и framing проёма](../../../assets/images/walls/wall-panel-sbca.png){ width="760" style="background:#fff;padding:12px;border-radius:8px" }
-  <figcaption markdown="span">Состав wall panel: plates, studs, каркас проёма, иногда sheathing и WRB. Иллюстрация SBCA. Что именно входит в поставку, решает проект, а не картинка.</figcaption>
+  ![Стеновая панель с проёмом. Обвязки, стойки, header на jack studs и часть обшивки](../../../assets/images/walls/wall-panel-package.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Замерь всю стену по длине. В этом примере header и стойки проёма уже в панели. По panel drawings проверь, с какой стороны установлена sheathing и входит ли WRB в поставку.</figcaption>
 </figure>
 
 ## Что это
@@ -99,6 +99,11 @@ Note: Walls are panels by others; walls below podium counted as stick framing.
 Note: Optional stick frame, if walls are not panels; verify.      (под заголовком этажа)
 Note: New walls within existing frame counted as stick framing.
 ```
+
+<figure markdown>
+  ![Пример в Excel - Wall Panels (панельные стены: что считаем) (A:H)](../../../assets/images/excel-examples/wall-panels.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Три примера локальных Note. Выбери формулировку, которая подходит к проекту.</figcaption>
+</figure>
 
 ## См. также
 

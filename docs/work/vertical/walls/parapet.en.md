@@ -88,6 +88,11 @@ parapets/
     prpt 6.4 5.3 0.5 perp    Line, 60.2 LFT
 ```
 
+<figure markdown>
+  ![Excel example - Parapet Walls (J:L)](../../../assets/images/excel-examples/parapet.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Exterior Walls](exterior.md), [Truss Heel](../sheathing/truss-heel.md), [Box Sheathing](../sheathing/box-sheathing.md)

@@ -58,6 +58,11 @@ Takeoffs/Grge/sqfts/
   rf 4          Area  1420 SF
 ```
 
+<figure markdown>
+  ![Excel example - Roof Types (J:L)](../../assets/images/excel-examples/rooftype.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Roof SQFT](../sqfts/roof.md), [Roof Sheathing](../horizontal/roof-framing/roof-sheathing.md), [H-clips](../horizontal/roof-framing/h-clips.md)

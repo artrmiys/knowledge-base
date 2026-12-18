@@ -99,6 +99,11 @@ Grge/openings/
   9.0x6.8 gd         Count, 2 ea
 ```
 
+<figure markdown>
+  ![Пример в Excel - Windows and Doors (проёмы) (J:L)](../../../assets/images/excel-examples/windows-doors.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
 ## См. также
 
 - [Headers](headers.md), [Window Flashing](window-flashing.md)

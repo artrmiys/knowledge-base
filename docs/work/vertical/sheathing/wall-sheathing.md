@@ -121,6 +121,11 @@ Box Sheathing       7/16" Zip         21   4x8
 Tape                Zip Tape         270   LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Wall Sheathing (обшивка стен) (A:H)](../../../assets/images/excel-examples/wall-sheathing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для стены и для box своя строка Tape, у каждой своя площадь в G.</figcaption>
+</figure>
+
 Проверка: листы `6220 / 32 x 1.1 = 213.8`, в книге 214. Tape стен
 `(6220 x 0.4 + 310) x 1.1 = 3077.8`, до 10 = 3080. Box `600 / 32 x 1.1 = 20.6`,
 в книге 21; его Tape `600 x 0.4 x 1.1 = 264`, до 10 = 270. Строк `Vapor Barrier`

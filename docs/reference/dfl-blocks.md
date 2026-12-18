@@ -126,6 +126,11 @@ Rail sections              8' Rail section    =1*G                           uni
 Rail sections              6' Rail section    =2*G                           unit   sides 6'
 ```
 
+<figure markdown>
+  ![Пример в Excel - Блоки балконов, porch и holdowns в DFL (A:H)](../assets/images/excel-examples/dfl-blocks.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Число балконов в G20 равно 4. Для каждого нужны две стойки и семь подвесов.</figcaption>
+</figure>
+
 Что получается при 4 балконах:
 
 - `Posts`: 2 x 4 = 8 постов, в D длина поста 10'. `Beam (2)`: одна балка в два слоя на балкон, 1 x 2 x 4 = 8 досок по 8'.

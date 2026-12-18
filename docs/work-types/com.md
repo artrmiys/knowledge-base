@@ -4,8 +4,8 @@
 этажей, коридоры, demising-стены, шахты, часто wall panels и FRT.
 
 <figure markdown>
-  ![Деталь: перекрытие у наружной стены с rim board и ladder truss](../assets/images/confluence/confluence-054.png)
-  <figcaption markdown="span">Типичный узел COM: ladder truss у наружной стены, rim board по периметру, 2x4 brace at 4' o.c. На panel-job стена в панели, а rim, blocking и brace - loose, их считаем.</figcaption>
+  ![Перекрытие у наружной стены. Ladder truss, rim board, раскос и вертикальная 2x4](../assets/images/framing/exterior-ladder-truss.svg){ .kb-detail-pair }
+  <figcaption markdown="span">На panel-job проверь loose scope по периметру. В этом узле на каждый раскос 2x4 с шагом 4' o.c. показана ещё одна вертикальная 2x4. Rim board и blocking проверь отдельно.</figcaption>
 </figure>
 
 ## Что это
@@ -55,13 +55,13 @@ loose - [Headers](../work/vertical/openings/headers.md).
 Каркас стены - не только field studs с шагом. Считаем три группы:
 
 <figure markdown>
-  ![Stud spacing, extra studs and double studs](../assets/images/framing/stud-spacing-extra.svg)
-  <figcaption markdown="span">Field studs 16" o.c., extra (corner, king/jack/cripple), dbl на bearing и demising.</figcaption>
+  ![Рядовые стойки, усиление угла и проёма, сдвоенные стойки на несущем участке](../assets/images/framing/stud-spacing-extra.svg){ .kb-detail-pair }
+  <figcaption markdown="span">Шаг измеряй между осями рядовых стоек. У проёма зелёным отмечены king, jack и короткие cripples. Вторую стойку на участке BW добавляй по stud schedule этажа.</figcaption>
 </figure>
 
 | Группа | Где | Как считать |
 | --- | --- | --- |
-| Field studs | По полю стены | По фактору шага (база16 = 1.1, база24 = 0.625) - [Формулы](../reference/formulas.md#stud-spacing-factors) |
+| Field studs | По полю стены | По фактору шага (база 16 = 1.1, база 24 = 0.625) - [Формулы](../reference/formulas.md#stud-spacing-factors) |
 | Extra studs | Углы, T-пересечения, king/jack/cripple у проёмов | Фактор 1.1 частично закрывает; на stick углы точками `corners`, шаблон добавляет их стойки в `Studs Ext` ([Corners](../work/vertical/walls/corners.md)) |
 | Dbl / extra на bearing walls | Нижние этажи, demising по structural | Отдельная строка Extra (Extra16 = 0.75, Extra24 = 0.5); plies и шаг из stud schedule каждого этажа |
 
@@ -85,8 +85,8 @@ Bearing walls в дереве лежат в своей ветке `BW/<этаж>
   Blocking flat и diagonal 48" o.c. - формулы в [Формулы](../reference/formulas.md#blocking-formulas).
 
 <figure markdown>
-  ![Деталь staggered stud wall](../assets/images/confluence/confluence-062.png)
-  <figcaption markdown="span">Staggered stud wall: два ряда 2x4 вразбежку на plates 2x6, утеплитель змейкой. Так устроены corridor и часть demising стен в COM.</figcaption>
+  ![Staggered studs в плане. Два ряда 2x4 на общей обвязке 2x6](../assets/images/walls/staggered-studs-plan.svg){ .kb-detail-pair }
+  <figcaption markdown="span">У каждой стороны свой шаг 16" o.c. Между стойками проходит утеплитель. В плане обведи стену один раз, в Studs Corridor учти оба ряда.</figcaption>
 </figure>
 
 ## Corridor и перекрытия
@@ -116,8 +116,8 @@ FRT с `verify`. FRT и FRTW - одно требование (fire-retardant-tre
 Таблица - [Советы: FRT](../reference/boss-feedback-rules.md#frt).
 
 <figure markdown>
-  ![Деталь draft stop над стеной в перекрытии из ферм](../assets/images/confluence/confluence-057.png)
-  <figcaption markdown="span">На детали 1/2" OSB draft stop над стеной в межэтажном перекрытии из ферм (floor/ceiling assembly UL L546). Чердачный draft stop над demising стеной - отдельная строка в Gable Walls, площадь по профилю чердака с разреза. Самый частый пропуск в COM.</figcaption>
+  ![Draft stop в перекрытии и замер профиля чердака](../assets/images/framing/draft-stop-section.svg){ .kb-detail-pair }
+  <figcaption markdown="span">В примере UL L546 над стеной в перекрытии стоит 1/2" OSB. Для чердака найди линии над demising walls на Draftstops Plan и замерь профиль по разрезу. Площадь запиши отдельно в [Gable Walls](../work/vertical/sheathing/gable.md).</figcaption>
 </figure>
 
 ## На что смотреть в спеках
@@ -158,6 +158,11 @@ Takeoffs/
     shear walls/2nd/shear/SW1-1
     gables/gable trusses/draft stop
 ```
+
+<figure markdown>
+  ![Пример в Excel - COM Commercial (J:L)](../assets/images/excel-examples/com.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">В примере есть только имена позиций. В Excel они идут в J. Количество и единица появятся после замера.</figcaption>
+</figure>
 
 ## См. также
 

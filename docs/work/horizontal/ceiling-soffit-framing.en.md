@@ -78,6 +78,11 @@ Ceiling Mech is typical for single-story jobs with a mech room. On a multifamily
 | `Frame 24" o.c. Ceiling Mech` | `2x6` | `=CEILING(G*12/H/D,10)` | 12 | `A454` | 3896 | 24 |
 | `Screws 16" o.c. (2)` | `Screws 0.22 x 4"` | `=CEILING(G*12*1.1/H*2,10)` | pcs | `10/19/S500` | 1395 | 16 |
 
+<figure markdown>
+  ![Excel example - Ceiling / Soffit Framing (A:H)](../../assets/images/excel-examples/ceiling-soffit-framing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The three rows show plate length, framing boards and screw count.</figcaption>
+</figure>
+
 Check: plate 1395 LFT x 1 x 1.1 = 1534.5, so 1540 LFT. Frame: area 3896 SQ FT x 12 / 24 = 1948 LFT, / 12 = 162.3, so 170 boards of 12'. Screws: 1395 x 12 / 16 = 1046.25 points, x 2 x 1.1 = 2301.75, so 2310 pcs.
 
 ## See also

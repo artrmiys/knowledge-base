@@ -105,6 +105,11 @@ Tape: 6250 x 0.4 = 2500, + 640 LFT of opening perimeter = 3140, x 1.1 = 3454, ro
 Corner Boards: 2 corners x 28' = 56, two boards per corner: 56 x 2 x 1.1 = 123.2, up to even = 124
 ```
 
+<figure markdown>
+  ![Excel example - EIFS / Stucco / Veneer (A:H)](../../assets/images/excel-examples/eifs-stucco-veneer.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The finish is by others. The sheathing, tape and corner boards remain in scope.</figcaption>
+</figure>
+
 ## See also
 
 - [Siding](overview.md), [Underlayment](underlayment.md), [Measuring](measure.md)

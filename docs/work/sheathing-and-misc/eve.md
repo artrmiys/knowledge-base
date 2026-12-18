@@ -108,6 +108,11 @@ Frame for Soffits 24" o.c.   2x4                  40   16      G = 318 x 24/24 +
 ```
 
 <figure markdown>
+  ![Пример в Excel - Eve / Eave (карниз) (A:H)](../../assets/images/excel-examples/eve.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Отделка свеса и его каркас показаны под разными заголовками.</figcaption>
+</figure>
+
+<figure markdown>
   ![Части карниза в takeoff](../../assets/images/roof/eave-parts-takeoff.svg)
   <figcaption markdown="span">Одна линия eave даёт несколько строк: soffit по площади, fascia и sub fascia по длине, каркас свеса по детали.</figcaption>
 </figure>

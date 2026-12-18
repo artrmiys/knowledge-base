@@ -71,6 +71,11 @@ Casing for Int. Doors   1x3-1/2   980  LFT    =CEILING(2*SUM(G)/12*1.1,10)
 Waste: 888 x 1.1 = 976.8, вверх до 10 = 980 LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Casing (наличники дверей и окон изнутри) (A:H)](../../assets/images/excel-examples/casing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В этом примере на 24 двери требуется 980 LFT наличника.</figcaption>
+</figure>
+
 ## См. также
 
 - [Door and Window Trim](door-window-trim.md), [Base](base.md), [Room Schedule](room-schedule.md), [Interior Trims](overview.md)

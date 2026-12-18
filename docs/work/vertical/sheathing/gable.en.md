@@ -91,6 +91,11 @@ Draft Stop          1/2" WR Gyp      350   SQ FT   318 x 1.1 = 349.8
 ```
 
 <figure markdown>
+  ![Excel example - Gable Sheathing (A:H)](../../../assets/images/excel-examples/sheathing-gable.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">D shows 4x8 for Wall Sheathing and SQ FT for Draft Stop.</figcaption>
+</figure>
+
+<figure markdown>
   ![Gable triangle diagram](../../../assets/images/sheathing/gable-sheathing.svg)
   <figcaption markdown="span">Gable area is counted from the top of the wall's top plate; the truss heel on the eave sides is a separate trussheel strip.</figcaption>
 </figure>

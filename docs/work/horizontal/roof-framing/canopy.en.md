@@ -105,11 +105,21 @@ Canopy block:
 | `Beam (3)` | `2x10 P.T.` | 9 | 12 | `FB30 per S601` |
 | `Joists 24" o.c.` | `2x6 P.T.` | 7 | 8 | `11/A506` |
 
+<figure markdown>
+  ![Excel example - Canopy (A:H)](../../../assets/images/excel-examples/canopy.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Canopy framing. Column D shows board lengths.</figcaption>
+</figure>
+
 `Canopy Trims` group after the block:
 
 | A | B | C | D | E |
 | --- | --- | --- | --- | --- |
 | `Soffit Gypsum (2)` | `5/8" Glassmat Gyp` | 212 | SQ FT | `11/A506` |
+
+<figure markdown>
+  ![Excel example - Canopy (A:H)](../../../assets/images/excel-examples/canopy-2.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Canopy Trims. Column C includes both layers.</figcaption>
+</figure>
 
 `Beam (3)`: 3 points x 3 plies = 9 boards. `Soffit Gypsum (2)`: 96 SQ FT x 2 layers x 1.1 = 211.2, up to an even number = 212, one canopy.
 

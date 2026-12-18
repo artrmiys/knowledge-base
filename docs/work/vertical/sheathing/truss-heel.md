@@ -94,6 +94,11 @@ Truss Heel Sheathing   7/16" Zip     11   4x8    295 / 32 x 1.1 = 10.1
 Tape                   Zip Tape     130   LFT    295 x 0.4 x 1.1 = 129.8
 ```
 
+<figure markdown>
+  ![Пример в Excel - Truss Heel (полоса обшивки у пятки фермы) (A:H)](../../../assets/images/excel-examples/truss-heel.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В G обеих строк одна площадь 295 SQ FT. В C получается 11 листов и 130 LFT ленты.</figcaption>
+</figure>
+
 ## См. также
 
 - [Gable Sheathing](gable.md), [Box Sheathing](box-sheathing.md), [Eve / Eave](../../sheathing-and-misc/eve.md)

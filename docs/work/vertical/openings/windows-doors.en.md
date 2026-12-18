@@ -99,6 +99,11 @@ Grge/openings/
   9.0x6.8 gd         Count, 2 ea
 ```
 
+<figure markdown>
+  ![Excel example - Windows and Doors (J:L)](../../../assets/images/excel-examples/windows-doors.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Headers](headers.md), [Window Flashing](window-flashing.md)

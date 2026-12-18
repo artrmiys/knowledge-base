@@ -85,6 +85,11 @@ Takeoffs/Main/sqfts/
 ```
 
 <figure markdown>
+  ![Пример в Excel - Floor SQFT (площади этажей 1st, 2nd, ...) (J:L)](../../assets/images/excel-examples/1st2nd.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
+<figure markdown>
   ![Площадь этажа и листы subfloor](../../assets/images/sqfts/floor.svg)
   <figcaption markdown="span">SQFT этажа даёт листы: SQFT / 32 x 1.1, вверх до целого. Этажи отдельно.</figcaption>
 </figure>

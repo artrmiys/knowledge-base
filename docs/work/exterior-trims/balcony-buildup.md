@@ -117,6 +117,11 @@ Soffit: 96 x 1.1 = 105.6, вверх до 10 = 110, x 6 = 660
 Fascia: фронт 12 x 1.1 = 13.2, вверх до 2 = 14, x 6 = 84
 ```
 
+<figure markdown>
+  ![Пример в Excel - Balcony build-up (слои балкона: от каркаса до отделки) (A:H)](../../assets/images/excel-examples/balcony-buildup.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Post Wrap, Soffits и Fascia собраны в Balcony Trims. Decking показан отдельно.</figcaption>
+</figure>
+
 ## См. также
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Rails & Decking](rails-decking.md), [Balcony Trims](../deck/balcony-trims.md)

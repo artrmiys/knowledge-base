@@ -107,6 +107,11 @@ SUM = 222 x 18 + 444 x 3 + 222 x 2 + 240 x 2 = 6252"
 2 x 6252 / 12 = 1042 LFT, x 1.1 = 1146.2, вверх до 10 = 1150 LFT
 ```
 
+<figure markdown>
+  ![Пример в Excel - Door and Window Trim (список дверей и наличники) (A:H)](../../assets/images/excel-examples/door-window-trim.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Типы проёмов записаны отдельно. Последняя строка суммирует наличник.</figcaption>
+</figure>
+
 <details class="kb-figures kb-figures--rows">
   <summary>Показать 8 архивных карточек с иллюстрациями</summary>
   <figure class="kb-figure-row">

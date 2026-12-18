@@ -108,6 +108,11 @@ Web fillers считаются только там, где joists висят н�
 | `Washers 24" o.c. (2)` | `3/8" Washers` | `=ОКРВВЕРХ(G*12/H*2;2)` | pcs | | | 2 |
 | `Nuts 24" o.c. (2)` | `Nuts for 3/8" Ø` | `=ОКРВВЕРХ(G*12/H*2;2)` | pcs | | | |
 
+<figure markdown>
+  ![Пример в Excel - Steel Beam Web Fillers (nailer и fillers на стальной балке) (A:H)](../../../../assets/images/excel-examples/steelbeams.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В D у Nailer Plates указана длина доски. Для крепежа в D стоит pcs.</figcaption>
+</figure>
+
 Dropped балка 86 LFT, fillers нет. Nailer: 86 x 2 / 16 = 10.75, значит 11 досок по 16'. Болты: 86 x 12 / 24 = 43 точки, x 2 = 86; столько же шайб и гаек (их формулы берут G и шаг из строки болтов).
 
 ## См. также

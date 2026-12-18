@@ -112,6 +112,11 @@ Note: Assumed window jambs 2x4 are not used per A8.53; verify.
 Note: Furring strips under the siding are not utilized per A8.53; verify.
 ```
 
+<figure markdown>
+  ![Пример в Excel - Exterior Wall Materials (наружная оболочка стены) (A:H)](../../../assets/images/excel-examples/exterior-materials.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В D видны разные единицы заказа для гипса, фанеры, flashing и bracing.</figcaption>
+</figure>
+
 ## См. также
 
 - [Wall Sheathing](wall-sheathing.md), [Box Sheathing](box-sheathing.md), [Exterior Walls](../walls/exterior.md)

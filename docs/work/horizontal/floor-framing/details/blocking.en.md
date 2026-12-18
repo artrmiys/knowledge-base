@@ -82,6 +82,11 @@ Export: the DT button puts details into J:L of the floor; the names `bft` and `b
 | `Blocking for Drywall` | `2x4` | `=CEILING(G/D,1)` | 16 | `6/8/9/S400` | 310 |
 | `Bracing for Trusses` | `2x6` | `=CEILING(G/D,1)` | 16 | `assumed` | 252 |
 
+<figure markdown>
+  ![Excel example - Blocking (A:H)](../../../../assets/images/excel-examples/blocking.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">All three rows use 16 ft boards. The counts in C round up.</figcaption>
+</figure>
+
 96 / 16 = 6 boards; 310 / 16 = 19.4, so 20; 252 / 16 = 15.75, so 16.
 
 ## See also

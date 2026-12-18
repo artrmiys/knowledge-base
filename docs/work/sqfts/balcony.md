@@ -64,6 +64,11 @@ Decking        2x6 DuxxBak     780   SQ FT   12.9 x 7.83 x 7 x 1.1 = 777.8, вв
 Posts at Rails 4x4 P.T.         14   4       2 x 7 = 14
 ```
 
+<figure markdown>
+  ![Пример в Excel - Balcony SQFT (площадь балкона) (A:H)](../../assets/images/excel-examples/balcony.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В примере семь балконов. На них приходится 780 SQ FT настила и 14 стоек.</figcaption>
+</figure>
+
 ## См. также
 
 - [Deck / Porch / Balcony Frame](../deck/deck-porch-balcony-frame.md), [Balcony build-up](../exterior-trims/balcony-buildup.md)

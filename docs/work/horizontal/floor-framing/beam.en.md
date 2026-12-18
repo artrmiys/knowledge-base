@@ -112,6 +112,11 @@ framing/
 | `Beam (3)` | `1 3/4 x 11 7/8 LVL` | 9 | 14 | `S102` |
 | `Hangers` | `HHUS5.50/12` | 6 | pcs | `9/S501` |
 
+<figure markdown>
+  ![Excel example - Beam (A:H)](../../../assets/images/excel-examples/beam.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The 8 ft and 10 ft orders for Beam (2) Flush have separate rows.</figcaption>
+</figure>
+
 C = points x plies: 6 x 2 = 12, 2 x 2 = 4, 3 x 3 = 9. The hangers in the example are for the three `(3) 1 3/4 x 11 7/8 LVL` beams (a 5 1/4 x 11 7/8 pack), both ends hang: 3 x 2 = 6. The model follows the pack width from the [Hangers](../../../reference/hangers.md#tables) table; `HU412` would fit only a `(2)` pack 3 1/2" wide.
 
 ## See also

@@ -88,6 +88,11 @@ Soffits at Eves            12" Vinyl vented   208   SQ FT   (180 + 8) x 12/12 x 
 Fascia at Eves             1x8                208   LFT     (180 + 8) x 1.1 = 206.8
 ```
 
+<figure markdown>
+  ![Excel example - Returns (A:H)](../../assets/images/excel-examples/returns.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">The return framing and eave finishes belong to separate sections.</figcaption>
+</figure>
+
 ## See also
 
 - [Eve / Eave](eve.md), [Rake](rake.md)

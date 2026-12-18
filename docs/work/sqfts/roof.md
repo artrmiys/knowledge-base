@@ -82,6 +82,11 @@ Takeoffs/Grge/sqfts/
 ```
 
 <figure markdown>
+  ![Пример в Excel - Roof SQFT (площадь кровли по уклонам) (J:L)](../../assets/images/excel-examples/roof.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Имя замера, количество и единица.</figcaption>
+</figure>
+
+<figure markdown>
   ![План крыши со скатами разной тональности](../../assets/images/confluence/confluence-149.png)
   <figcaption markdown="span">План кровли: каждый скат - свой полигон. Треугольники фронтонов не входят в площадь кровли. Архивный рендер.</figcaption>
 </figure>

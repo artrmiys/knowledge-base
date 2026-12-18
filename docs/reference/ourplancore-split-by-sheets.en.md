@@ -82,6 +82,11 @@ eves rakes/eves/  rakes/      eve 24 main, rake 12 main
 trussheel/                    trussheel 0.66
 ```
 
+<figure markdown>
+  ![Excel example - Split by sheets and routing (J:L)](../assets/images/excel-examples/ourplancore-split-by-sheets.png){ width="383" loading="lazy" }
+  <figcaption markdown="span">Only item names are given here. They go in J. Quantities and units follow once measured.</figcaption>
+</figure>
+
 Several buildings: the same picture inside the building folder (`Main/...`, `Grge/...`); the building for new takeoffs is set by the green dot ([building root](ourplancore-takeoffs.md#root)).
 
 ## How to make a sheet copy for shear walls { #copy-dot }

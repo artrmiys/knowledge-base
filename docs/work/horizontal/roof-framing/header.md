@@ -61,6 +61,11 @@ Roof header - горизонтальная балка в скатной крыш
 | `Hangers` | `LUS210-2` | 4 | pcs | `9/S501` |
 | `Hangers` | `LSSR210` | 6 | pcs | `rafters to header` |
 
+<figure markdown>
+  ![Пример в Excel - Roof Header (балка проёма в крыше) (A:H)](../../../assets/images/excel-examples/header.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В B у подвесов стоят две разные модели. Каждую заказывают отдельной строкой.</figcaption>
+</figure>
+
 Один skylight: 2 headers (верх и низ проёма) x 2 plies = 4 доски; усиленные rafters с двух сторон проёма, 2 места x 2 = 4. `LUS210-2`: 2 headers x 2 конца = 4. `LSSR210`: 6 обрезанных rafters, по одному hanger на конец у header.
 
 <figure markdown>

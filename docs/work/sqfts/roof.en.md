@@ -82,6 +82,11 @@ Takeoffs/Grge/sqfts/
 ```
 
 <figure markdown>
+  ![Excel example - Roof SQFT (J:L)](../../assets/images/excel-examples/roof.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
+<figure markdown>
   ![Roof plan with planes in different shades](../../assets/images/confluence/confluence-149.png)
   <figcaption markdown="span">Roof plan: every roof plane is its own polygon. Gable triangles are not part of the roof area. Archived render.</figcaption>
 </figure>

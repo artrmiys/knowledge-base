@@ -93,6 +93,11 @@ Vertical: G = 3180; 3180 x 1.1 = 3498, вверх до 10 = 3500
 Shingles: G = 420; 420 x 1.1 = 462, вверх до 10 = 470
 ```
 
+<figure markdown>
+  ![Пример в Excel - Измерение siding (Area по фасадам) (A:H)](../../assets/images/excel-examples/measure.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Оба вида siding измерены в SQ FT. В E показаны экспозиция и лист.</figcaption>
+</figure>
+
 ## См. также
 
 - [Siding](overview.md), [Типы siding](types.md), [Underlayment](underlayment.md), [EIFS / Stucco / Veneer](eifs-stucco-veneer.md)

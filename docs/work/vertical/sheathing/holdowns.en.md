@@ -107,6 +107,11 @@ Holdowns (2)            DTT2Z     12    pcs   HD1     (6 points x 2 pieces per c
 Holdowns (2) btm top    HDU5      20    pcs   SW-3    (10 points x 2 levels)
 ```
 
+<figure markdown>
+  ![Excel example - Holdowns (A:H)](../../../assets/images/excel-examples/holdowns.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">G holds six DTT2Z points. Two connectors at each give 12 pieces in C.</figcaption>
+</figure>
+
 ## See also
 
 - [Shear Wall](shear-wall.md), [Anchor Bolts](../../deck/anchor-bolts.md)

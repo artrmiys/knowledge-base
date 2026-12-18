@@ -329,6 +329,12 @@
   margin: 0 auto; box-shadow: var(--ds-shadow-sm);
   border: 1px solid var(--ds-line); background: #fff;
 }
+/* Use the whole column. The SVG switches to stacked panels at a 1:2 aspect ratio. */
+.md-typeset figure:has(img.kb-detail-pair),
+.md-typeset figure img.kb-detail-pair { width: 100%; }
+@media screen and (max-width: 36em) {
+  .md-typeset figure img.kb-detail-pair { max-width: 400px; aspect-ratio: 1 / 2; }
+}
 .md-typeset figcaption {
   margin-top: 0.5em; font-size: 0.74rem;
   color: var(--ds-text-2); font-style: normal; max-width: 62ch;
@@ -423,6 +429,22 @@
   max-width: 96vw; max-height: 90vh;
   border-radius: var(--ds-radius); background: #fff;
   box-shadow: var(--ds-shadow-lg);
+}
+/* Keep the native worksheet legible when a small screen opens it. */
+@media screen and (max-width: 48em) {
+  .kb-lightbox.is-open:has(img[src*="/excel-examples/"]) {
+    overflow: auto;
+    justify-content: flex-start;
+  }
+  .kb-lightbox img[src*="/excel-examples/"] {
+    flex: none;
+    max-width: none;
+    max-height: 76vh;
+  }
+  .kb-lightbox:has(img[src*="/excel-examples/"]) .kb-lightbox__close,
+  .kb-lightbox:has(img[src*="/excel-examples/"]) .kb-lightbox__cap {
+    position: fixed;
+  }
 }
 .kb-lightbox__cap {
   position: absolute; left: 0; right: 0; bottom: 14px;

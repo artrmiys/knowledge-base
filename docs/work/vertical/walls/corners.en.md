@@ -60,6 +60,11 @@ walls/2nd floor walls/
   corners      Count, 14 ea
 ```
 
+<figure markdown>
+  ![Excel example - Corners (J:L)](../../../assets/images/excel-examples/corners.png){ width="374" loading="lazy" }
+  <figcaption markdown="span">Excel, J:L. Takeoff name, quantity and unit.</figcaption>
+</figure>
+
 ## See also
 
 - [Exterior Walls](exterior.md), [Sill Plates](sill-plates.md)

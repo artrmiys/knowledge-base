@@ -108,6 +108,11 @@ When the detail does not give the nailer size or the number of layers in the web
 | `Washers 24" o.c. (2)` | `3/8" Washers` | `=CEILING(G*12/H*2,2)` | pcs | | | 2 |
 | `Nuts 24" o.c. (2)` | `Nuts for 3/8" Ø` | `=CEILING(G*12/H*2,2)` | pcs | | | |
 
+<figure markdown>
+  ![Excel example - Steel Beam Web Fillers (A:H)](../../../../assets/images/excel-examples/steelbeams.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">D gives board length for the nailers and pcs for the hardware.</figcaption>
+</figure>
+
 A dropped beam of 86 LFT, no fillers. Nailer: 86 x 2 / 16 = 10.75, so 11 boards of 16'. Bolts: 86 x 12 / 24 = 43 points, x 2 = 86; the same number of washers and nuts (their formulas take G and the spacing from the bolt row).
 
 ## See also

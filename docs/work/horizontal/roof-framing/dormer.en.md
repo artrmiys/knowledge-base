@@ -86,6 +86,11 @@ Roof framing rows for these two dormers:
 | `Dbl Rafters` | `2x12` | 8 | 18 | `S201` |
 | `Valley plates` | `2x12` | 4 | 12 | `dormer` |
 
+<figure markdown>
+  ![Excel example - Dormer (A:H)](../../../assets/images/excel-examples/dormer.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">C includes both dormers.</figcaption>
+</figure>
+
 `Beam (2)` (roof header): 2 points x 2 = 4. `Dbl Rafters`: 4 places (two per dormer) x 2 = 8. `Valley plates`: 4 points, one board each.
 
 ## See also

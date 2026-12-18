@@ -72,6 +72,11 @@ Path: `framing/roof framing/beams/hip <size> <length>`. In the DFL the hip is th
 | `Hip plates` | `2x12` | 4 | 18 | `S201, pitch 6:12` |
 | `Rafters 16" o.c.` | `2x10` | 28 | 16 | `jack rafters at hips` |
 
+<figure markdown>
+  ![Excel example - Hip (A:H)](../../../assets/images/excel-examples/hip.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Hip plates and jack rafters have separate rows.</figcaption>
+</figure>
+
 ## See also
 
 - [Valley](valley.md), [Ridge](ridge.md), [Dbl / Trpl Rafters](dbl-trpl-rafters.md)

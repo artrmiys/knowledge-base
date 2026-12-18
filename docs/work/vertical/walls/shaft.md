@@ -129,6 +129,11 @@ CH Channels Vertical    2 1/2" CH-channels    32   12                 672 x 0.5 
 J Channels Horizontal   2 1/2" J-channels     12   12                 64 x 2 x 1.1 / 12 = 11.7
 ```
 
+<figure markdown>
+  ![Пример в Excel - Shaft Walls (стены шахт) (A:H)](../../../assets/images/excel-examples/shaft.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Для панелей и вертикальных профилей в G стоит площадь. Для горизонтальных профилей длина.</figcaption>
+</figure>
+
 ## См. также
 
 - [Формулы: Shaft Walls](../../../reference/formulas.md#shaft-walls), [Demising Walls](demising.md)

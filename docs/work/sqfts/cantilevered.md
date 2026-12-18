@@ -71,6 +71,11 @@ Blocking                     2x12               2   16      over wall   24 LFT; 
 Soffits at Floor Overhangs   Vinyl             60   SQ FT               48 x 1.1 = 52.8, вверх до 10
 ```
 
+<figure markdown>
+  ![Пример в Excel - Cantilevered SQFT (консольный вынос) (A:H)](../../assets/images/excel-examples/cantilevered.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">Rim и blocking относятся к каркасу. Для отделки снизу показана площадь.</figcaption>
+</figure>
+
 ## См. также
 
 - [Rim Board](../horizontal/floor-framing/details/rim.md), [Blocking](../horizontal/floor-framing/details/blocking.md), [Joist](../horizontal/floor-framing/joist.md)

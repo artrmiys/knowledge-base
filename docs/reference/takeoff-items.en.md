@@ -110,6 +110,11 @@ Bracing for Trusses         2x6                    =CEILING(G147/D147,1)    16  
 Hangers                     LUS210                 =2*86                    pcs    7/S401
 ```
 
+<figure markdown>
+  ![Excel example - DFL row labels (Labels) and format (A:H)](../assets/images/excel-examples/takeoff-items.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">C shows 43 boards for 86 short joists. Those joists need 172 hangers.</figcaption>
+</figure>
+
 How to read the example:
 
 - `Beam (3) Flush`: two beams of three plies each, C = 2 x 3 = 6 boards of 14'. `(3)` in the label is the number of plies in one place; C counts every board.

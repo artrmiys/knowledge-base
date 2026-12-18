@@ -78,6 +78,11 @@ Ceiling Mech характерен для одноэтажных проектов
 | `Frame 24" o.c. Ceiling Mech` | `2x6` | `=ОКРВВЕРХ(G*12/H/D;10)` | 12 | `A454` | 3896 | 24 |
 | `Screws 16" o.c. (2)` | `Screws 0.22 x 4"` | `=ОКРВВЕРХ(G*12*1.1/H*2;10)` | pcs | `10/19/S500` | 1395 | 16 |
 
+<figure markdown>
+  ![Пример в Excel - Ceiling / Soffit Framing (каркас потолков и коробов внутри) (A:H)](../../assets/images/excel-examples/ceiling-soffit-framing.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">В одной секции видны длина обвязки, число досок каркаса и количество крепежа.</figcaption>
+</figure>
+
 Проверка: plate 1395 LFT x 1 x 1.1 = 1534.5, значит 1540 LFT. Frame: площадь 3896 SQ FT x 12 / 24 = 1948 LFT, / 12 = 162.3, значит 170 досок по 12'. Screws: 1395 x 12 / 16 = 1046.25 точки, x 2 x 1.1 = 2301.75, значит 2310 pcs.
 
 ## См. также

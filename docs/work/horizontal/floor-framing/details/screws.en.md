@@ -64,6 +64,11 @@ Older books have the old form `Screws 16" o.c. (3)`: spacing in H, a `1.05` / `1
 | `Ledger` | `2x10` | `=CEILING(G/D,1)` | 16 | `4/S401` | 44 |
 | `Screws (3) at Ledger` | `SDWS22600DB Screws` | `=IF(G*12/16*3<50,CEILING(G*12/16*3,2),CEILING(G*12/16*3,10))` | pcs | `4/S401` | 44 |
 
+<figure markdown>
+  ![Excel example - Screws (A:H)](../../../../assets/images/excel-examples/screws.png){ width="792" loading="lazy" }
+  <figcaption markdown="span">C shows three ledger boards and 100 screws. Both rows reference 4/S401.</figcaption>
+</figure>
+
 Ledger: 44 / 16 = 2.75, so 3 boards of 16'. Screws: 3 per stud at 16" o.c., 44 x 12 / 16 = 33 points, x 3 = 99; that is not under 50, so up to 10 = 100 pcs.
 
 ## See also
