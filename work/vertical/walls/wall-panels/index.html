@@ -3170,6 +3170,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#optional-stick" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Когда нужен Optional Stick Frame Walls
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -7387,6 +7398,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#optional-stick" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Когда нужен Optional Stick Frame Walls
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -7445,16 +7467,18 @@
 
 <h1 id="wall-panels">Wall Panels (панельные стены: что считаем)<a class="headerlink" href="#wall-panels" title="Прямая ссылка на раздел">&para;</a></h1>
 <figure>
-<p><img alt="Стеновая панель с проёмом. Обвязки, стойки, header на jack studs и часть обшивки" class="kb-detail-pair" src="../../../../assets/images/walls/wall-panel-package.svg" />
+<p><img alt="Верхнюю стену поставляют готовой панелью. Под бетонной плитой деревянную стену собирают на месте." class="kb-detail-pair" src="../../../../assets/images/walls/wall-panel-package.svg" />
   </p>
-<figcaption>Замерь всю стену по длине. В этом примере header и стойки проёма уже в панели. По panel drawings проверь, с какой стороны установлена sheathing и входит ли WRB в поставку.</figcaption>
+<figcaption>Замерь обе стены полностью. На схеме два окна, но в DFL попадает одна перемычка (header) под плитой. Верхнюю уже поставляет завод. Состав панели проверь по panel drawings.</figcaption>
 </figure>
 <h2 id="_1">Что это<a class="headerlink" href="#_1" title="Прямая ссылка на раздел">&para;</a></h2>
-<p>Wall panel - заводской участок стены (studs, plates, каркас проёмов, часто
-одна сторона sheathing и WRB). На panel-job мы не дублируем заводской
-каркас, а считаем loose scope и stick-исключения. Слово <code>panels</code> в scope не
-означает "стены не считать": стены всё равно меряются полностью, чтобы
-обшивка, headers, holdowns и исключения считались от реальных длин.</p>
+<p>При <code>Frame. Wall panels</code> другой подрядчик собирает на заводе и поставляет
+готовые участки стен. В DFL включаем то, что бригада устанавливает отдельно
+на площадке, и стены, которые она собирает из досок (stick framing).</p>
+<p><strong>Зачем замерять всю стену?</strong> Длина нужна, например, для расчёта дополнительной
+обшивки. Если SW schedule требует обшить стену с двух сторон, а завод уже
+обшил одну, посчитай только вторую. <a href="../../sheathing/holdowns/">Holdowns</a>
+считай отдельно по точкам на плане.</p>
 <h2 id="_2">Где искать на чертежах<a class="headerlink" href="#_2" title="Прямая ссылка на раздел">&para;</a></h2>
 <table>
 <thead>
@@ -7595,10 +7619,11 @@ new subfloor over all existing flooring, включаем всю площадь 
 Пристройка и ремонт внутри existing frame могут иметь разный scope; слово
 <code>reconstruction</code> само по себе не включает и не выключает панельное правило.
 Подробно: <a href="../../../../work-types/reconstruction/">Reconstruction</a>.</p>
-<p>В DFL на этажах с панелями stick-блок остаётся под локальной нотой
-<code>Note: Optional stick frame, if walls are not panels; verify</code>. Шаблонная
-нота <code>Walls are panels by others</code> удаляется, если панелей в scope нет.
-Optional без причины ревьюер снимает: у каждого optional-блока нота, почему.</p>
+<h3 id="optional-stick">Когда нужен Optional Stick Frame Walls<a class="headerlink" href="#optional-stick" title="Прямая ссылка на раздел">&para;</a></h3>
+<p>Оставь блок <code>Optional Stick Frame Walls</code>, только если заказчик или руководитель
+попросил отдельно оценить сборку стен на месте вместо поставки панелей.
+Деревянные стены под плитой входят в основной расчёт. Если панелей в заказе
+нет, убери шаблонную ноту <code>Walls are panels by others</code>.</p>
 <h2 id="_3">Частые ошибки<a class="headerlink" href="#_3" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
 <li>Шахты и стены ниже podium выброшены вместе с панелями.</li>
@@ -7611,13 +7636,13 @@ Optional без причины ревьюер снимает: у каждого 
 <p>Разбор с примерами: <a href="../../../../start/common-mistakes/#walls">все ошибки по стенам</a>.</p>
 <h2 id="_4">Пример<a class="headerlink" href="#_4" title="Прямая ссылка на раздел">&para;</a></h2>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Note: Walls are panels by others; walls below podium counted as stick framing.
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Note: Optional stick frame, if walls are not panels; verify.      (под заголовком этажа)
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Note: Optional stick frame, if walls are not panels; verify.
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Note: New walls within existing frame counted as stick framing.
 </span></code></pre></div>
 <figure>
 <p><img alt="Пример в Excel - Wall Panels (панельные стены: что считаем) (A:H)" loading="lazy" src="../../../../assets/images/excel-examples/wall-panels.png" width="792" />
   </p>
-<figcaption>Три примера локальных Note. Выбери формулировку, которая подходит к проекту.</figcaption>
+<figcaption>Заметки идут подряд сразу под заголовком. Для здания на схеме подходит строка 21. Строка 22 нужна при запросе альтернативного расчёта, строка 23 относится к реконструкции.</figcaption>
 </figure>
 <h2 id="_5">См. также<a class="headerlink" href="#_5" title="Прямая ссылка на раздел">&para;</a></h2>
 <ul>
