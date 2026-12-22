@@ -29,7 +29,7 @@ that all facade openings are cut out of it. A wall on concrete brings along
 **Line** tool, LFT unit. The **W** sheet dot on a floor plan puts
 a new line into `walls/<floor> floor walls`.
 
-1. Run the line along the wall centerline over the real runs. Do not trace callouts or dimension lines.
+1. Run the line along the outer face of the framing, on the same edges as the floor area: around jogs and closets, continuous through openings. Leave brick, veneer and finish out of this line. Do not trace callouts or dimension lines.
 2. Start a new takeoff when the height, size, construction or sheathed side changes.
    One run with several callouts stays one line.
 3. Decide the wall type run by run, not as a group: a piece of demising between two
