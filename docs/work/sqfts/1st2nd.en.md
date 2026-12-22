@@ -31,7 +31,8 @@ cantilevered) follow the same rules with the specifics of their type.
    the number in the workbook with the app before delivery.
 7. Linear exclusions (`cat walk 4'`) are a length with a known width, not an Area.
 8. Overhangs and projections. The floor outline follows the outside face of the
-   exterior walls of that floor (the framing, not the sheathing or the siding). Roof
+   exterior walls of that floor at the outer face of the sheathing; insulation, siding,
+   brick and other finish outside the sheathing stay out of the area. Roof
    overhangs (eaves, rakes), canopies, open porches, decks and balconies are not part
    of the floor area: they have their own takeoffs. A floor that projects past the floor
    below (bay, bump-out, cantilever) is floor, so it stays inside the outline of its own
